@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension>
 
+	<!-- Structure map (keep in sync when blocks move):
+	     1. Version / environment gates
+	     2. Feature defines (native, html5, audio, GL, Vulkan) + SDL3 note
+	     3. Console and platform targets
+	     4. hxp platform handlers (section if="hxp")
+	     5. Threading, ndll and runtime dependencies (section unless="display")
+	     6. HTML5 module composition (section if="lime-modular")
+	     7. Setup targets and rebuild hook
+	     NOTE: the Haxe-side "lime-vulkan" define below and the native-side
+	     LIME_VULKAN in project/Build.xml are NOT the same gate; see
+	     docs/vulkan-dev-notes.md section 1.4 before changing either. -->
+
 	<log error="Lime ${lime} is not compatible with Haxe ${haxe} (version 3.2.0 or higher is required)" if="${haxe < 3.2.0}" />
 
 	<log error="Lime ${lime} requires Haxe 4 to target HashLink (version ${haxe} found)" if="hl ${${haxe} < 4.0}" />
@@ -105,9 +117,11 @@
 		<dependency path="dependencies/webgl-debug.js" if="html5 webgl-debug" embed="true" />
 		<dependency path="dependencies/stats.min.js" if="html5 stats" embed="true" />
 
-		<dependency path="dependencies/angle/d3dcompiler_47.dll" if="windows angle" unless="static_link" />
-		<dependency path="dependencies/angle/libegl.dll" if="windows angle" unless="static_link" />
-		<dependency path="dependencies/angle/libglesv2.dll" if="windows angle" unless="static_link" />
+		<!-- ANGLE / EGL GLES was dropped with the SDL3 migration (SDL3 no longer
+		     exposes the EGL/ANGLE plumbing on Windows). The three DLLs that used to
+		     live in dependencies/angle/ are archived under
+		     .workbuddy/backup/2026-11-04/angle-dlls/. Do not restore these entries
+		     without also restoring native ANGLE support. -->
 
 		<!-- TODO: Move to template or move all template dependencies to XML? -->
 		<!-- <dependency name="CoreBluetooth.framework" if="ios" /> -->

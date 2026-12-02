@@ -290,6 +290,10 @@ class HTML5Application
 		}
 	}
 
+	// TPS/FPS split: no decoupled logic clock on HTML5 (update rate is driven by
+	// requestAnimationFrame); kept as a no-op so the API compiles on all targets
+	public function configureLogicRate(rate:Float):Void {}
+
 	public function exec():Int
 	{
 		Browser.window.addEventListener("keydown", handleKeyEvent, false);

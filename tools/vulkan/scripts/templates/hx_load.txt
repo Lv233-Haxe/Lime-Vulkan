@@ -1,0 +1,9 @@
+	private static var lime_vk_cmd_bind_index_buffer_2 = CFFI.load("lime", "lime_vk_cmd_bind_index_buffer_2", 14);
+
+	private static var lime_vk_cmd_set_line_stipple = CFFI.load("lime", "lime_vk_cmd_set_line_stipple", 9);
+
+	private static var lime_vk_get_image_subresource_layout_2 = CFFI.load("lime", "lime_vk_get_image_subresource_layout_2", 8);
+
+	private static var lime_vk_transition_image_layout = CFFI.load("lime", "lime_vk_transition_image_layout", 7);
+
+	private static var lime_vk_unmap_memory_2 = CFFI.load("lime", "lime_vk_unmap_memory_2", 6);

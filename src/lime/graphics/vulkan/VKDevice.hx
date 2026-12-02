@@ -19,6 +19,12 @@ class VKDevice
 	public var instance(default, null):VKInstance;
 	public var physicalDevice(default, null):VKPhysicalDevice;
 	public var queueFamily(default, null):VKQueueFamilyInfo;
+	/**
+		All queues created with this device from its queue family. For devices
+		created with `createDevice()` this contains only `graphicsQueue`; use
+		`VKPhysicalDevice.createDeviceMultiQueue()` to request more.
+	**/
+	public var queues(default, null):Array<VKQueue>;
 
 	@:allow(lime.graphics.vulkan.VKPhysicalDevice)
 	private function new(physicalDevice:VKPhysicalDevice, queueFamily:VKQueueFamilyInfo, extensions:Array<String>, data:Dynamic)
@@ -29,6 +35,20 @@ class VKDevice
 		this.extensions = extensions.copy();
 		handle = VK.__makeHandle(data.handle);
 		graphicsQueue = new VKQueue(this, VK.__makeHandle(data.queue), data.queueFamilyIndex, 0);
+		queues = [graphicsQueue];
+		var packed:Array<Int> = data.queues;
+		if (packed != null && packed.length >= 2)
+		{
+			queues = [];
+			var familyIndex:Int = data.queueFamilyIndex;
+			var i = 0;
+			while (i + 1 < packed.length)
+			{
+				queues.push(new VKQueue(this, Int64.make(packed[i], packed[i + 1]), familyIndex, Std.int(i / 2)));
+				i += 2;
+			}
+			if (queues.length == 0) queues.push(graphicsQueue);
+		}
 	}
 
 	public function createCommandPool(queueFamily:VKQueueFamilyInfo = null, flags:Int = VK.COMMAND_POOL_CREATE_RESET_COMMAND_BUFFER_BIT):VKCommandPool

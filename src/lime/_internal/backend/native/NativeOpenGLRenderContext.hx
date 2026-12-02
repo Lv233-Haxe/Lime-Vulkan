@@ -631,6 +631,9 @@ class NativeOpenGLRenderContext
 	private var __texture2DBinding:GLTexture;
 	private var __textureCubeMapBinding:GLTexture;
 
+	// The render-thread recorder (lime.graphics.render.GLRecorder) subclasses this
+	// to install itself as the game thread's GL context.
+	@:allow(lime.graphics.render)
 	private function new()
 	{
 		__contextID = __lastContextID++;

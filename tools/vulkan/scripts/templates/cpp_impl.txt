@@ -1,0 +1,439 @@
+
+
+// ---------------------------------------------------------------------------
+// Vulkan 1.4 core completion batch 19 - generated from vk.xml (--commands allowlist)
+// ---------------------------------------------------------------------------
+
+	bool lime_vk_cmd_bind_index_buffer_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int bufferHigh, int bufferLow, int offsetHigh, int offsetLow, int sizeHigh, int sizeLow,
+		int indexType) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdBindIndexBuffer2 vkCmdBindIndexBuffer2 =
+		(PFN_vkCmdBindIndexBuffer2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdBindIndexBuffer2");
+	if (!vkCmdBindIndexBuffer2) {
+
+		lastVKError = "vkCmdBindIndexBuffer2 is unavailable";
+		return false;
+
+	}
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	uint64_t buffer = CombineVulkanHandle (bufferHigh, bufferLow);
+	uint64_t offset = CombineVulkanHandle (offsetHigh, offsetLow);
+	uint64_t size = CombineVulkanHandle (sizeHigh, sizeLow);
+
+	vkCmdBindIndexBuffer2 (commandBuffer, (VkBuffer)buffer, (VkDeviceSize)offset, (VkDeviceSize)size, (VkIndexType)indexType);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_bind_index_buffer_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int bufferHigh, int bufferLow, int offsetHigh, int offsetLow, int sizeHigh,
+		int sizeLow, int indexType) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdBindIndexBuffer2 vkCmdBindIndexBuffer2 =
+		(PFN_vkCmdBindIndexBuffer2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdBindIndexBuffer2");
+	if (!vkCmdBindIndexBuffer2) {
+
+		lastVKError = "vkCmdBindIndexBuffer2 is unavailable";
+		return false;
+
+	}
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	uint64_t buffer = CombineVulkanHandle (bufferHigh, bufferLow);
+	uint64_t offset = CombineVulkanHandle (offsetHigh, offsetLow);
+	uint64_t size = CombineVulkanHandle (sizeHigh, sizeLow);
+
+	vkCmdBindIndexBuffer2 (commandBuffer, (VkBuffer)buffer, (VkDeviceSize)offset, (VkDeviceSize)size, (VkIndexType)indexType);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_line_stipple (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, int commandBufferHigh,
+		int commandBufferLow, int lineStippleFactor, int lineStipplePattern) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetLineStipple vkCmdSetLineStipple =
+		(PFN_vkCmdSetLineStipple)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetLineStipple");
+	if (!vkCmdSetLineStipple) {
+
+		lastVKError = "vkCmdSetLineStipple is unavailable";
+		return false;
+
+	}
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+
+	vkCmdSetLineStipple (commandBuffer, lineStippleFactor, (uint16_t)lineStipplePattern);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_line_stipple) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int lineStippleFactor, int lineStipplePattern) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetLineStipple vkCmdSetLineStipple =
+		(PFN_vkCmdSetLineStipple)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetLineStipple");
+	if (!vkCmdSetLineStipple) {
+
+		lastVKError = "vkCmdSetLineStipple is unavailable";
+		return false;
+
+	}
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+
+	vkCmdSetLineStipple (commandBuffer, lineStippleFactor, (uint16_t)lineStipplePattern);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	value lime_vk_get_image_subresource_layout_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int imageHigh, int imageLow, value pSubresource) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return alloc_array (0);
+
+	}
+
+	PFN_vkGetImageSubresourceLayout2 vkGetImageSubresourceLayout2 =
+		(PFN_vkGetImageSubresourceLayout2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkGetImageSubresourceLayout2");
+	if (!vkGetImageSubresourceLayout2) {
+
+		lastVKError = "vkGetImageSubresourceLayout2 is unavailable";
+		return alloc_array (0);
+
+	}
+	std::vector<int> outData;
+	uint64_t image = CombineVulkanHandle (imageHigh, imageLow);
+
+	std::vector<int> packedVkImageSubresource2Data = GetVulkanIntVector (pSubresource);
+	if (packedVkImageSubresource2Data.size () < 3) { lastVKError = "vkGetImageSubresourceLayout2: flat list too short for pSubresource"; return alloc_array (0); }
+	std::vector<VkImageSubresource2> VkImageSubresource2DataStorage (packedVkImageSubresource2Data.size () / 3);
+	for (uint32_t i = 0; i < VkImageSubresource2DataStorage.size (); ++i) {
+
+		int index = (int)(i * 3);
+
+		memset (&VkImageSubresource2DataStorage[i], 0, sizeof (VkImageSubresource2DataStorage[i]));
+		VkImageSubresource2DataStorage[i].sType = VK_STRUCTURE_TYPE_IMAGE_SUBRESOURCE_2;
+		memset (&VkImageSubresource2DataStorage[i].imageSubresource, 0, sizeof (VkImageSubresource2DataStorage[i].imageSubresource));
+		VkImageSubresource2DataStorage[i].imageSubresource.aspectMask = (VkImageAspectFlags)packedVkImageSubresource2Data[index];
+		VkImageSubresource2DataStorage[i].imageSubresource.mipLevel = packedVkImageSubresource2Data[index + 1];
+		VkImageSubresource2DataStorage[i].imageSubresource.arrayLayer = packedVkImageSubresource2Data[index + 2];
+
+	}
+	VkSubresourceLayout2 pLayoutValue;
+	memset (&pLayoutValue, 0, sizeof (pLayoutValue));
+	pLayoutValue.sType = VK_STRUCTURE_TYPE_SUBRESOURCE_LAYOUT_2;
+
+	vkGetImageSubresourceLayout2 (device, (VkImage)image, VkImageSubresource2DataStorage.data (), &pLayoutValue);
+	lastVKError.clear ();
+	outData.push_back ((int)pLayoutValue.sType);
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.offset)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.offset)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.size)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.size)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.rowPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.rowPitch)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.arrayPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.arrayPitch)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.depthPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.depthPitch)) >> 32));
+	return CreateVulkanIntVectorValue (outData);
+
+	}
+
+
+	HL_PRIM hl_varray* HL_NAME(hl_vk_get_image_subresource_layout_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow,
+		int deviceHigh, int deviceLow, int imageHigh, int imageLow, hl_varray* pSubresource) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return 0;
+
+	}
+
+	PFN_vkGetImageSubresourceLayout2 vkGetImageSubresourceLayout2 =
+		(PFN_vkGetImageSubresourceLayout2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkGetImageSubresourceLayout2");
+	if (!vkGetImageSubresourceLayout2) {
+
+		lastVKError = "vkGetImageSubresourceLayout2 is unavailable";
+		return 0;
+
+	}
+	std::vector<int> outData;
+	uint64_t image = CombineVulkanHandle (imageHigh, imageLow);
+
+	std::vector<int> packedVkImageSubresource2Data = GetHLVulkanIntVector (pSubresource);
+	if (packedVkImageSubresource2Data.size () < 3) { lastVKError = "vkGetImageSubresourceLayout2: flat list too short for pSubresource"; return 0; }
+	std::vector<VkImageSubresource2> VkImageSubresource2DataStorage (packedVkImageSubresource2Data.size () / 3);
+	for (uint32_t i = 0; i < VkImageSubresource2DataStorage.size (); ++i) {
+
+		int index = (int)(i * 3);
+
+		memset (&VkImageSubresource2DataStorage[i], 0, sizeof (VkImageSubresource2DataStorage[i]));
+		VkImageSubresource2DataStorage[i].sType = VK_STRUCTURE_TYPE_IMAGE_SUBRESOURCE_2;
+		memset (&VkImageSubresource2DataStorage[i].imageSubresource, 0, sizeof (VkImageSubresource2DataStorage[i].imageSubresource));
+		VkImageSubresource2DataStorage[i].imageSubresource.aspectMask = (VkImageAspectFlags)packedVkImageSubresource2Data[index];
+		VkImageSubresource2DataStorage[i].imageSubresource.mipLevel = packedVkImageSubresource2Data[index + 1];
+		VkImageSubresource2DataStorage[i].imageSubresource.arrayLayer = packedVkImageSubresource2Data[index + 2];
+
+	}
+	VkSubresourceLayout2 pLayoutValue;
+	memset (&pLayoutValue, 0, sizeof (pLayoutValue));
+	pLayoutValue.sType = VK_STRUCTURE_TYPE_SUBRESOURCE_LAYOUT_2;
+
+	vkGetImageSubresourceLayout2 (device, (VkImage)image, VkImageSubresource2DataStorage.data (), &pLayoutValue);
+	lastVKError.clear ();
+	outData.push_back ((int)pLayoutValue.sType);
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.offset)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.offset)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.size)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.size)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.rowPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.rowPitch)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.arrayPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.arrayPitch)) >> 32));
+	outData.push_back ((int)(uint32_t)((uint64_t)(pLayoutValue.subresourceLayout.depthPitch)));
+	outData.push_back ((int)(uint32_t)(((uint64_t)(pLayoutValue.subresourceLayout.depthPitch)) >> 32));
+	return HLCreateVulkanIntVectorValue (outData);
+
+	}
+
+	bool lime_vk_transition_image_layout (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int transitionCountIn, value pTransitions) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkTransitionImageLayout vkTransitionImageLayout =
+		(PFN_vkTransitionImageLayout)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkTransitionImageLayout");
+	if (!vkTransitionImageLayout) {
+
+		lastVKError = "vkTransitionImageLayout is unavailable";
+		return false;
+
+	}
+
+	std::vector<int> packedVkHostImageLayoutTransitionInfoData = GetVulkanIntVector (pTransitions);
+	if (packedVkHostImageLayoutTransitionInfoData.size () < 9) { lastVKError = "vkTransitionImageLayout: flat list too short for pTransitions"; return false; }
+	uint32_t transitionCountClamped = (uint32_t)transitionCountIn;
+	if (transitionCountClamped > (packedVkHostImageLayoutTransitionInfoData.size () / 9)) transitionCountClamped = (uint32_t)(packedVkHostImageLayoutTransitionInfoData.size () / 9);
+	std::vector<VkHostImageLayoutTransitionInfo> VkHostImageLayoutTransitionInfoDataStorage (packedVkHostImageLayoutTransitionInfoData.size () / 9);
+	for (uint32_t i = 0; i < transitionCountClamped; ++i) {
+
+		int index = (int)(i * 9);
+
+		memset (&VkHostImageLayoutTransitionInfoDataStorage[i], 0, sizeof (VkHostImageLayoutTransitionInfoDataStorage[i]));
+		VkHostImageLayoutTransitionInfoDataStorage[i].sType = VK_STRUCTURE_TYPE_HOST_IMAGE_LAYOUT_TRANSITION_INFO;
+		VkHostImageLayoutTransitionInfoDataStorage[i].image = (VkImage)CombineVulkanHandle (packedVkHostImageLayoutTransitionInfoData[index], packedVkHostImageLayoutTransitionInfoData[index + 1]);
+		VkHostImageLayoutTransitionInfoDataStorage[i].oldLayout = (VkImageLayout)packedVkHostImageLayoutTransitionInfoData[index + 2];
+		VkHostImageLayoutTransitionInfoDataStorage[i].newLayout = (VkImageLayout)packedVkHostImageLayoutTransitionInfoData[index + 3];
+		memset (&VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange, 0, sizeof (VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange));
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.aspectMask = (VkImageAspectFlags)packedVkHostImageLayoutTransitionInfoData[index + 4];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.baseMipLevel = packedVkHostImageLayoutTransitionInfoData[index + 5];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.levelCount = packedVkHostImageLayoutTransitionInfoData[index + 6];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.baseArrayLayer = packedVkHostImageLayoutTransitionInfoData[index + 7];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.layerCount = packedVkHostImageLayoutTransitionInfoData[index + 8];
+
+	}
+
+	vkTransitionImageLayout (device, transitionCountClamped, VkHostImageLayoutTransitionInfoDataStorage.data ());
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_transition_image_layout) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int transitionCountIn, hl_varray* pTransitions) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkTransitionImageLayout vkTransitionImageLayout =
+		(PFN_vkTransitionImageLayout)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkTransitionImageLayout");
+	if (!vkTransitionImageLayout) {
+
+		lastVKError = "vkTransitionImageLayout is unavailable";
+		return false;
+
+	}
+
+	std::vector<int> packedVkHostImageLayoutTransitionInfoData = GetHLVulkanIntVector (pTransitions);
+	if (packedVkHostImageLayoutTransitionInfoData.size () < 9) { lastVKError = "vkTransitionImageLayout: flat list too short for pTransitions"; return false; }
+	uint32_t transitionCountClamped = (uint32_t)transitionCountIn;
+	if (transitionCountClamped > (packedVkHostImageLayoutTransitionInfoData.size () / 9)) transitionCountClamped = (uint32_t)(packedVkHostImageLayoutTransitionInfoData.size () / 9);
+	std::vector<VkHostImageLayoutTransitionInfo> VkHostImageLayoutTransitionInfoDataStorage (packedVkHostImageLayoutTransitionInfoData.size () / 9);
+	for (uint32_t i = 0; i < transitionCountClamped; ++i) {
+
+		int index = (int)(i * 9);
+
+		memset (&VkHostImageLayoutTransitionInfoDataStorage[i], 0, sizeof (VkHostImageLayoutTransitionInfoDataStorage[i]));
+		VkHostImageLayoutTransitionInfoDataStorage[i].sType = VK_STRUCTURE_TYPE_HOST_IMAGE_LAYOUT_TRANSITION_INFO;
+		VkHostImageLayoutTransitionInfoDataStorage[i].image = (VkImage)CombineVulkanHandle (packedVkHostImageLayoutTransitionInfoData[index], packedVkHostImageLayoutTransitionInfoData[index + 1]);
+		VkHostImageLayoutTransitionInfoDataStorage[i].oldLayout = (VkImageLayout)packedVkHostImageLayoutTransitionInfoData[index + 2];
+		VkHostImageLayoutTransitionInfoDataStorage[i].newLayout = (VkImageLayout)packedVkHostImageLayoutTransitionInfoData[index + 3];
+		memset (&VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange, 0, sizeof (VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange));
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.aspectMask = (VkImageAspectFlags)packedVkHostImageLayoutTransitionInfoData[index + 4];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.baseMipLevel = packedVkHostImageLayoutTransitionInfoData[index + 5];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.levelCount = packedVkHostImageLayoutTransitionInfoData[index + 6];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.baseArrayLayer = packedVkHostImageLayoutTransitionInfoData[index + 7];
+		VkHostImageLayoutTransitionInfoDataStorage[i].subresourceRange.layerCount = packedVkHostImageLayoutTransitionInfoData[index + 8];
+
+	}
+
+	vkTransitionImageLayout (device, transitionCountClamped, VkHostImageLayoutTransitionInfoDataStorage.data ());
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_unmap_memory_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, value pMemoryUnmapInfo) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkUnmapMemory2 vkUnmapMemory2 =
+		(PFN_vkUnmapMemory2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkUnmapMemory2");
+	if (!vkUnmapMemory2) {
+
+		lastVKError = "vkUnmapMemory2 is unavailable";
+		return false;
+
+	}
+
+	std::vector<int> packedVkMemoryUnmapInfoData = GetVulkanIntVector (pMemoryUnmapInfo);
+	if (packedVkMemoryUnmapInfoData.size () < 3) { lastVKError = "vkUnmapMemory2: flat list too short for pMemoryUnmapInfo"; return false; }
+	std::vector<VkMemoryUnmapInfo> VkMemoryUnmapInfoDataStorage (packedVkMemoryUnmapInfoData.size () / 3);
+	for (uint32_t i = 0; i < VkMemoryUnmapInfoDataStorage.size (); ++i) {
+
+		int index = (int)(i * 3);
+
+		memset (&VkMemoryUnmapInfoDataStorage[i], 0, sizeof (VkMemoryUnmapInfoDataStorage[i]));
+		VkMemoryUnmapInfoDataStorage[i].sType = VK_STRUCTURE_TYPE_MEMORY_UNMAP_INFO;
+		VkMemoryUnmapInfoDataStorage[i].flags = (VkMemoryUnmapFlags)packedVkMemoryUnmapInfoData[index];
+		VkMemoryUnmapInfoDataStorage[i].memory = (VkDeviceMemory)CombineVulkanHandle (packedVkMemoryUnmapInfoData[index + 1], packedVkMemoryUnmapInfoData[index + 2]);
+
+	}
+
+	vkUnmapMemory2 (device, VkMemoryUnmapInfoDataStorage.data ());
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_unmap_memory_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		hl_varray* pMemoryUnmapInfo) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkUnmapMemory2 vkUnmapMemory2 =
+		(PFN_vkUnmapMemory2)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkUnmapMemory2");
+	if (!vkUnmapMemory2) {
+
+		lastVKError = "vkUnmapMemory2 is unavailable";
+		return false;
+
+	}
+
+	std::vector<int> packedVkMemoryUnmapInfoData = GetHLVulkanIntVector (pMemoryUnmapInfo);
+	if (packedVkMemoryUnmapInfoData.size () < 3) { lastVKError = "vkUnmapMemory2: flat list too short for pMemoryUnmapInfo"; return false; }
+	std::vector<VkMemoryUnmapInfo> VkMemoryUnmapInfoDataStorage (packedVkMemoryUnmapInfoData.size () / 3);
+	for (uint32_t i = 0; i < VkMemoryUnmapInfoDataStorage.size (); ++i) {
+
+		int index = (int)(i * 3);
+
+		memset (&VkMemoryUnmapInfoDataStorage[i], 0, sizeof (VkMemoryUnmapInfoDataStorage[i]));
+		VkMemoryUnmapInfoDataStorage[i].sType = VK_STRUCTURE_TYPE_MEMORY_UNMAP_INFO;
+		VkMemoryUnmapInfoDataStorage[i].flags = (VkMemoryUnmapFlags)packedVkMemoryUnmapInfoData[index];
+		VkMemoryUnmapInfoDataStorage[i].memory = (VkDeviceMemory)CombineVulkanHandle (packedVkMemoryUnmapInfoData[index + 1], packedVkMemoryUnmapInfoData[index + 2]);
+
+	}
+
+	vkUnmapMemory2 (device, VkMemoryUnmapInfoDataStorage.data ());
+	lastVKError.clear ();
+	return true;
+
+	}

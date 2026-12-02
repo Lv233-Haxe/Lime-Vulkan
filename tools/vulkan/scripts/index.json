@@ -1,0 +1,593 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-11-04T11:16:10+00:00",
+  "note": "Read-only classified snapshot of .workbuddy/scripts. Run the originals from .workbuddy/scripts; this tree exists for navigation and version control. Several generators resolve gen/ and inventory JSON relative to their own directory, so copies here are not directly executable.",
+  "source": ".workbuddy/scripts",
+  "file_count": 78,
+  "categories": {
+    "validators": {
+      "description": "Static gates and checks; never mutate sources",
+      "count": 13,
+      "files": [
+        "validators/api_compat_scan.py",
+        "validators/perf_changecheck.py",
+        "validators/perf_threadcheck.py",
+        "validators/pp_structure.py",
+        "validators/vk_callsites.py",
+        "validators/vk_encoding.py",
+        "validators/vk_ffi_side_check.py",
+        "validators/vk_fieldcheck.py",
+        "validators/vk_haxecheck.py",
+        "validators/vk_selfcheck.py",
+        "validators/vk_smoke_gate.py",
+        "validators/vk_smoke_gate_android.py",
+        "validators/vk_validate.py"
+      ]
+    },
+    "generators": {
+      "description": "vk.xml-driven emitters, splicers and rollback tools (these DO write sources)",
+      "count": 15,
+      "files": [
+        "generators/gen_sdl_files.py",
+        "generators/vk_drop_functions.py",
+        "generators/vk_feature_versions.py",
+        "generators/vk_gap.py",
+        "generators/vk_gen.py",
+        "generators/vk_gen_features.py",
+        "generators/vk_gen_format_constants.py",
+        "generators/vk_gen_from_xml.py",
+        "generators/vk_gen_object_type.py",
+        "generators/vk_gen_properties.py",
+        "generators/vk_regen_batch.py",
+        "generators/vk_restore_baseline.py",
+        "generators/vk_restore_presplice.py",
+        "generators/vk_splice.py",
+        "generators/vk_splice_batch.py"
+      ]
+    },
+    "batches": {
+      "description": "One-shot batch definitions and post-batch fixes, in numeric order",
+      "count": 24,
+      "files": [
+        "batches/calibrate_mod.py",
+        "batches/mod_c13.py",
+        "batches/vk_batch12.py",
+        "batches/vk_batch14.py",
+        "batches/vk_batch15.py",
+        "batches/vk_batch16.py",
+        "batches/vk_batch17.py",
+        "batches/vk_batch18.py",
+        "batches/vk_batch19.py",
+        "batches/vk_batch21.py",
+        "batches/vk_batch22.py",
+        "batches/vk_batch23.py",
+        "batches/vk_batch24.py",
+        "batches/vk_batch25.py",
+        "batches/vk_batch25_fix.py",
+        "batches/vk_batch25_fix2.py",
+        "batches/vk_batch25_fix3.py",
+        "batches/vk_batch5.py",
+        "batches/vk_batch6.py",
+        "batches/vk_batch7.py",
+        "batches/vk_batch8.py",
+        "batches/vk_fix_batch17_module.py",
+        "batches/vk_fix_count_clamp.py",
+        "batches/vk_fix_static_field_access.py"
+      ]
+    },
+    "snapshots": {
+      "description": "Machine-readable inventories and gap/version snapshots",
+      "count": 7,
+      "files": [
+        "snapshots/vk-command-versions.json",
+        "snapshots/vk-feature-versions.json",
+        "snapshots/vk-gap-VK_VERSION_1_1.json",
+        "snapshots/vk-gap-VK_VERSION_1_2.json",
+        "snapshots/vk-gap-VK_VERSION_1_3.json",
+        "snapshots/vk-gap.json",
+        "snapshots/vk-inventory.json"
+      ]
+    },
+    "templates": {
+      "description": "Emitter templates consumed by generators (was gen/)",
+      "count": 12,
+      "files": [
+        "templates/cpp_feature_table.txt",
+        "templates/cpp_hlprim.txt",
+        "templates/cpp_impl.txt",
+        "templates/cpp_impl_helpers_parked.txt",
+        "templates/cpp_prime.txt",
+        "templates/cpp_stub.txt",
+        "templates/hx_callable.txt",
+        "templates/hx_decl.txt",
+        "templates/hx_feature_classes.txt",
+        "templates/hx_hlnative.txt",
+        "templates/hx_load.txt",
+        "templates/VKStructureType.hx"
+      ]
+    },
+    "misc": {
+      "description": "Ad-hoc investigation and parsing helpers",
+      "count": 7,
+      "files": [
+        "misc/cv.py",
+        "misc/cv_parse.py",
+        "misc/dbi_modules.py",
+        "misc/find_ctx.py",
+        "misc/find_vk_module.py",
+        "misc/msf_parse.py",
+        "misc/peek_obj.py"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "batches/calibrate_mod.py",
+      "category": "batches",
+      "bytes": 1023,
+      "sha256": "f66eaa1a4e0869227f274ee33be72333acaf1a02ae72f059da598e781bece3dc"
+    },
+    {
+      "path": "batches/mod_c13.py",
+      "category": "batches",
+      "bytes": 3767,
+      "sha256": "9b558a8507f931b47a2a66a6457121e92c063daaf7318df46603dccce7e1a307"
+    },
+    {
+      "path": "batches/vk_batch12.py",
+      "category": "batches",
+      "bytes": 8700,
+      "sha256": "15b712da722cb7ba79da46551ea3a9169efca925bfec181a4a7e065aaccbc42f"
+    },
+    {
+      "path": "batches/vk_batch14.py",
+      "category": "batches",
+      "bytes": 13183,
+      "sha256": "09cb8fe753e51d324822c1af382c9938045fd9917efc2bb2fdb64607824e2bb6"
+    },
+    {
+      "path": "batches/vk_batch15.py",
+      "category": "batches",
+      "bytes": 20425,
+      "sha256": "1db6cba7c55bd29e54be43916890038d6ebefa26aa097c20555a7485723d4887"
+    },
+    {
+      "path": "batches/vk_batch16.py",
+      "category": "batches",
+      "bytes": 26498,
+      "sha256": "ee164da27a7987cc9c2eaad54671609b9ece10959a0b7bfff9956de0d6a080d9"
+    },
+    {
+      "path": "batches/vk_batch17.py",
+      "category": "batches",
+      "bytes": 496139,
+      "sha256": "ca0c6112cf8a25409446925186fe3cc7513123fe1740f08748bc0d13e7fc5f16"
+    },
+    {
+      "path": "batches/vk_batch18.py",
+      "category": "batches",
+      "bytes": 263888,
+      "sha256": "a60a0ed9b1fb7a02e3d4ead863ff11ebc78080678685481d5c7232161d553fae"
+    },
+    {
+      "path": "batches/vk_batch19.py",
+      "category": "batches",
+      "bytes": 12119,
+      "sha256": "07d0ce10d283f3480dc41b7ec5f4e079c5109b54d54d39324fb3177c4731277a"
+    },
+    {
+      "path": "batches/vk_batch21.py",
+      "category": "batches",
+      "bytes": 15298,
+      "sha256": "69313fece91ed5dffeabb75008e7f213a055bf5c4d85ea87e9c3ffb2f2642b74"
+    },
+    {
+      "path": "batches/vk_batch22.py",
+      "category": "batches",
+      "bytes": 49736,
+      "sha256": "a821319746a2f4050b6a4a00213147de67c8acaf2c194a88d4eaba28b726c6ae"
+    },
+    {
+      "path": "batches/vk_batch23.py",
+      "category": "batches",
+      "bytes": 124727,
+      "sha256": "a664ae42f89ae2f486be39880a7321e8aa2fb27ea8448ba7404b996286813829"
+    },
+    {
+      "path": "batches/vk_batch24.py",
+      "category": "batches",
+      "bytes": 17961,
+      "sha256": "3f971cf98a72a807a0efb37e908028d37baa6a5dfaada97f6ff0bb24bad8a284"
+    },
+    {
+      "path": "batches/vk_batch25.py",
+      "category": "batches",
+      "bytes": 19775,
+      "sha256": "11abdc92e809f882979ff22a4fafceb59185bf0d7041d92df3b263b561ff6d7f"
+    },
+    {
+      "path": "batches/vk_batch25_fix.py",
+      "category": "batches",
+      "bytes": 8306,
+      "sha256": "c190b668246a76c7b8eb755af2c9cd65174c7c5458b7d7e22b05782d1aaf97ed"
+    },
+    {
+      "path": "batches/vk_batch25_fix2.py",
+      "category": "batches",
+      "bytes": 4550,
+      "sha256": "fc8261f58c5847879a46ecb929246aaf2f752232f6510457888f7a72b8c0749b"
+    },
+    {
+      "path": "batches/vk_batch25_fix3.py",
+      "category": "batches",
+      "bytes": 5945,
+      "sha256": "6865f51dfe09f3773338a36222ff4be6d287968b6ce3fbee746f641f42d40f56"
+    },
+    {
+      "path": "batches/vk_batch5.py",
+      "category": "batches",
+      "bytes": 46379,
+      "sha256": "3fc1c0fe0c95df228465415c3560a0c652c4042cfc928c059906d0e6ef0d8b3f"
+    },
+    {
+      "path": "batches/vk_batch6.py",
+      "category": "batches",
+      "bytes": 63290,
+      "sha256": "60711ce70f62e2567fc89c2ff5ada67b4bafb768e4e23794b8fe93579aa9e6d4"
+    },
+    {
+      "path": "batches/vk_batch7.py",
+      "category": "batches",
+      "bytes": 8520,
+      "sha256": "6394f6b1321377b3872e2c8d6365abd354862a1ed145d14bedb6af2d36041719"
+    },
+    {
+      "path": "batches/vk_batch8.py",
+      "category": "batches",
+      "bytes": 18395,
+      "sha256": "56d4e8954c96e5368bcc2c09af0bd2e9f66ac663d6caf05d9a42d65c058e69e8"
+    },
+    {
+      "path": "batches/vk_fix_batch17_module.py",
+      "category": "batches",
+      "bytes": 2886,
+      "sha256": "c5b051924bc3c91f68a9c805cd8f0d68518cb294e701b30ad7897e15982e6d85"
+    },
+    {
+      "path": "batches/vk_fix_count_clamp.py",
+      "category": "batches",
+      "bytes": 2975,
+      "sha256": "249d2fac16c8cfb7368cf344f6a11662b2cd0e201f79e82f161cfcfa59f11108"
+    },
+    {
+      "path": "batches/vk_fix_static_field_access.py",
+      "category": "batches",
+      "bytes": 5276,
+      "sha256": "0d9b5cf827297c698656c86ffd4bfa6c2254ef22ee6d398ae63330b6c5423795"
+    },
+    {
+      "path": "generators/gen_sdl_files.py",
+      "category": "generators",
+      "bytes": 6310,
+      "sha256": "94d7a2003a81cb745f2450212c8c9b5e805bf52dc29bc880fb7c831602cb0d95"
+    },
+    {
+      "path": "generators/vk_drop_functions.py",
+      "category": "generators",
+      "bytes": 9611,
+      "sha256": "9470d7f31055a747eebb893fee193e1c6679e902607189eb3e69e14dfe3f4abc"
+    },
+    {
+      "path": "generators/vk_feature_versions.py",
+      "category": "generators",
+      "bytes": 3914,
+      "sha256": "6f69487bf684d248dbdcd219ac3c96738414c3d09ed27aee59bf1ba629d77f21"
+    },
+    {
+      "path": "generators/vk_gap.py",
+      "category": "generators",
+      "bytes": 8014,
+      "sha256": "304f54e45e911fef06c5709e8b9013e0c2a969fbbc904b7c27cbfc48525980c6"
+    },
+    {
+      "path": "generators/vk_gen.py",
+      "category": "generators",
+      "bytes": 62240,
+      "sha256": "3f5aa326d29842176d316e17449cb407c73f001d96016c0d3e2d11b44e3580d2"
+    },
+    {
+      "path": "generators/vk_gen_features.py",
+      "category": "generators",
+      "bytes": 9150,
+      "sha256": "8286db8a17b8f29b6e4466d13fb8750c5e122f93863d8bc73c94aea6284d7fdd"
+    },
+    {
+      "path": "generators/vk_gen_format_constants.py",
+      "category": "generators",
+      "bytes": 4523,
+      "sha256": "3a66e0f8a2bcbc9cf8145bcd19620bc897563cf51a3f0f6323d1f24a3cb732c7"
+    },
+    {
+      "path": "generators/vk_gen_from_xml.py",
+      "category": "generators",
+      "bytes": 77794,
+      "sha256": "ef5151fb65eef7e0c2ce248e53bce00f21fdeab58402d05581a01371c0ee6487"
+    },
+    {
+      "path": "generators/vk_gen_object_type.py",
+      "category": "generators",
+      "bytes": 2683,
+      "sha256": "2a70f52f10d004a8904cdbe2c87d10bcdc1cbc65a4014d11d29ced87911a2f9a"
+    },
+    {
+      "path": "generators/vk_gen_properties.py",
+      "category": "generators",
+      "bytes": 4233,
+      "sha256": "7e88f5c4cda2cf8cfcddc4c88b9be3399fb3918ba1d506e30ab25d517114305b"
+    },
+    {
+      "path": "generators/vk_regen_batch.py",
+      "category": "generators",
+      "bytes": 4579,
+      "sha256": "4d97461268ca3ec733c49fad53ee39ad4c0c89e0c44b05bce5de8ffeb5e87833"
+    },
+    {
+      "path": "generators/vk_restore_baseline.py",
+      "category": "generators",
+      "bytes": 3476,
+      "sha256": "d4f0a95a480ea247f38706447050a49dcfad6bbd63a9c0f5784bde1548749ac1"
+    },
+    {
+      "path": "generators/vk_restore_presplice.py",
+      "category": "generators",
+      "bytes": 1237,
+      "sha256": "044324165f1afc76a5e61af785c520f6d4345e940979b128459179b2cba803bc"
+    },
+    {
+      "path": "generators/vk_splice.py",
+      "category": "generators",
+      "bytes": 5145,
+      "sha256": "f1742c0aefd3b0e1c886cc25422d368ad059274b98d2ab74c46c00c14adf30c4"
+    },
+    {
+      "path": "generators/vk_splice_batch.py",
+      "category": "generators",
+      "bytes": 8216,
+      "sha256": "9715eab1d7eb5b57466cd437e1ac766c8f9ad7ed4826900bd42def4b212a716b"
+    },
+    {
+      "path": "misc/cv.py",
+      "category": "misc",
+      "bytes": 1677,
+      "sha256": "8a2e1631d4171eb3eb2ae925f0c8e777df6f3249c860c8968a8985fc146047b3"
+    },
+    {
+      "path": "misc/cv_parse.py",
+      "category": "misc",
+      "bytes": 6030,
+      "sha256": "e3bebc5d492688e9aab9810ce64d6c669f7aad83384601bb7449112839b031df"
+    },
+    {
+      "path": "misc/dbi_modules.py",
+      "category": "misc",
+      "bytes": 2915,
+      "sha256": "b527f8a293caaba278c63630815be3c5805af0312b3864c41ece8775faf288d8"
+    },
+    {
+      "path": "misc/find_ctx.py",
+      "category": "misc",
+      "bytes": 413,
+      "sha256": "8937acce5a7471880e2dfcb286ed481de3f2cf86d813ca7e74e1c5b1c2af9442"
+    },
+    {
+      "path": "misc/find_vk_module.py",
+      "category": "misc",
+      "bytes": 1756,
+      "sha256": "f64f61556ad8ed26adcb5349a6d2a55cebd649e34229f60559e56f2a9c15ec6b"
+    },
+    {
+      "path": "misc/msf_parse.py",
+      "category": "misc",
+      "bytes": 3936,
+      "sha256": "713d42a0adcab34e0bce2d4dff4644db390707305cccb6eefdfd513a62e7c2c3"
+    },
+    {
+      "path": "misc/peek_obj.py",
+      "category": "misc",
+      "bytes": 419,
+      "sha256": "9fb4d556a51c59bbaa23c665b0178aaf5dd1635525f0afcd09640864070136bd"
+    },
+    {
+      "path": "snapshots/vk-command-versions.json",
+      "category": "snapshots",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "path": "snapshots/vk-feature-versions.json",
+      "category": "snapshots",
+      "bytes": 17346,
+      "sha256": "7d044f3264fa16d3f03889c9399630c255d7d4bd82ad8842bbabc2d20ee8a02f"
+    },
+    {
+      "path": "snapshots/vk-gap-VK_VERSION_1_1.json",
+      "category": "snapshots",
+      "bytes": 5055,
+      "sha256": "6e6c17b1c982522e68ec646573ecf6b3ff8af1443964e3713e8efb7b43046e67"
+    },
+    {
+      "path": "snapshots/vk-gap-VK_VERSION_1_2.json",
+      "category": "snapshots",
+      "bytes": 5440,
+      "sha256": "c3751dbc4200e5e4c41c45e1feed11c8f0db359918ed96cc2d4a2827c1233b09"
+    },
+    {
+      "path": "snapshots/vk-gap-VK_VERSION_1_3.json",
+      "category": "snapshots",
+      "bytes": 8768,
+      "sha256": "de9eecac2c91469db3fca90e356296528ccbaf30b99b88217a9d4e10683b2bee"
+    },
+    {
+      "path": "snapshots/vk-gap.json",
+      "category": "snapshots",
+      "bytes": 3988,
+      "sha256": "f2807c16066cc562b37f9cbc82d5b72d8cc68b4b237368f1f142c565bea30e72"
+    },
+    {
+      "path": "snapshots/vk-inventory.json",
+      "category": "snapshots",
+      "bytes": 199913,
+      "sha256": "4d2369bf28aecc9d8fa57a8e19fcba321eed8a22eb000d7417f6c8e9ff9c487b"
+    },
+    {
+      "path": "templates/cpp_feature_table.txt",
+      "category": "templates",
+      "bytes": 39322,
+      "sha256": "ddca679aa00fe25fa08201fe63968e911c696079fa1a49b28eb4711e5c493f89"
+    },
+    {
+      "path": "templates/cpp_hlprim.txt",
+      "category": "templates",
+      "bytes": 544,
+      "sha256": "809de429af645f0066408f3ddb8dfa0b33643ca147b4151c36b269b0ad6c0a58"
+    },
+    {
+      "path": "templates/cpp_impl.txt",
+      "category": "templates",
+      "bytes": 21914,
+      "sha256": "365a9772cfedb574de340ff5b6d5e77bfaca3e2116922a452bfe32de33b27747"
+    },
+    {
+      "path": "templates/cpp_impl_helpers_parked.txt",
+      "category": "templates",
+      "bytes": 53095,
+      "sha256": "25e674f0aec98c6142b496d4fc6ba29e7e69b6bc328a67b6487343bcbd1a5e3f"
+    },
+    {
+      "path": "templates/cpp_prime.txt",
+      "category": "templates",
+      "bytes": 246,
+      "sha256": "438f9f7df504caab3348ba06fb5ff362ed0ebc57e3207f9dd98991547bdea278"
+    },
+    {
+      "path": "templates/cpp_stub.txt",
+      "category": "templates",
+      "bytes": 2541,
+      "sha256": "1101e161dcf96ace08a4eaecc658fbfff580ad0cd16ed993c3730f7bf518f844"
+    },
+    {
+      "path": "templates/hx_callable.txt",
+      "category": "templates",
+      "bytes": 1105,
+      "sha256": "28df795f0ffc4c8920235a6f94efa306da896c6c3a7961283055faba4361579e"
+    },
+    {
+      "path": "templates/hx_decl.txt",
+      "category": "templates",
+      "bytes": 1146,
+      "sha256": "f94989a0e468759804f0f9ee4fdd9debd3ac018097f368aa29f3511bb39d43f8"
+    },
+    {
+      "path": "templates/hx_feature_classes.txt",
+      "category": "templates",
+      "bytes": 17749,
+      "sha256": "b27431cdcc24cf466f2665618984841840b65acbc7b5b52b2d06a389c6d14b7e"
+    },
+    {
+      "path": "templates/hx_hlnative.txt",
+      "category": "templates",
+      "bytes": 1534,
+      "sha256": "feab06c982d0d54cf131d01ab93e83d7ff9a91e13635d52250a68fd63cf450f4"
+    },
+    {
+      "path": "templates/hx_load.txt",
+      "category": "templates",
+      "bytes": 550,
+      "sha256": "b5df82294f777df0d7d83a86b7aa03b53ceefe277494cf63ae7d0440d5e04a13"
+    },
+    {
+      "path": "templates/VKStructureType.hx",
+      "category": "templates",
+      "bytes": 100399,
+      "sha256": "08bf15424ea8d7b10fb6beabb61f335b7ea73d6e4ab9735bfb74cd8bf8499ac6"
+    },
+    {
+      "path": "validators/api_compat_scan.py",
+      "category": "validators",
+      "bytes": 4144,
+      "sha256": "41fef38229914fbf5df46c6995a750df398a240ff8b40507248ab66412fff466"
+    },
+    {
+      "path": "validators/perf_changecheck.py",
+      "category": "validators",
+      "bytes": 8187,
+      "sha256": "0a1b08a9436691945f14eb4f6a2ca449b5b8736d719de8111a789674cd88a589"
+    },
+    {
+      "path": "validators/perf_threadcheck.py",
+      "category": "validators",
+      "bytes": 2772,
+      "sha256": "20aeff4c46bbbd24fd503661cd432b26b03a62be415cabe4027b4c86d47b1070"
+    },
+    {
+      "path": "validators/pp_structure.py",
+      "category": "validators",
+      "bytes": 1671,
+      "sha256": "8751af154ec2a3744e7cae3144e388353e96438f3f6b58297aab2d90d4055f81"
+    },
+    {
+      "path": "validators/vk_callsites.py",
+      "category": "validators",
+      "bytes": 3665,
+      "sha256": "aad7ff496f12d4b86cb0ac3559b9573601cea2b3e0520ab65dec517763edbe5d"
+    },
+    {
+      "path": "validators/vk_encoding.py",
+      "category": "validators",
+      "bytes": 4863,
+      "sha256": "5ac724a16e1f2bc303230237b8546148d39d124640e016ec203d68af53e45773"
+    },
+    {
+      "path": "validators/vk_ffi_side_check.py",
+      "category": "validators",
+      "bytes": 4757,
+      "sha256": "0fdb4581e0b1999d9d05bffd553a1f15761970c8e32a7e072cb365e0a2e792d0"
+    },
+    {
+      "path": "validators/vk_fieldcheck.py",
+      "category": "validators",
+      "bytes": 5618,
+      "sha256": "a93254cebaa38f6fb6bc3fb234d26c7dabb0776615990b52dfd3e27d94674504"
+    },
+    {
+      "path": "validators/vk_haxecheck.py",
+      "category": "validators",
+      "bytes": 22839,
+      "sha256": "2664a347b2a5f53e77ccfe4f117de0fb1ef1b180feecc20162a979429ac6c639"
+    },
+    {
+      "path": "validators/vk_selfcheck.py",
+      "category": "validators",
+      "bytes": 9245,
+      "sha256": "166e1e42eaeb9fdd20384ee4d4ee5a71458afcb0bf755fe84b9aa80c90be292f"
+    },
+    {
+      "path": "validators/vk_smoke_gate.py",
+      "category": "validators",
+      "bytes": 6411,
+      "sha256": "190e3f2b3b92dc2145b0313d0748337de0cba067e11bf5a6716270bc99ec329e"
+    },
+    {
+      "path": "validators/vk_smoke_gate_android.py",
+      "category": "validators",
+      "bytes": 5172,
+      "sha256": "2d973d5896e9a704cff3f84688242c69cb9b5ae38d3634a90f4fd7dcb7c1884f"
+    },
+    {
+      "path": "validators/vk_validate.py",
+      "category": "validators",
+      "bytes": 23463,
+      "sha256": "33f94a4c4746f7bc18a3d9bd9d186f4bae5a94620d0c8fd335fac245d41649b0"
+    }
+  ]
+}

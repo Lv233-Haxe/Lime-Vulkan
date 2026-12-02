@@ -1,0 +1,9 @@
+	@:cffi private static function lime_vk_cmd_bind_index_buffer_2(handle:Dynamic, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, commandBufferHigh:Int, commandBufferLow:Int, bufferHigh:Int, bufferLow:Int, offsetHigh:Int, offsetLow:Int, sizeHigh:Int, sizeLow:Int, indexType:Int):Bool;
+
+	@:cffi private static function lime_vk_cmd_set_line_stipple(handle:Dynamic, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, commandBufferHigh:Int, commandBufferLow:Int, lineStippleFactor:Int, lineStipplePattern:Int):Bool;
+
+	@:cffi private static function lime_vk_get_image_subresource_layout_2(handle:Dynamic, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, imageHigh:Int, imageLow:Int, pSubresource:Array<Dynamic>):Dynamic;
+
+	@:cffi private static function lime_vk_transition_image_layout(handle:Dynamic, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, transitionCountIn:Int, pTransitions:Array<Dynamic>):Bool;
+
+	@:cffi private static function lime_vk_unmap_memory_2(handle:Dynamic, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, pMemoryUnmapInfo:Array<Dynamic>):Bool;

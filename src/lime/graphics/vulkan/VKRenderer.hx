@@ -12,10 +12,16 @@ import lime.graphics.vulkan.VKImageView;
 import lime.graphics.vulkan.VKPhysicalDevice;
 import lime.graphics.vulkan.VKQueue;
 import lime.graphics.vulkan.VKQueueFamilyInfo;
+#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+import lime.graphics.vulkan.VKRenderFrame;
+import lime.graphics.vulkan.VKRenderSubmission;
+import lime.graphics.vulkan.VKRenderThread;
+#end
 import lime.graphics.vulkan.VKRenderPass;
 import lime.graphics.vulkan.VKSemaphore;
 import lime.graphics.vulkan.VKSurface;
 import lime.graphics.vulkan.VKSwapchain;
+import lime.graphics.vulkan.VKThreadedRecorder;
 import lime.math.Vector2;
 #end
 #if (!lime_doc_gen || lime_cffi)
@@ -87,9 +93,103 @@ class VKRenderer
 		NOT a queue-wide wait, which would also block on the previous PRESENT and halve the
 		frame rate of unlocked-framerate games), then resets the command pool.
 	**/
+	private function __ensureRenderFinishedSemaphores():Void
+	{
+		if (__device == null || __swapchain == null) return;
+		if (__renderFinishedByImage == null) __renderFinishedByImage = [];
+		var count = Math.max(8, __swapchain.imageCount);
+		while (__renderFinishedByImage.length < count)
+		{
+			__renderFinishedByImage.push(__device.createSemaphore());
+		}
+	}
+
+	private function __installRenderThread():Void
+	{
+		#if (!macro && lime_cffi && lime_vulkan && (cpp || hl))
+		if (__renderThread == null && __device != null && __swapchain != null)
+		{
+			if (VKRenderThread.install(this)) __renderThread = VKRenderThread.current;
+		}
+		#end
+	}
+
+	private function __stopRenderThread():Void
+	{
+		#if (!macro && lime_cffi && lime_vulkan && (cpp || hl))
+		if (__renderThread != null)
+		{
+			var renderThread = __renderThread;
+			renderThread.shutdown();
+			try { __device.waitIdle(); } catch (e:Dynamic) {}
+			renderThread.disposeResources();
+			__renderThread = null;
+		}
+		__activeFrame = null;
+		#end
+	}
+
 	public function prepareFrame():Void
 	{
 		if (__device == null) return;
+
+		#if (!macro && lime_cffi && lime_vulkan && (cpp || hl))
+		if (__activeFrame != null)
+		{
+			if (__renderThread != null) __renderThread.cancelFrame(__activeFrame);
+			__activeFrame = null;
+			__imageIndex = -1;
+			passOpen = false;
+		}
+
+		var swapchainOutOfDate = __swapchainOutOfDate;
+		__swapchainOutOfDate = false;
+		if (__renderThread != null && __renderThread.consumeSwapchainOutOfDate()) swapchainOutOfDate = true;
+		if (swapchainOutOfDate)
+		{
+			if (!resizeDevice()) __swapchainOutOfDate = true;
+		}
+
+		if (__renderThread != null)
+		{
+			if (__renderThread.hasFailed())
+			{
+				__stopRenderThread();
+			}
+			else
+			{
+				var frame = __renderThread.acquireFrame();
+				if (frame != null)
+				{
+					__activeFrame = frame;
+					__imageIndex = frame.imageIndex;
+					return;
+				}
+
+				if (__renderThread.consumeSwapchainOutOfDate())
+				{
+					if (resizeDevice())
+					{
+						if (__renderThread != null)
+						{
+							frame = __renderThread.acquireFrame();
+							if (frame != null)
+							{
+								__activeFrame = frame;
+								__imageIndex = frame.imageIndex;
+								return;
+							}
+						}
+					}
+					else
+					{
+						__swapchainOutOfDate = true;
+					}
+				}
+				__stopRenderThread();
+			}
+		}
+		#end
 
 		// UNSIGNALED at creation: this fence is submitted for the FIRST time this frame
 		// and must not be in the SIGNALED state (VUID-vkQueueSubmit-fence-00063). Every
@@ -110,6 +210,7 @@ class VKRenderer
 			}
 
 			if (__commandPool != null) __commandPool.reset();
+			if (__threadedRecorder != null) __threadedRecorder.reset();
 			__poolDirty = false;
 			__fenceArmed = false;
 		}
@@ -119,6 +220,52 @@ class VKRenderer
 	{
 		__poolDirty = true;
 	}
+
+	#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+	public function submitOrdered(commandBuffer:VKCommandBuffer, waitSemaphore:VKSemaphore = null, signalSemaphore:VKSemaphore = null,
+			fence:VKFence = null, waitStageMask:Int = VK.PIPELINE_STAGE_COLOR_ATTACHMENT_OUTPUT_BIT):VKRenderSubmission
+	{
+		if (__renderThread != null && __renderThread.isRunning())
+		{
+			return __renderThread.submitExternal(commandBuffer, waitSemaphore, signalSemaphore, fence, waitStageMask);
+		}
+
+		var job = new VKRenderSubmission(commandBuffer, waitSemaphore, signalSemaphore, fence, waitStageMask);
+		var submitted = false;
+		try
+		{
+			submitted = __queue.submitSynced(commandBuffer, waitSemaphore, signalSemaphore, fence, waitStageMask);
+		}
+		catch (e:Dynamic)
+		{
+			trace("[VKRenderer] ordered submit threw: " + Std.string(e));
+		}
+		job.complete(submitted);
+		return job;
+	}
+
+	public function submitOrderedAndWait(commandBuffer:VKCommandBuffer, fence:VKFence,
+			waitStageMask:Int = VK.PIPELINE_STAGE_COLOR_ATTACHMENT_OUTPUT_BIT):Bool
+	{
+		var job = submitOrdered(commandBuffer, null, null, fence, waitStageMask);
+		if (!job.waitSubmitted() || fence == null) return job.submitted;
+		if (!fence.wait(haxe.Int64.make(0x7FFFFFFF, -1))) return false;
+		fence.reset();
+		return true;
+	}
+	#end
+
+	public var renderThreadActive(get, never):Bool;
+
+	public function get_renderThreadActive():Bool
+	{
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		return __renderThread != null && __renderThread.isRunning();
+		#else
+		return false;
+		#end
+	}
+
 	private var __commandPool:VKCommandPool;
 	private var __context:lime.graphics.VulkanRenderContext;
 	private var __device:VKDevice;
@@ -126,6 +273,7 @@ class VKRenderer
 	private var __beginDrawFailures:Int;
 	private var __imageAvailable:VKSemaphore;
 	private var __imageIndex:Int;
+	private var __swapchainOutOfDate:Bool;
 	private var __imageViews:Array<VKImageView>;
 	private var __instance:lime.graphics.vulkan.VKInstance;
 	private var __physicalDevice:VKPhysicalDevice;
@@ -152,6 +300,16 @@ class VKRenderer
 	private var __swapchain:VKSwapchain;
 	private var __height:Int;
 	private var __width:Int;
+
+	// Persistent threaded recorder: created once per worker-count change so pool
+	// allocation is not a per-frame cost. Pools are reset in prepareFrame() via
+	// __poolDirty, together with the renderer's own pool.
+	private var __threadedRecorder:VKThreadedRecorder;
+	private var __threadedWorkers:Int = 0;
+	#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+	private var __renderThread:VKRenderThread;
+	private var __activeFrame:VKRenderFrame;
+	#end
 	#end
 
 	@:allow(lime.graphics.VulkanRenderContext)
@@ -242,7 +400,12 @@ class VKRenderer
 			}
 
 			var ready = createSwapchainResources();
-			if (ready) current = this;
+			if (ready)
+			{
+				current = this;
+				__ensureRenderFinishedSemaphores();
+				__installRenderThread();
+			}
 			return ready;
 		}
 		catch (e:Dynamic)
@@ -295,7 +458,18 @@ class VKRenderer
 		}
 		else
 		{
-			__swapchain = __swapchain.recreate(width, height);
+			var oldSwapchain = __swapchain;
+			var recreated = oldSwapchain.recreate(width, height);
+			if (recreated != null)
+			{
+				__swapchain = recreated;
+				oldSwapchain.dispose();
+			}
+			else
+			{
+				__info = "VKRenderer: recreateSwapchain failed (" + VK.getLastError() + ")";
+				return false;
+			}
 		}
 
 		if (__swapchain == null) { __info = "VKRenderer: createSwapchain failed (" + VK.getLastError() + ")"; return false; }
@@ -387,6 +561,17 @@ class VKRenderer
 	{
 		if (__device == null) return false;
 
+		var renderThread:Dynamic = null;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		renderThread = __renderThread;
+		if (renderThread != null)
+		{
+			renderThread.shutdown();
+			__renderThread = null;
+			__activeFrame = null;
+		}
+		#end
+
 		// the previous frame's command buffer may still be executing and referencing the
 		// render pass / framebuffers / swapchain about to be destroyed -- drain first
 		try
@@ -394,10 +579,18 @@ class VKRenderer
 			__device.waitIdle();
 		}
 		catch (e:Dynamic) {}
+		if (renderThread != null) renderThread.disposeResources();
 
 		try
 		{
-			return createSwapchainResources();
+			var resized = createSwapchainResources();
+			if (resized)
+			{
+				__swapchainOutOfDate = false;
+				__ensureRenderFinishedSemaphores();
+				__installRenderThread();
+			}
+			return resized;
 		}
 		catch (e:Dynamic)
 		{
@@ -416,56 +609,74 @@ class VKRenderer
 		if (__device == null) { __checkTrace("device"); return null; }
 		if (__swapchain == null) { __checkTrace("swapchain"); return null; }
 		if (__renderPass == null) { __checkTrace("renderPass"); return null; }
-		if (__commandPool == null) { __checkTrace("commandPool"); return null; }
-		if (__commandBuffer == null) { __checkTrace("commandBuffer"); return null; }
+		var commandBuffer = __commandBuffer;
+		var commandPool = __commandPool;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		if (__activeFrame != null)
+		{
+			commandBuffer = __activeFrame.commandBuffer;
+			commandPool = __activeFrame.pool;
+		}
+		#end
+		if (commandPool == null) { __checkTrace("commandPool"); return null; }
+		if (commandBuffer == null) { __checkTrace("commandBuffer"); return null; }
+		var threaded = false;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		threaded = __activeFrame != null;
+		#end
 
 		// the frame fence was waited/reset in prepareFrame() -- the command pool is clean
 		if (__framebuffers == null || __framebuffers.length == 0) { __checkTrace("framebuffers"); return null; }
 
 		try
 		{
-			// acquire with a rotating semaphore; the render-finished semaphore is per image,
-			// because a binary semaphore used for acquire may still be held by a presentation
-			// of the SAME image (VUID-vkAcquireNextImageKHR-semaphore-01779)
-			if (__acquireSemaphores == null)
+			if (!threaded)
 			{
-				__acquireSemaphores = [];
-				for (i in 0...8) __acquireSemaphores.push(__device.createSemaphore());
-			}
-
-			__acquireIndex = (__acquireIndex + 1) % 8;
-			var acquired = __swapchain.acquireNextImage(__acquireSemaphores[__acquireIndex], null);
-
-			if (acquired == null || acquired.result < 0 || acquired.result > 1)
-			{
-				__beginDrawFailures++;
-				if (__beginDrawFailures <= 3 || __beginDrawFailures % 300 == 0)
+				// acquire with a rotating semaphore; the render-finished semaphore is per image,
+				// because a binary semaphore used for acquire may still be held by a presentation
+				// of the SAME image (VUID-vkAcquireNextImageKHR-semaphore-01779)
+				if (__acquireSemaphores == null)
 				{
-					trace('[VKRenderer] acquire returned ' + (acquired == null ? "null" : Std.string(acquired.result))
-						+ ' (x$__beginDrawFailures, images=${__framebuffers.length}, ${__width}x${__height})');
+					__acquireSemaphores = [];
+					for (i in 0...8) __acquireSemaphores.push(__device.createSemaphore());
 				}
-				return null;
-			}
 
-			__beginDrawFailures = 0;
-			__imageIndex = acquired.imageIndex;
+				__acquireIndex = (__acquireIndex + 1) % 8;
+				var acquired = __swapchain.acquireNextImage(__acquireSemaphores[__acquireIndex], null);
 
-			if (__imageIndex < 0 || __imageIndex >= __framebuffers.length)
-			{
-				trace('[VKRenderer] acquire returned out-of-range image index $__imageIndex of ${__framebuffers.length}');
-				return null;
+				if (acquired == null || acquired.result < 0 || acquired.result > 1)
+				{
+					if (acquired != null && acquired.result == VK.ERROR_OUT_OF_DATE_KHR) __swapchainOutOfDate = true;
+					__beginDrawFailures++;
+					if (__beginDrawFailures <= 3 || __beginDrawFailures % 300 == 0)
+					{
+						trace('[VKRenderer] acquire returned ' + (acquired == null ? "null" : Std.string(acquired.result))
+							+ ' (x$__beginDrawFailures, images=${__framebuffers.length}, ${__width}x${__height})');
+					}
+					return null;
+				}
+
+				__beginDrawFailures = 0;
+				__imageIndex = acquired.imageIndex;
+
+				if (__imageIndex < 0 || __imageIndex >= __framebuffers.length)
+				{
+					trace('[VKRenderer] acquire returned out-of-range image index $__imageIndex of ${__framebuffers.length}');
+					return null;
+				}
+				if (acquired.result == VK.SUBOPTIMAL_KHR) __swapchainOutOfDate = true;
 			}
 
 			// the command pool was reset in prepareFrame() after the frame fence confirmed
 			// the previous frame's work has completed
 
-			if (!__commandBuffer.begin())
+			if (!commandBuffer.begin())
 			{
 				trace("[VKRenderer] commandBuffer.begin() failed (" + VK.getLastError() + ")");
 				return null;
 			}
 
-			if (!__commandBuffer.beginRenderPass(__renderPass, __framebuffers[__imageIndex], __width, __height, red, green, blue, alpha))
+			if (!commandBuffer.beginRenderPass(__renderPass, __framebuffers[__imageIndex], __width, __height, red, green, blue, alpha))
 			{
 				trace("[VKRenderer] beginRenderPass failed (" + VK.getLastError() + ")");
 				return null;
@@ -477,13 +688,13 @@ class VKRenderer
 			// and scissor as dynamic state, and `beginRenderPass()` does not set them -- with
 			// dynamic state left unset the geometry is clipped away entirely (an invisible
 			// draw with a fully working pipeline).
-			if (!__commandBuffer.setViewport(0, 0, __width, __height) || !__commandBuffer.setScissor(0, 0, __width, __height))
+			if (!commandBuffer.setViewport(0, 0, __width, __height) || !commandBuffer.setScissor(0, 0, __width, __height))
 			{
 				trace("[VKRenderer] setViewport/setScissor failed (" + VK.getLastError() + ")");
 				return null;
 			}
 
-			return __commandBuffer;
+			return commandBuffer;
 		}
 		catch (e:Dynamic)
 		{
@@ -501,9 +712,13 @@ class VKRenderer
 	**/
 	public function suspendPass():Bool
 	{
-		if (!passOpen || __commandBuffer == null) return false;
+		var commandBuffer = __commandBuffer;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		if (__activeFrame != null) commandBuffer = __activeFrame.commandBuffer;
+		#end
+		if (!passOpen || commandBuffer == null) return false;
 
-		if (!__commandBuffer.endRenderPass()) return false;
+		if (!commandBuffer.endRenderPass()) return false;
 		passOpen = false;
 		return true;
 	}
@@ -515,17 +730,21 @@ class VKRenderer
 	**/
 	public function resumePass():Bool
 	{
-		if (passOpen || __commandBuffer == null || __loadRenderPass == null) return false;
+		var commandBuffer = __commandBuffer;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		if (__activeFrame != null) commandBuffer = __activeFrame.commandBuffer;
+		#end
+		if (passOpen || commandBuffer == null || __loadRenderPass == null) return false;
 		if (__imageIndex < 0 || __imageIndex >= __framebuffers.length) return false;
 
 		// clear values are ignored by the LOAD pass
-		if (!__commandBuffer.beginRenderPass(__loadRenderPass, __framebuffers[__imageIndex], __width, __height, 0, 0, 0, 0))
+		if (!commandBuffer.beginRenderPass(__loadRenderPass, __framebuffers[__imageIndex], __width, __height, 0, 0, 0, 0))
 		{
 			trace("[VKRenderer] resumePass: beginRenderPass(load) failed (" + VK.getLastError() + ")");
 			return false;
 		}
 
-		if (!__commandBuffer.setViewport(0, 0, __width, __height) || !__commandBuffer.setScissor(0, 0, __width, __height))
+		if (!commandBuffer.setViewport(0, 0, __width, __height) || !commandBuffer.setScissor(0, 0, __width, __height))
 		{
 			trace("[VKRenderer] resumePass: setViewport/setScissor failed (" + VK.getLastError() + ")");
 			return false;
@@ -533,6 +752,67 @@ class VKRenderer
 
 		passOpen = true;
 		return true;
+	}
+
+	/**
+		Records a frame's draw commands on `workerCount` threads and gathers them
+		into the primary command buffer returned by `beginDraw()`.
+
+		Call between `beginDraw()` and `endDraw()` while the main render pass is
+		open. The callback receives the worker index and that worker's secondary
+		command buffer; it must issue draw/bind commands only (one pool per worker
+		is guaranteed). The frame fence, per-image semaphore and present flow are
+		unchanged -- `endDraw()` still owns submission.
+	**/
+	public function recordThreaded(commandBuffer:VKCommandBuffer, assign:Int->VKCommandBuffer->Void,
+			workerCount:Int = 2):Bool
+	{
+		#if (!macro && lime_cffi && lime_vulkan)
+		if (__device == null || commandBuffer == null || !commandBuffer.isValid() || !passOpen || assign == null) return false;
+
+		try
+		{
+			if (workerCount < 1) workerCount = 1;
+			var frame:Dynamic = null;
+			#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+			frame = __activeFrame;
+			#end
+			var recorder = frame != null ? frame.threadedRecorder : __threadedRecorder;
+			var recorderWorkers = frame != null ? frame.threadedWorkers : __threadedWorkers;
+			if (recorder == null || recorderWorkers != workerCount)
+			{
+				if (recorder != null) recorder.dispose();
+				recorder = new VKThreadedRecorder(__device, __queueFamily, workerCount, VK.COMMAND_BUFFER_LEVEL_SECONDARY);
+				if (frame != null)
+				{
+					frame.threadedRecorder = recorder;
+					frame.threadedWorkers = workerCount;
+				}
+				else
+				{
+					__threadedRecorder = recorder;
+					__threadedWorkers = workerCount;
+				}
+			}
+			if (!recorder.isValid()) return false;
+
+			// The framebuffer depends on the acquired swapchain image, so refresh
+			// the secondary buffers' inheritance on every frame.
+			var framebuffer = __imageIndex >= 0 && __imageIndex < __framebuffers.length ? __framebuffers[__imageIndex] : null;
+			recorder.configure(__renderPass, framebuffer, 0);
+
+			if (!recorder.record(assign)) return false;
+			return commandBuffer.executeCommands(recorder.commandBuffers);
+		}
+		catch (e:Dynamic)
+		{
+			__info = "VKRenderer.recordThreaded: " + Std.string(e);
+			trace("[VKRenderer] recordThreaded threw: " + __info);
+			return false;
+		}
+		#end
+
+		return false;
 	}
 
 	/**
@@ -549,10 +829,39 @@ class VKRenderer
 			// when it is actually open
 			if (passOpen)
 			{
-				commandBuffer.endRenderPass();
+				if (!commandBuffer.endRenderPass())
+				{
+					#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+					if (__activeFrame != null && __renderThread != null) __renderThread.cancelFrame(__activeFrame);
+					__activeFrame = null;
+					#end
+					__imageIndex = -1;
+					passOpen = false;
+					return false;
+				}
 				passOpen = false;
 			}
-			commandBuffer.end();
+			if (!commandBuffer.end())
+			{
+				#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+				if (__activeFrame != null && __renderThread != null) __renderThread.cancelFrame(__activeFrame);
+				__activeFrame = null;
+				#end
+				__imageIndex = -1;
+				return false;
+			}
+
+			#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+			if (__activeFrame != null)
+			{
+				var frame = __activeFrame;
+				__activeFrame = null;
+				__imageIndex = -1;
+				if (__renderThread != null && __renderThread.submitFrame(frame)) return true;
+				if (__renderThread != null) __renderThread.cancelFrame(frame);
+				return false;
+			}
+			#end
 
 			var signalSemaphore = __renderFinishedByImage != null ? __renderFinishedByImage[__imageIndex] : __renderFinished;
 			var waitSemaphore = __acquireSemaphores != null ? __acquireSemaphores[__acquireIndex] : __imageAvailable;
@@ -582,6 +891,11 @@ class VKRenderer
 		}
 		catch (e:Dynamic)
 		{
+			#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+			if (__activeFrame != null && __renderThread != null) __renderThread.cancelFrame(__activeFrame);
+			__activeFrame = null;
+			#end
+			__imageIndex = -1;
 			__info = "VKRenderer.endDraw: " + Std.string(e);
 			return false;
 		}
@@ -591,11 +905,23 @@ class VKRenderer
 	{
 		if (__device == null) return;
 
+		var renderThread:Dynamic = null;
+		#if (lime_cffi && lime_vulkan && (cpp || hl) && !macro && !lime_doc_gen)
+		renderThread = __renderThread;
+		if (renderThread != null)
+		{
+			renderThread.shutdown();
+			__renderThread = null;
+			__activeFrame = null;
+		}
+		#end
+
 		try
 		{
 			__device.waitIdle();
 		}
 		catch (e:Dynamic) {}
+		if (renderThread != null) renderThread.disposeResources();
 
 		for (framebuffer in __framebuffers)
 		{
@@ -606,7 +932,10 @@ class VKRenderer
 			if (view != null) view.dispose();
 		}
 		if (__renderPass != null) __renderPass.dispose();
+		if (__loadRenderPass != null) { __loadRenderPass.dispose(); __loadRenderPass = null; }
 		if (__swapchain != null) __swapchain.dispose();
+		if (__surface != null) { __surface.dispose(); __surface = null; }
+		if (__threadedRecorder != null) { __threadedRecorder.dispose(); __threadedRecorder = null; __threadedWorkers = 0; }
 		if (__commandPool != null) __commandPool.dispose();
 		if (__frameFence != null) { __frameFence.dispose(); __frameFence = null; }
 		__fenceArmed = false;

@@ -1,0 +1,427 @@
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceDescriptorIndexingFeatures` — 20 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_DESCRIPTOR_INDEXING_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceDescriptorIndexingFeatures
+{
+	public var shaderInputAttachmentArrayDynamicIndexing(default, null):Bool;
+	public var shaderUniformTexelBufferArrayDynamicIndexing(default, null):Bool;
+	public var shaderStorageTexelBufferArrayDynamicIndexing(default, null):Bool;
+	public var shaderUniformBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderSampledImageArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageImageArrayNonUniformIndexing(default, null):Bool;
+	public var shaderInputAttachmentArrayNonUniformIndexing(default, null):Bool;
+	public var shaderUniformTexelBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageTexelBufferArrayNonUniformIndexing(default, null):Bool;
+	public var descriptorBindingUniformBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingSampledImageUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageImageUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingUniformTexelBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageTexelBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingUpdateUnusedWhilePending(default, null):Bool;
+	public var descriptorBindingPartiallyBound(default, null):Bool;
+	public var descriptorBindingVariableDescriptorCount(default, null):Bool;
+	public var runtimeDescriptorArray(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceDescriptorIndexingFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceDescriptorIndexingFeatures = new VKPhysicalDeviceDescriptorIndexingFeatures();
+		shaderInputAttachmentArrayDynamicIndexing = VKFeatureWords.flag (words, 0);
+		shaderUniformTexelBufferArrayDynamicIndexing = VKFeatureWords.flag (words, 1);
+		shaderStorageTexelBufferArrayDynamicIndexing = VKFeatureWords.flag (words, 2);
+		shaderUniformBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 3);
+		shaderSampledImageArrayNonUniformIndexing = VKFeatureWords.flag (words, 4);
+		shaderStorageBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 5);
+		shaderStorageImageArrayNonUniformIndexing = VKFeatureWords.flag (words, 6);
+		shaderInputAttachmentArrayNonUniformIndexing = VKFeatureWords.flag (words, 7);
+		shaderUniformTexelBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 8);
+		shaderStorageTexelBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 9);
+		descriptorBindingUniformBufferUpdateAfterBind = VKFeatureWords.flag (words, 10);
+		descriptorBindingSampledImageUpdateAfterBind = VKFeatureWords.flag (words, 11);
+		descriptorBindingStorageImageUpdateAfterBind = VKFeatureWords.flag (words, 12);
+		descriptorBindingStorageBufferUpdateAfterBind = VKFeatureWords.flag (words, 13);
+		descriptorBindingUniformTexelBufferUpdateAfterBind = VKFeatureWords.flag (words, 14);
+		descriptorBindingStorageTexelBufferUpdateAfterBind = VKFeatureWords.flag (words, 15);
+		descriptorBindingUpdateUnusedWhilePending = VKFeatureWords.flag (words, 16);
+		descriptorBindingPartiallyBound = VKFeatureWords.flag (words, 17);
+		descriptorBindingVariableDescriptorCount = VKFeatureWords.flag (words, 18);
+		runtimeDescriptorArray = VKFeatureWords.flag (words, 19);
+		return vKPhysicalDeviceDescriptorIndexingFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_DESCRIPTOR_INDEXING_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceBufferDeviceAddressFeatures` — 3 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_BUFFER_DEVICE_ADDRESS_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceBufferDeviceAddressFeatures
+{
+	public var bufferDeviceAddress(default, null):Bool;
+	public var bufferDeviceAddressCaptureReplay(default, null):Bool;
+	public var bufferDeviceAddressMultiDevice(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceBufferDeviceAddressFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceBufferDeviceAddressFeatures = new VKPhysicalDeviceBufferDeviceAddressFeatures();
+		bufferDeviceAddress = VKFeatureWords.flag (words, 0);
+		bufferDeviceAddressCaptureReplay = VKFeatureWords.flag (words, 1);
+		bufferDeviceAddressMultiDevice = VKFeatureWords.flag (words, 2);
+		return vKPhysicalDeviceBufferDeviceAddressFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_BUFFER_DEVICE_ADDRESS_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceTimelineSemaphoreFeatures` — 1 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_TIMELINE_SEMAPHORE_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceTimelineSemaphoreFeatures
+{
+	public var timelineSemaphore(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceTimelineSemaphoreFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceTimelineSemaphoreFeatures = new VKPhysicalDeviceTimelineSemaphoreFeatures();
+		timelineSemaphore = VKFeatureWords.flag (words, 0);
+		return vKPhysicalDeviceTimelineSemaphoreFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_TIMELINE_SEMAPHORE_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceHostQueryResetFeatures` — 1 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_HOST_QUERY_RESET_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceHostQueryResetFeatures
+{
+	public var hostQueryReset(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceHostQueryResetFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceHostQueryResetFeatures = new VKPhysicalDeviceHostQueryResetFeatures();
+		hostQueryReset = VKFeatureWords.flag (words, 0);
+		return vKPhysicalDeviceHostQueryResetFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_HOST_QUERY_RESET_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceImagelessFramebufferFeatures` — 1 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_IMAGELESS_FRAMEBUFFER_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceImagelessFramebufferFeatures
+{
+	public var imagelessFramebuffer(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceImagelessFramebufferFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceImagelessFramebufferFeatures = new VKPhysicalDeviceImagelessFramebufferFeatures();
+		imagelessFramebuffer = VKFeatureWords.flag (words, 0);
+		return vKPhysicalDeviceImagelessFramebufferFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_IMAGELESS_FRAMEBUFFER_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceSeparateDepthStencilLayoutsFeatures` — 1 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_SEPARATE_DEPTH_STENCIL_LAYOUTS_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceSeparateDepthStencilLayoutsFeatures
+{
+	public var separateDepthStencilLayouts(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceSeparateDepthStencilLayoutsFeatures
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceSeparateDepthStencilLayoutsFeatures = new VKPhysicalDeviceSeparateDepthStencilLayoutsFeatures();
+		separateDepthStencilLayouts = VKFeatureWords.flag (words, 0);
+		return vKPhysicalDeviceSeparateDepthStencilLayoutsFeatures;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_SEPARATE_DEPTH_STENCIL_LAYOUTS_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceVulkan11Features` — 12 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_VULKAN_1_1_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceVulkan11Features
+{
+	public var storageBuffer16BitAccess(default, null):Bool;
+	public var uniformAndStorageBuffer16BitAccess(default, null):Bool;
+	public var storagePushConstant16(default, null):Bool;
+	public var storageInputOutput16(default, null):Bool;
+	public var multiview(default, null):Bool;
+	public var multiviewGeometryShader(default, null):Bool;
+	public var multiviewTessellationShader(default, null):Bool;
+	public var variablePointersStorageBuffer(default, null):Bool;
+	public var variablePointers(default, null):Bool;
+	public var protectedMemory(default, null):Bool;
+	public var samplerYcbcrConversion(default, null):Bool;
+	public var shaderDrawParameters(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceVulkan11Features
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceVulkan11Features = new VKPhysicalDeviceVulkan11Features();
+		storageBuffer16BitAccess = VKFeatureWords.flag (words, 0);
+		uniformAndStorageBuffer16BitAccess = VKFeatureWords.flag (words, 1);
+		storagePushConstant16 = VKFeatureWords.flag (words, 2);
+		storageInputOutput16 = VKFeatureWords.flag (words, 3);
+		multiview = VKFeatureWords.flag (words, 4);
+		multiviewGeometryShader = VKFeatureWords.flag (words, 5);
+		multiviewTessellationShader = VKFeatureWords.flag (words, 6);
+		variablePointersStorageBuffer = VKFeatureWords.flag (words, 7);
+		variablePointers = VKFeatureWords.flag (words, 8);
+		protectedMemory = VKFeatureWords.flag (words, 9);
+		samplerYcbcrConversion = VKFeatureWords.flag (words, 10);
+		shaderDrawParameters = VKFeatureWords.flag (words, 11);
+		return vKPhysicalDeviceVulkan11Features;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_VULKAN_1_1_FEATURES;
+	}
+}
+
+package lime.graphics.vulkan;
+
+/**
+	`VkPhysicalDeviceVulkan12Features` — 47 boolean features.
+
+	Obtained by asking `VK.getPhysicalDeviceFeatures2` for
+	`VKStructureType.PHYSICAL_DEVICE_VULKAN_1_2_FEATURES` and decoding the returned word array.
+**/
+class VKPhysicalDeviceVulkan12Features
+{
+	public var samplerMirrorClampToEdge(default, null):Bool;
+	public var drawIndirectCount(default, null):Bool;
+	public var storageBuffer8BitAccess(default, null):Bool;
+	public var uniformAndStorageBuffer8BitAccess(default, null):Bool;
+	public var storagePushConstant8(default, null):Bool;
+	public var shaderBufferInt64Atomics(default, null):Bool;
+	public var shaderSharedInt64Atomics(default, null):Bool;
+	public var shaderFloat16(default, null):Bool;
+	public var shaderInt8(default, null):Bool;
+	public var descriptorIndexing(default, null):Bool;
+	public var shaderInputAttachmentArrayDynamicIndexing(default, null):Bool;
+	public var shaderUniformTexelBufferArrayDynamicIndexing(default, null):Bool;
+	public var shaderStorageTexelBufferArrayDynamicIndexing(default, null):Bool;
+	public var shaderUniformBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderSampledImageArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageImageArrayNonUniformIndexing(default, null):Bool;
+	public var shaderInputAttachmentArrayNonUniformIndexing(default, null):Bool;
+	public var shaderUniformTexelBufferArrayNonUniformIndexing(default, null):Bool;
+	public var shaderStorageTexelBufferArrayNonUniformIndexing(default, null):Bool;
+	public var descriptorBindingUniformBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingSampledImageUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageImageUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingUniformTexelBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingStorageTexelBufferUpdateAfterBind(default, null):Bool;
+	public var descriptorBindingUpdateUnusedWhilePending(default, null):Bool;
+	public var descriptorBindingPartiallyBound(default, null):Bool;
+	public var descriptorBindingVariableDescriptorCount(default, null):Bool;
+	public var runtimeDescriptorArray(default, null):Bool;
+	public var samplerFilterMinmax(default, null):Bool;
+	public var scalarBlockLayout(default, null):Bool;
+	public var imagelessFramebuffer(default, null):Bool;
+	public var uniformBufferStandardLayout(default, null):Bool;
+	public var shaderSubgroupExtendedTypes(default, null):Bool;
+	public var separateDepthStencilLayouts(default, null):Bool;
+	public var hostQueryReset(default, null):Bool;
+	public var timelineSemaphore(default, null):Bool;
+	public var bufferDeviceAddress(default, null):Bool;
+	public var bufferDeviceAddressCaptureReplay(default, null):Bool;
+	public var bufferDeviceAddressMultiDevice(default, null):Bool;
+	public var vulkanMemoryModel(default, null):Bool;
+	public var vulkanMemoryModelDeviceScope(default, null):Bool;
+	public var vulkanMemoryModelAvailabilityVisibilityChains(default, null):Bool;
+	public var shaderOutputViewportIndex(default, null):Bool;
+	public var shaderOutputLayer(default, null):Bool;
+	public var subgroupBroadcastDynamicId(default, null):Bool;
+
+	public function new()
+	{
+	}
+
+	public static function fromWords(words:Array<Int>):VKPhysicalDeviceVulkan12Features
+	{
+		if (words == null)
+		{
+			return null;
+		}
+
+		var vKPhysicalDeviceVulkan12Features = new VKPhysicalDeviceVulkan12Features();
+		samplerMirrorClampToEdge = VKFeatureWords.flag (words, 0);
+		drawIndirectCount = VKFeatureWords.flag (words, 1);
+		storageBuffer8BitAccess = VKFeatureWords.flag (words, 2);
+		uniformAndStorageBuffer8BitAccess = VKFeatureWords.flag (words, 3);
+		storagePushConstant8 = VKFeatureWords.flag (words, 4);
+		shaderBufferInt64Atomics = VKFeatureWords.flag (words, 5);
+		shaderSharedInt64Atomics = VKFeatureWords.flag (words, 6);
+		shaderFloat16 = VKFeatureWords.flag (words, 7);
+		shaderInt8 = VKFeatureWords.flag (words, 8);
+		descriptorIndexing = VKFeatureWords.flag (words, 9);
+		shaderInputAttachmentArrayDynamicIndexing = VKFeatureWords.flag (words, 10);
+		shaderUniformTexelBufferArrayDynamicIndexing = VKFeatureWords.flag (words, 11);
+		shaderStorageTexelBufferArrayDynamicIndexing = VKFeatureWords.flag (words, 12);
+		shaderUniformBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 13);
+		shaderSampledImageArrayNonUniformIndexing = VKFeatureWords.flag (words, 14);
+		shaderStorageBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 15);
+		shaderStorageImageArrayNonUniformIndexing = VKFeatureWords.flag (words, 16);
+		shaderInputAttachmentArrayNonUniformIndexing = VKFeatureWords.flag (words, 17);
+		shaderUniformTexelBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 18);
+		shaderStorageTexelBufferArrayNonUniformIndexing = VKFeatureWords.flag (words, 19);
+		descriptorBindingUniformBufferUpdateAfterBind = VKFeatureWords.flag (words, 20);
+		descriptorBindingSampledImageUpdateAfterBind = VKFeatureWords.flag (words, 21);
+		descriptorBindingStorageImageUpdateAfterBind = VKFeatureWords.flag (words, 22);
+		descriptorBindingStorageBufferUpdateAfterBind = VKFeatureWords.flag (words, 23);
+		descriptorBindingUniformTexelBufferUpdateAfterBind = VKFeatureWords.flag (words, 24);
+		descriptorBindingStorageTexelBufferUpdateAfterBind = VKFeatureWords.flag (words, 25);
+		descriptorBindingUpdateUnusedWhilePending = VKFeatureWords.flag (words, 26);
+		descriptorBindingPartiallyBound = VKFeatureWords.flag (words, 27);
+		descriptorBindingVariableDescriptorCount = VKFeatureWords.flag (words, 28);
+		runtimeDescriptorArray = VKFeatureWords.flag (words, 29);
+		samplerFilterMinmax = VKFeatureWords.flag (words, 30);
+		scalarBlockLayout = VKFeatureWords.flag (words, 31);
+		imagelessFramebuffer = VKFeatureWords.flag (words, 32);
+		uniformBufferStandardLayout = VKFeatureWords.flag (words, 33);
+		shaderSubgroupExtendedTypes = VKFeatureWords.flag (words, 34);
+		separateDepthStencilLayouts = VKFeatureWords.flag (words, 35);
+		hostQueryReset = VKFeatureWords.flag (words, 36);
+		timelineSemaphore = VKFeatureWords.flag (words, 37);
+		bufferDeviceAddress = VKFeatureWords.flag (words, 38);
+		bufferDeviceAddressCaptureReplay = VKFeatureWords.flag (words, 39);
+		bufferDeviceAddressMultiDevice = VKFeatureWords.flag (words, 40);
+		vulkanMemoryModel = VKFeatureWords.flag (words, 41);
+		vulkanMemoryModelDeviceScope = VKFeatureWords.flag (words, 42);
+		vulkanMemoryModelAvailabilityVisibilityChains = VKFeatureWords.flag (words, 43);
+		shaderOutputViewportIndex = VKFeatureWords.flag (words, 44);
+		shaderOutputLayer = VKFeatureWords.flag (words, 45);
+		subgroupBroadcastDynamicId = VKFeatureWords.flag (words, 46);
+		return vKPhysicalDeviceVulkan12Features;
+	}
+
+	public static inline function structType():Int
+	{
+		return VKStructureType.PHYSICAL_DEVICE_VULKAN_1_2_FEATURES;
+	}
+}

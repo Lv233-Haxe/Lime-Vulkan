@@ -1,0 +1,75 @@
+	bool lime_vk_cmd_bind_index_buffer_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int bufferHigh, int bufferLow, int offsetHigh, int offsetLow, int sizeHigh, int sizeLow,
+		int indexType) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_bind_index_buffer_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int bufferHigh, int bufferLow, int offsetHigh, int offsetLow, int sizeHigh,
+		int sizeLow, int indexType) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+	bool lime_vk_cmd_set_line_stipple (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, int commandBufferHigh,
+		int commandBufferLow, int lineStippleFactor, int lineStipplePattern) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_line_stipple) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int lineStippleFactor, int lineStipplePattern) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+	value lime_vk_get_image_subresource_layout_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int imageHigh, int imageLow, value pSubresource) {
+
+		return LimeVulkanUnavailableValue ();
+
+	}
+
+
+	HL_PRIM hl_varray* HL_NAME(hl_vk_get_image_subresource_layout_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow,
+		int deviceHigh, int deviceLow, int imageHigh, int imageLow, hl_varray* pSubresource) {
+
+		return HLLimeVulkanUnavailableArray ();
+
+	}
+
+	bool lime_vk_transition_image_layout (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int transitionCountIn, value pTransitions) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_transition_image_layout) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int transitionCountIn, hl_varray* pTransitions) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+	bool lime_vk_unmap_memory_2 (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, value pMemoryUnmapInfo) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_unmap_memory_2) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		hl_varray* pMemoryUnmapInfo) {
+
+		return LimeVulkanUnavailableBool ();
+
+	}

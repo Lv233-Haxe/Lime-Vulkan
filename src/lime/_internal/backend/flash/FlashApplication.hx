@@ -41,6 +41,9 @@ class FlashApplication
 
 	public function configureFrameTiming(profile:FrameProfile, frameRate:Float, options:FrameOptions):Void {}
 
+	// TPS/FPS split: no decoupled logic clock on the flash/AIR targets; no-op for API parity
+	public function configureLogicRate(rate:Float):Void {}
+
 	public function getDeviceOrientation():Orientation
 	{
 		return UNKNOWN;

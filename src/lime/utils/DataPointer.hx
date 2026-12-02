@@ -126,6 +126,16 @@ abstract DataPointer(DataPointerType) to DataPointerType
 		return fromBytes(bytes);
 	}
 
+	/**
+		Builds a pointer from a raw address stored in a `Float` (the encoding the
+		render-thread command stream uses). Addresses above 2^31 survive the
+		round-trip, which `fromInt` cannot promise.
+	**/
+	public static function fromAddress(value:Float):DataPointer
+	{
+		return new DataPointer(value);
+	}
+
 	#if !lime_doc_gen
 	@:from @:noCompletion public static function fromCFFIPointer(pointer:CFFIPointer):DataPointer
 	{

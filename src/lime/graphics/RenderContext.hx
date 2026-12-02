@@ -95,5 +95,31 @@ class RenderContext
 	#end
 	public var window(default, null):Window;
 
+	#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+	/**
+		Render thread support: swaps the GL context object that every consumer of
+		this `RenderContext` sees for `recorder`, a wrapper around the very same
+		native context (see `lime.graphics.render.GLRenderThread.install`). The
+		GL properties above are read-only from the outside, so this - from inside
+		the class - is the only way to replace them. `recorder` must be a
+		`NativeOpenGLRenderContext`, i.e. a real context or a subclass of one.
+	**/
+	@:noCompletion @:dox(hide) public function __setGLContext(recorder:Dynamic, includeGLES3:Bool):Void
+	{
+		#if (lime_opengl)
+		gl = recorder;
+		#end
+
+		gles2 = recorder;
+		webgl = recorder;
+
+		if (includeGLES3)
+		{
+			gles3 = recorder;
+			webgl2 = recorder;
+		}
+	}
+	#end
+
 	@:noCompletion private function new() {}
 }

@@ -1,0 +1,1290 @@
+// ---------------------------------------------------------------------------
+// Vulkan 1.0 core completion batch (see docs/vulkan-progress.md)
+// ---------------------------------------------------------------------------
+
+static const int LIME_VULKAN_FEATURE_COUNT = 55;
+
+static void GetVulkanFeatureFields (const VkPhysicalDeviceFeatures& features, const char** names, VkBool32* values) {
+
+	int i = 0;
+#define LIME_VK_FEATURE_FIELD(field) names[i] = #field; values[i] = features.field; ++i
+	LIME_VK_FEATURE_FIELD (robustBufferAccess);
+	LIME_VK_FEATURE_FIELD (fullDrawIndexUint32);
+	LIME_VK_FEATURE_FIELD (imageCubeArray);
+	LIME_VK_FEATURE_FIELD (independentBlend);
+	LIME_VK_FEATURE_FIELD (geometryShader);
+	LIME_VK_FEATURE_FIELD (tessellationShader);
+	LIME_VK_FEATURE_FIELD (sampleRateShading);
+	LIME_VK_FEATURE_FIELD (dualSrcBlend);
+	LIME_VK_FEATURE_FIELD (logicOp);
+	LIME_VK_FEATURE_FIELD (multiDrawIndirect);
+	LIME_VK_FEATURE_FIELD (drawIndirectFirstInstance);
+	LIME_VK_FEATURE_FIELD (depthClamp);
+	LIME_VK_FEATURE_FIELD (depthBiasClamp);
+	LIME_VK_FEATURE_FIELD (fillModeNonSolid);
+	LIME_VK_FEATURE_FIELD (depthBounds);
+	LIME_VK_FEATURE_FIELD (wideLines);
+	LIME_VK_FEATURE_FIELD (largePoints);
+	LIME_VK_FEATURE_FIELD (alphaToOne);
+	LIME_VK_FEATURE_FIELD (multiViewport);
+	LIME_VK_FEATURE_FIELD (samplerAnisotropy);
+	LIME_VK_FEATURE_FIELD (textureCompressionETC2);
+	LIME_VK_FEATURE_FIELD (textureCompressionASTC_LDR);
+	LIME_VK_FEATURE_FIELD (textureCompressionBC);
+	LIME_VK_FEATURE_FIELD (occlusionQueryPrecise);
+	LIME_VK_FEATURE_FIELD (pipelineStatisticsQuery);
+	LIME_VK_FEATURE_FIELD (vertexPipelineStoresAndAtomics);
+	LIME_VK_FEATURE_FIELD (fragmentStoresAndAtomics);
+	LIME_VK_FEATURE_FIELD (shaderTessellationAndGeometryPointSize);
+	LIME_VK_FEATURE_FIELD (shaderImageGatherExtended);
+	LIME_VK_FEATURE_FIELD (shaderStorageImageExtendedFormats);
+	LIME_VK_FEATURE_FIELD (shaderStorageImageMultisample);
+	LIME_VK_FEATURE_FIELD (shaderStorageImageReadWithoutFormat);
+	LIME_VK_FEATURE_FIELD (shaderStorageImageWriteWithoutFormat);
+	LIME_VK_FEATURE_FIELD (shaderUniformBufferArrayDynamicIndexing);
+	LIME_VK_FEATURE_FIELD (shaderSampledImageArrayDynamicIndexing);
+	LIME_VK_FEATURE_FIELD (shaderStorageBufferArrayDynamicIndexing);
+	LIME_VK_FEATURE_FIELD (shaderStorageImageArrayDynamicIndexing);
+	LIME_VK_FEATURE_FIELD (shaderClipDistance);
+	LIME_VK_FEATURE_FIELD (shaderCullDistance);
+	LIME_VK_FEATURE_FIELD (shaderFloat64);
+	LIME_VK_FEATURE_FIELD (shaderInt64);
+	LIME_VK_FEATURE_FIELD (shaderInt16);
+	LIME_VK_FEATURE_FIELD (shaderResourceResidency);
+	LIME_VK_FEATURE_FIELD (shaderResourceMinLod);
+	LIME_VK_FEATURE_FIELD (sparseBinding);
+	LIME_VK_FEATURE_FIELD (sparseResidencyBuffer);
+	LIME_VK_FEATURE_FIELD (sparseResidencyImage2D);
+	LIME_VK_FEATURE_FIELD (sparseResidencyImage3D);
+	LIME_VK_FEATURE_FIELD (sparseResidency2Samples);
+	LIME_VK_FEATURE_FIELD (sparseResidency4Samples);
+	LIME_VK_FEATURE_FIELD (sparseResidency8Samples);
+	LIME_VK_FEATURE_FIELD (sparseResidency16Samples);
+	LIME_VK_FEATURE_FIELD (sparseResidencyAliased);
+	LIME_VK_FEATURE_FIELD (variableMultisampleRate);
+	LIME_VK_FEATURE_FIELD (inheritedQueries);
+#undef LIME_VK_FEATURE_FIELD
+
+}
+
+
+static value CreateVulkanFeaturesValue (const VkPhysicalDeviceFeatures& features) {
+
+	const char* names[LIME_VULKAN_FEATURE_COUNT];
+	VkBool32 values[LIME_VULKAN_FEATURE_COUNT];
+	GetVulkanFeatureFields (features, names, values);
+
+	value result = alloc_empty_object ();
+	for (int i = 0; i < LIME_VULKAN_FEATURE_COUNT; ++i) {
+
+		alloc_field (result, val_id (names[i]), alloc_bool (values[i] != VK_FALSE));
+
+	}
+
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanFeaturesValue (const VkPhysicalDeviceFeatures& features) {
+
+	const char* names[LIME_VULKAN_FEATURE_COUNT];
+	VkBool32 values[LIME_VULKAN_FEATURE_COUNT];
+	GetVulkanFeatureFields (features, names, values);
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	for (int i = 0; i < LIME_VULKAN_FEATURE_COUNT; ++i) {
+
+		hl_dyn_seti (result, hl_hash_utf8 (names[i]), &hlt_bool, values[i] != VK_FALSE);
+
+	}
+
+	return result;
+
+}
+
+
+static value CreateVulkanFormatPropertiesValue (const VkFormatProperties& properties) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("linearTilingFeatures"), alloc_int ((int)properties.linearTilingFeatures));
+	alloc_field (result, val_id ("optimalTilingFeatures"), alloc_int ((int)properties.optimalTilingFeatures));
+	alloc_field (result, val_id ("bufferFeatures"), alloc_int ((int)properties.bufferFeatures));
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanFormatPropertiesValue (const VkFormatProperties& properties) {
+
+	const int id_linearTilingFeatures = hl_hash_utf8 ("linearTilingFeatures");
+	const int id_optimalTilingFeatures = hl_hash_utf8 ("optimalTilingFeatures");
+	const int id_bufferFeatures = hl_hash_utf8 ("bufferFeatures");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_seti (result, id_linearTilingFeatures, &hlt_i32, (int)properties.linearTilingFeatures);
+	hl_dyn_seti (result, id_optimalTilingFeatures, &hlt_i32, (int)properties.optimalTilingFeatures);
+	hl_dyn_seti (result, id_bufferFeatures, &hlt_i32, (int)properties.bufferFeatures);
+	return result;
+
+}
+
+
+static value CreateVulkanExtent2DValue (const VkExtent2D& extent) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("width"), alloc_int ((int)extent.width));
+	alloc_field (result, val_id ("height"), alloc_int ((int)extent.height));
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanExtent2DValue (const VkExtent2D& extent) {
+
+	const int id_width = hl_hash_utf8 ("width");
+	const int id_height = hl_hash_utf8 ("height");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_seti (result, id_width, &hlt_i32, (int)extent.width);
+	hl_dyn_seti (result, id_height, &hlt_i32, (int)extent.height);
+	return result;
+
+}
+
+
+static value CreateVulkanExtent3DValue (const VkExtent3D& extent) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("width"), alloc_int ((int)extent.width));
+	alloc_field (result, val_id ("height"), alloc_int ((int)extent.height));
+	alloc_field (result, val_id ("depth"), alloc_int ((int)extent.depth));
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanExtent3DValue (const VkExtent3D& extent) {
+
+	const int id_width = hl_hash_utf8 ("width");
+	const int id_height = hl_hash_utf8 ("height");
+	const int id_depth = hl_hash_utf8 ("depth");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_seti (result, id_width, &hlt_i32, (int)extent.width);
+	hl_dyn_seti (result, id_height, &hlt_i32, (int)extent.height);
+	hl_dyn_seti (result, id_depth, &hlt_i32, (int)extent.depth);
+	return result;
+
+}
+
+
+static value CreateVulkanQueueValue (VkQueue queue, int queueFamilyIndex, int queueIndex) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("handle"), CreateVulkanHandleValue ((uint64_t)(uintptr_t)queue));
+	alloc_field (result, val_id ("queueFamilyIndex"), alloc_int (queueFamilyIndex));
+	alloc_field (result, val_id ("queueIndex"), alloc_int (queueIndex));
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanQueueValue (VkQueue queue, int queueFamilyIndex, int queueIndex) {
+
+	const int id_handle = hl_hash_utf8 ("handle");
+	const int id_queueFamilyIndex = hl_hash_utf8 ("queueFamilyIndex");
+	const int id_queueIndex = hl_hash_utf8 ("queueIndex");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_setp (result, id_handle, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)(uintptr_t)queue));
+	hl_dyn_seti (result, id_queueFamilyIndex, &hlt_i32, queueFamilyIndex);
+	hl_dyn_seti (result, id_queueIndex, &hlt_i32, queueIndex);
+	return result;
+
+}
+
+
+static value CreateVulkanImageFormatPropertiesValue (const VkImageFormatProperties& properties) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("maxExtent"), CreateVulkanExtent3DValue (properties.maxExtent));
+	alloc_field (result, val_id ("maxMipLevels"), alloc_int ((int)properties.maxMipLevels));
+	alloc_field (result, val_id ("maxArrayLayers"), alloc_int ((int)properties.maxArrayLayers));
+	alloc_field (result, val_id ("sampleCounts"), alloc_int ((int)properties.sampleCounts));
+	alloc_field (result, val_id ("maxResourceSize"), CreateVulkanHandleValue ((uint64_t)properties.maxResourceSize));
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanImageFormatPropertiesValue (const VkImageFormatProperties& properties) {
+
+	const int id_maxExtent = hl_hash_utf8 ("maxExtent");
+	const int id_maxMipLevels = hl_hash_utf8 ("maxMipLevels");
+	const int id_maxArrayLayers = hl_hash_utf8 ("maxArrayLayers");
+	const int id_sampleCounts = hl_hash_utf8 ("sampleCounts");
+	const int id_maxResourceSize = hl_hash_utf8 ("maxResourceSize");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_setp (result, id_maxExtent, &hlt_dynobj, HLCreateVulkanExtent3DValue (properties.maxExtent));
+	hl_dyn_seti (result, id_maxMipLevels, &hlt_i32, (int)properties.maxMipLevels);
+	hl_dyn_seti (result, id_maxArrayLayers, &hlt_i32, (int)properties.maxArrayLayers);
+	hl_dyn_seti (result, id_sampleCounts, &hlt_i32, (int)properties.sampleCounts);
+	hl_dyn_setp (result, id_maxResourceSize, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)properties.maxResourceSize));
+	return result;
+
+}
+
+
+static value CreateVulkanMemoryPropertiesValue (const VkPhysicalDeviceMemoryProperties& properties) {
+
+	value result = alloc_empty_object ();
+	alloc_field (result, val_id ("memoryTypeCount"), alloc_int ((int)properties.memoryTypeCount));
+
+	value memoryTypes = alloc_array (properties.memoryTypeCount);
+	for (uint32_t i = 0; i < properties.memoryTypeCount; ++i) {
+
+		value memoryType = alloc_empty_object ();
+		alloc_field (memoryType, val_id ("propertyFlags"), alloc_int ((int)properties.memoryTypes[i].propertyFlags));
+		alloc_field (memoryType, val_id ("heapIndex"), alloc_int ((int)properties.memoryTypes[i].heapIndex));
+		val_array_set_i (memoryTypes, i, memoryType);
+
+	}
+	alloc_field (result, val_id ("memoryTypes"), memoryTypes);
+
+	alloc_field (result, val_id ("memoryHeapCount"), alloc_int ((int)properties.memoryHeapCount));
+
+	value memoryHeaps = alloc_array (properties.memoryHeapCount);
+	for (uint32_t i = 0; i < properties.memoryHeapCount; ++i) {
+
+		value memoryHeap = alloc_empty_object ();
+		alloc_field (memoryHeap, val_id ("size"), CreateVulkanHandleValue ((uint64_t)properties.memoryHeaps[i].size));
+		alloc_field (memoryHeap, val_id ("flags"), alloc_int ((int)properties.memoryHeaps[i].flags));
+		val_array_set_i (memoryHeaps, i, memoryHeap);
+
+	}
+	alloc_field (result, val_id ("memoryHeaps"), memoryHeaps);
+
+	return result;
+
+}
+
+
+static vdynamic* HLCreateVulkanMemoryPropertiesValue (const VkPhysicalDeviceMemoryProperties& properties) {
+
+	const int id_memoryTypeCount = hl_hash_utf8 ("memoryTypeCount");
+	const int id_memoryTypes = hl_hash_utf8 ("memoryTypes");
+	const int id_memoryHeapCount = hl_hash_utf8 ("memoryHeapCount");
+	const int id_memoryHeaps = hl_hash_utf8 ("memoryHeaps");
+	const int id_propertyFlags = hl_hash_utf8 ("propertyFlags");
+	const int id_heapIndex = hl_hash_utf8 ("heapIndex");
+	const int id_size = hl_hash_utf8 ("size");
+	const int id_flags = hl_hash_utf8 ("flags");
+
+	vdynamic* result = (vdynamic*)hl_alloc_dynobj ();
+	hl_dyn_seti (result, id_memoryTypeCount, &hlt_i32, (int)properties.memoryTypeCount);
+
+	hl_varray* memoryTypes = (hl_varray*)hl_alloc_array (&hlt_dynobj, properties.memoryTypeCount);
+	vdynamic** memoryTypesData = hl_aptr (memoryTypes, vdynamic*);
+	for (uint32_t i = 0; i < properties.memoryTypeCount; ++i) {
+
+		vdynamic* memoryType = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_seti (memoryType, id_propertyFlags, &hlt_i32, (int)properties.memoryTypes[i].propertyFlags);
+		hl_dyn_seti (memoryType, id_heapIndex, &hlt_i32, (int)properties.memoryTypes[i].heapIndex);
+		*memoryTypesData++ = memoryType;
+
+	}
+	hl_dyn_setp (result, id_memoryTypes, &hlt_array, memoryTypes);
+
+	hl_dyn_seti (result, id_memoryHeapCount, &hlt_i32, (int)properties.memoryHeapCount);
+
+	hl_varray* memoryHeaps = (hl_varray*)hl_alloc_array (&hlt_dynobj, properties.memoryHeapCount);
+	vdynamic** memoryHeapsData = hl_aptr (memoryHeaps, vdynamic*);
+	for (uint32_t i = 0; i < properties.memoryHeapCount; ++i) {
+
+		vdynamic* memoryHeap = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_setp (memoryHeap, id_size, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)properties.memoryHeaps[i].size));
+		hl_dyn_seti (memoryHeap, id_flags, &hlt_i32, (int)properties.memoryHeaps[i].flags);
+		*memoryHeapsData++ = memoryHeap;
+
+	}
+	hl_dyn_setp (result, id_memoryHeaps, &hlt_array, memoryHeaps);
+
+	return result;
+
+}
+
+
+static value CreateVulkanSparseImageFormatPropertiesArray (const VkSparseImageFormatProperties* properties, uint32_t count) {
+
+	value result = alloc_array (count);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		value entry = alloc_empty_object ();
+		alloc_field (entry, val_id ("aspectMask"), alloc_int ((int)properties[i].aspectMask));
+		alloc_field (entry, val_id ("imageGranularity"), CreateVulkanExtent3DValue (properties[i].imageGranularity));
+		alloc_field (entry, val_id ("flags"), alloc_int ((int)properties[i].flags));
+		val_array_set_i (result, i, entry);
+
+	}
+	return result;
+
+}
+
+
+static hl_varray* HLCreateVulkanSparseImageFormatPropertiesArray (const VkSparseImageFormatProperties* properties, uint32_t count) {
+
+	const int id_aspectMask = hl_hash_utf8 ("aspectMask");
+	const int id_imageGranularity = hl_hash_utf8 ("imageGranularity");
+	const int id_flags = hl_hash_utf8 ("flags");
+
+	hl_varray* result = (hl_varray*)hl_alloc_array (&hlt_dynobj, count);
+	vdynamic** data = hl_aptr (result, vdynamic*);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		vdynamic* entry = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_seti (entry, id_aspectMask, &hlt_i32, (int)properties[i].aspectMask);
+		hl_dyn_setp (entry, id_imageGranularity, &hlt_dynobj, HLCreateVulkanExtent3DValue (properties[i].imageGranularity));
+		hl_dyn_seti (entry, id_flags, &hlt_i32, (int)properties[i].flags);
+		*data++ = entry;
+
+	}
+	return result;
+
+}
+
+
+static value CreateVulkanSparseMemoryRequirementsArray (const VkSparseImageMemoryRequirements* requirements, uint32_t count) {
+
+	value result = alloc_array (count);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		value entry = alloc_empty_object ();
+		alloc_field (entry, val_id ("aspectMask"), alloc_int ((int)requirements[i].formatProperties.aspectMask));
+		alloc_field (entry, val_id ("imageGranularity"), CreateVulkanExtent3DValue (requirements[i].formatProperties.imageGranularity));
+		alloc_field (entry, val_id ("flags"), alloc_int ((int)requirements[i].formatProperties.flags));
+		alloc_field (entry, val_id ("imageMipTailFirstLod"), alloc_int ((int)requirements[i].imageMipTailFirstLod));
+		alloc_field (entry, val_id ("imageMipTailSize"), CreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailSize));
+		alloc_field (entry, val_id ("imageMipTailOffset"), CreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailOffset));
+		alloc_field (entry, val_id ("imageMipTailStride"), CreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailStride));
+		val_array_set_i (result, i, entry);
+
+	}
+	return result;
+
+}
+
+
+static hl_varray* HLCreateVulkanSparseMemoryRequirementsArray (const VkSparseImageMemoryRequirements* requirements, uint32_t count) {
+
+	const int id_aspectMask = hl_hash_utf8 ("aspectMask");
+	const int id_imageGranularity = hl_hash_utf8 ("imageGranularity");
+	const int id_flags = hl_hash_utf8 ("flags");
+	const int id_imageMipTailFirstLod = hl_hash_utf8 ("imageMipTailFirstLod");
+	const int id_imageMipTailSize = hl_hash_utf8 ("imageMipTailSize");
+	const int id_imageMipTailOffset = hl_hash_utf8 ("imageMipTailOffset");
+	const int id_imageMipTailStride = hl_hash_utf8 ("imageMipTailStride");
+
+	hl_varray* result = (hl_varray*)hl_alloc_array (&hlt_dynobj, count);
+	vdynamic** data = hl_aptr (result, vdynamic*);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		vdynamic* entry = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_seti (entry, id_aspectMask, &hlt_i32, (int)requirements[i].formatProperties.aspectMask);
+		hl_dyn_setp (entry, id_imageGranularity, &hlt_dynobj, HLCreateVulkanExtent3DValue (requirements[i].formatProperties.imageGranularity));
+		hl_dyn_seti (entry, id_flags, &hlt_i32, (int)requirements[i].formatProperties.flags);
+		hl_dyn_seti (entry, id_imageMipTailFirstLod, &hlt_i32, (int)requirements[i].imageMipTailFirstLod);
+		hl_dyn_setp (entry, id_imageMipTailSize, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailSize));
+		hl_dyn_setp (entry, id_imageMipTailOffset, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailOffset));
+		hl_dyn_setp (entry, id_imageMipTailStride, &hlt_dynobj, HLCreateVulkanHandleValue ((uint64_t)requirements[i].imageMipTailStride));
+		*data++ = entry;
+
+	}
+	return result;
+
+}
+
+
+static value CreateVulkanExtensionPropertiesArray (const VkExtensionProperties* properties, uint32_t count) {
+
+	value result = alloc_array (count);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		value entry = alloc_empty_object ();
+		alloc_field (entry, val_id ("name"), alloc_string (properties[i].extensionName));
+		alloc_field (entry, val_id ("specVersion"), alloc_int ((int)properties[i].specVersion));
+		val_array_set_i (result, i, entry);
+
+	}
+	return result;
+
+}
+
+
+static hl_varray* HLCreateVulkanExtensionPropertiesArray (const VkExtensionProperties* properties, uint32_t count) {
+
+	const int id_name = hl_hash_utf8 ("name");
+	const int id_specVersion = hl_hash_utf8 ("specVersion");
+
+	hl_varray* result = (hl_varray*)hl_alloc_array (&hlt_dynobj, count);
+	vdynamic** data = hl_aptr (result, vdynamic*);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		vdynamic* entry = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_setp (entry, id_name, &hlt_bytes,
+			hl_copy_bytes ((const vbyte*)properties[i].extensionName, (int)std::strlen (properties[i].extensionName) + 1));
+		hl_dyn_seti (entry, id_specVersion, &hlt_i32, (int)properties[i].specVersion);
+		*data++ = entry;
+
+	}
+	return result;
+
+}
+
+
+static value CreateVulkanLayerPropertiesArray (const VkLayerProperties* properties, uint32_t count) {
+
+	value result = alloc_array (count);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		value entry = alloc_empty_object ();
+		alloc_field (entry, val_id ("name"), alloc_string (properties[i].layerName));
+		alloc_field (entry, val_id ("specVersion"), alloc_int ((int)properties[i].specVersion));
+		alloc_field (entry, val_id ("implementationVersion"), alloc_int ((int)properties[i].implementationVersion));
+		alloc_field (entry, val_id ("description"), alloc_string (properties[i].description));
+		val_array_set_i (result, i, entry);
+
+	}
+	return result;
+
+}
+
+
+static hl_varray* HLCreateVulkanLayerPropertiesArray (const VkLayerProperties* properties, uint32_t count) {
+
+	const int id_name = hl_hash_utf8 ("name");
+	const int id_specVersion = hl_hash_utf8 ("specVersion");
+	const int id_implementationVersion = hl_hash_utf8 ("implementationVersion");
+	const int id_description = hl_hash_utf8 ("description");
+
+	hl_varray* result = (hl_varray*)hl_alloc_array (&hlt_dynobj, count);
+	vdynamic** data = hl_aptr (result, vdynamic*);
+	for (uint32_t i = 0; i < count; ++i) {
+
+		vdynamic* entry = (vdynamic*)hl_alloc_dynobj ();
+		hl_dyn_setp (entry, id_name, &hlt_bytes,
+			hl_copy_bytes ((const vbyte*)properties[i].layerName, (int)std::strlen (properties[i].layerName) + 1));
+		hl_dyn_seti (entry, id_specVersion, &hlt_i32, (int)properties[i].specVersion);
+		hl_dyn_seti (entry, id_implementationVersion, &hlt_i32, (int)properties[i].implementationVersion);
+		hl_dyn_setp (entry, id_description, &hlt_bytes,
+			hl_copy_bytes ((const vbyte*)properties[i].description, (int)std::strlen (properties[i].description) + 1));
+		*data++ = entry;
+
+	}
+	return result;
+
+}
+
+
+static std::vector<VkPipelineCache> GetVulkanPipelineCaches (value sourceCaches) {
+
+	std::vector<VkPipelineCache> caches;
+	if (val_is_null (sourceCaches)) return caches;
+
+	int length = val_array_size (sourceCaches);
+	for (int i = 0; i < length; ++i) {
+
+		value entry = val_array_i (sourceCaches, i);
+		if (val_is_null (entry)) continue;
+
+		int high = val_int (val_field (entry, val_id ("high")));
+		int low = val_int (val_field (entry, val_id ("low")));
+		VkPipelineCache cache = (VkPipelineCache)(uintptr_t)CombineVulkanHandle (high, low);
+		if (cache) caches.push_back (cache);
+
+	}
+
+	return caches;
+
+}
+
+
+static std::vector<VkPipelineCache> GetVulkanPipelineCaches (hl_varray* sourceCaches) {
+
+	std::vector<VkPipelineCache> caches;
+	if (!sourceCaches) return caches;
+
+	const int id_high = hl_hash_utf8 ("high");
+	const int id_low = hl_hash_utf8 ("low");
+
+	vdynamic** data = hl_aptr (sourceCaches, vdynamic*);
+	for (int i = 0; i < sourceCaches->size; ++i) {
+
+		vdynamic* entry = *data++;
+		if (!entry) continue;
+
+		int high = hl_dyn_geti (entry, id_high, &hlt_i32);
+		int low = hl_dyn_geti (entry, id_low, &hlt_i32);
+		VkPipelineCache cache = (VkPipelineCache)(uintptr_t)CombineVulkanHandle (high, low);
+		if (cache) caches.push_back (cache);
+
+	}
+
+	return caches;
+
+}
+
+	bool lime_vk_cmd_set_cull_mode (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, int commandBufferHigh,
+		int commandBufferLow, int cullMode) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetCullMode vkCmdSetCullMode =
+		(PFN_vkCmdSetCullMode)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetCullMode");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetCullMode || !commandBuffer) return false;
+
+	vkCmdSetCullMode (commandBuffer, (VkCullModeFlags)cullMode);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_cull_mode) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int cullMode) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetCullMode vkCmdSetCullMode =
+		(PFN_vkCmdSetCullMode)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetCullMode");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetCullMode || !commandBuffer) return false;
+
+	vkCmdSetCullMode (commandBuffer, (VkCullModeFlags)cullMode);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_front_face (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, int commandBufferHigh,
+		int commandBufferLow, int frontFace) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetFrontFace vkCmdSetFrontFace =
+		(PFN_vkCmdSetFrontFace)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetFrontFace");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetFrontFace || !commandBuffer) return false;
+
+	vkCmdSetFrontFace (commandBuffer, (VkFrontFace)frontFace);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_front_face) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int frontFace) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetFrontFace vkCmdSetFrontFace =
+		(PFN_vkCmdSetFrontFace)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetFrontFace");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetFrontFace || !commandBuffer) return false;
+
+	vkCmdSetFrontFace (commandBuffer, (VkFrontFace)frontFace);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_primitive_topology (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int primitiveTopology) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetPrimitiveTopology vkCmdSetPrimitiveTopology =
+		(PFN_vkCmdSetPrimitiveTopology)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetPrimitiveTopology");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetPrimitiveTopology || !commandBuffer) return false;
+
+	vkCmdSetPrimitiveTopology (commandBuffer, (VkPrimitiveTopology)primitiveTopology);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_primitive_topology) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int primitiveTopology) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetPrimitiveTopology vkCmdSetPrimitiveTopology =
+		(PFN_vkCmdSetPrimitiveTopology)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetPrimitiveTopology");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetPrimitiveTopology || !commandBuffer) return false;
+
+	vkCmdSetPrimitiveTopology (commandBuffer, (VkPrimitiveTopology)primitiveTopology);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_depth_test_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int depthTestEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthTestEnable vkCmdSetDepthTestEnable =
+		(PFN_vkCmdSetDepthTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthTestEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthTestEnable (commandBuffer, depthTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_depth_test_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int depthTestEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthTestEnable vkCmdSetDepthTestEnable =
+		(PFN_vkCmdSetDepthTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthTestEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthTestEnable (commandBuffer, depthTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_depth_write_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int depthWriteEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthWriteEnable vkCmdSetDepthWriteEnable =
+		(PFN_vkCmdSetDepthWriteEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthWriteEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthWriteEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthWriteEnable (commandBuffer, depthWriteEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_depth_write_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int depthWriteEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthWriteEnable vkCmdSetDepthWriteEnable =
+		(PFN_vkCmdSetDepthWriteEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthWriteEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthWriteEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthWriteEnable (commandBuffer, depthWriteEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_depth_compare_op (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int depthCompareOp) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthCompareOp vkCmdSetDepthCompareOp =
+		(PFN_vkCmdSetDepthCompareOp)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthCompareOp");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthCompareOp || !commandBuffer) return false;
+
+	vkCmdSetDepthCompareOp (commandBuffer, (VkCompareOp)depthCompareOp);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_depth_compare_op) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int depthCompareOp) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthCompareOp vkCmdSetDepthCompareOp =
+		(PFN_vkCmdSetDepthCompareOp)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthCompareOp");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthCompareOp || !commandBuffer) return false;
+
+	vkCmdSetDepthCompareOp (commandBuffer, (VkCompareOp)depthCompareOp);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_depth_bounds_test_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int depthBoundsTestEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthBoundsTestEnable vkCmdSetDepthBoundsTestEnable =
+		(PFN_vkCmdSetDepthBoundsTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthBoundsTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthBoundsTestEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthBoundsTestEnable (commandBuffer, depthBoundsTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_depth_bounds_test_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int depthBoundsTestEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthBoundsTestEnable vkCmdSetDepthBoundsTestEnable =
+		(PFN_vkCmdSetDepthBoundsTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthBoundsTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthBoundsTestEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthBoundsTestEnable (commandBuffer, depthBoundsTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_stencil_test_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int stencilTestEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetStencilTestEnable vkCmdSetStencilTestEnable =
+		(PFN_vkCmdSetStencilTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetStencilTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetStencilTestEnable || !commandBuffer) return false;
+
+	vkCmdSetStencilTestEnable (commandBuffer, stencilTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_stencil_test_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int stencilTestEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetStencilTestEnable vkCmdSetStencilTestEnable =
+		(PFN_vkCmdSetStencilTestEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetStencilTestEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetStencilTestEnable || !commandBuffer) return false;
+
+	vkCmdSetStencilTestEnable (commandBuffer, stencilTestEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_stencil_op (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow, int commandBufferHigh,
+		int commandBufferLow, int faceMask, int failOp, int passOp, int depthFailOp, int compareOp) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetStencilOp vkCmdSetStencilOp =
+		(PFN_vkCmdSetStencilOp)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetStencilOp");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetStencilOp || !commandBuffer) return false;
+
+	vkCmdSetStencilOp (commandBuffer, (VkStencilFaceFlags)faceMask, (VkStencilOp)failOp, (VkStencilOp)passOp, (VkStencilOp)depthFailOp, (VkCompareOp)compareOp);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_stencil_op) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int faceMask, int failOp, int passOp, int depthFailOp, int compareOp) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetStencilOp vkCmdSetStencilOp =
+		(PFN_vkCmdSetStencilOp)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetStencilOp");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetStencilOp || !commandBuffer) return false;
+
+	vkCmdSetStencilOp (commandBuffer, (VkStencilFaceFlags)faceMask, (VkStencilOp)failOp, (VkStencilOp)passOp, (VkStencilOp)depthFailOp, (VkCompareOp)compareOp);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_rasterizer_discard_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int rasterizerDiscardEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetRasterizerDiscardEnable vkCmdSetRasterizerDiscardEnable =
+		(PFN_vkCmdSetRasterizerDiscardEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetRasterizerDiscardEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetRasterizerDiscardEnable || !commandBuffer) return false;
+
+	vkCmdSetRasterizerDiscardEnable (commandBuffer, rasterizerDiscardEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_rasterizer_discard_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int rasterizerDiscardEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetRasterizerDiscardEnable vkCmdSetRasterizerDiscardEnable =
+		(PFN_vkCmdSetRasterizerDiscardEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetRasterizerDiscardEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetRasterizerDiscardEnable || !commandBuffer) return false;
+
+	vkCmdSetRasterizerDiscardEnable (commandBuffer, rasterizerDiscardEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_depth_bias_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int depthBiasEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthBiasEnable vkCmdSetDepthBiasEnable =
+		(PFN_vkCmdSetDepthBiasEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthBiasEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthBiasEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthBiasEnable (commandBuffer, depthBiasEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_depth_bias_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int depthBiasEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetDepthBiasEnable vkCmdSetDepthBiasEnable =
+		(PFN_vkCmdSetDepthBiasEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetDepthBiasEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetDepthBiasEnable || !commandBuffer) return false;
+
+	vkCmdSetDepthBiasEnable (commandBuffer, depthBiasEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_primitive_restart_enable (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, int primitiveRestartEnable) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetPrimitiveRestartEnable vkCmdSetPrimitiveRestartEnable =
+		(PFN_vkCmdSetPrimitiveRestartEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetPrimitiveRestartEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetPrimitiveRestartEnable || !commandBuffer) return false;
+
+	vkCmdSetPrimitiveRestartEnable (commandBuffer, primitiveRestartEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_primitive_restart_enable) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, int primitiveRestartEnable) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetPrimitiveRestartEnable vkCmdSetPrimitiveRestartEnable =
+		(PFN_vkCmdSetPrimitiveRestartEnable)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetPrimitiveRestartEnable");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	if (!vkCmdSetPrimitiveRestartEnable || !commandBuffer) return false;
+
+	vkCmdSetPrimitiveRestartEnable (commandBuffer, primitiveRestartEnable ? VK_TRUE : VK_FALSE);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_viewport_with_count (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, value viewports) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetViewportWithCount vkCmdSetViewportWithCount =
+		(PFN_vkCmdSetViewportWithCount)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetViewportWithCount");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	// 6 doubles per VkViewport: x, y, width, height, minDepth, maxDepth
+	std::vector<double> packed = GetVulkanDoubleVector (viewports);
+	if (!vkCmdSetViewportWithCount || !commandBuffer || packed.size () < 6) return false;
+
+	uint32_t count = (uint32_t)(packed.size () / 6);
+	if (count > 16) count = 16;
+
+	VkViewport viewportData[16];
+	memset (viewportData, 0, sizeof (viewportData));
+	for (uint32_t i = 0; i < count; ++i) {
+
+		viewportData[i].x = (float)packed[i * 6 + 0];
+		viewportData[i].y = (float)packed[i * 6 + 1];
+		viewportData[i].width = (float)packed[i * 6 + 2];
+		viewportData[i].height = (float)packed[i * 6 + 3];
+		viewportData[i].minDepth = (float)packed[i * 6 + 4];
+		viewportData[i].maxDepth = (float)packed[i * 6 + 5];
+
+	}
+
+	vkCmdSetViewportWithCount (commandBuffer, count, viewportData);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_viewport_with_count) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, hl_varray* viewports) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetViewportWithCount vkCmdSetViewportWithCount =
+		(PFN_vkCmdSetViewportWithCount)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetViewportWithCount");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	// 6 doubles per VkViewport: x, y, width, height, minDepth, maxDepth
+	std::vector<double> packed = GetHLVulkanDoubleVector (viewports);
+	if (!vkCmdSetViewportWithCount || !commandBuffer || packed.size () < 6) return false;
+
+	uint32_t count = (uint32_t)(packed.size () / 6);
+	if (count > 16) count = 16;
+
+	VkViewport viewportData[16];
+	memset (viewportData, 0, sizeof (viewportData));
+	for (uint32_t i = 0; i < count; ++i) {
+
+		viewportData[i].x = (float)packed[i * 6 + 0];
+		viewportData[i].y = (float)packed[i * 6 + 1];
+		viewportData[i].width = (float)packed[i * 6 + 2];
+		viewportData[i].height = (float)packed[i * 6 + 3];
+		viewportData[i].minDepth = (float)packed[i * 6 + 4];
+		viewportData[i].maxDepth = (float)packed[i * 6 + 5];
+
+	}
+
+	vkCmdSetViewportWithCount (commandBuffer, count, viewportData);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+	bool lime_vk_cmd_set_scissor_with_count (value window, int instanceHigh, int instanceLow, int deviceHigh, int deviceLow,
+		int commandBufferHigh, int commandBufferLow, value scissors) {
+	Window* targetWindow = (Window*)val_data (window);
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetScissorWithCount vkCmdSetScissorWithCount =
+		(PFN_vkCmdSetScissorWithCount)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetScissorWithCount");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	// 4 ints per VkRect2D: offset.x, offset.y, extent.width, extent.height
+	std::vector<int> packed = GetVulkanIntVector (scissors);
+	if (!vkCmdSetScissorWithCount || !commandBuffer || packed.size () < 4) return false;
+
+	uint32_t count = (uint32_t)(packed.size () / 4);
+	if (count > 16) count = 16;
+
+	VkRect2D scissorData[16];
+	memset (scissorData, 0, sizeof (scissorData));
+	for (uint32_t i = 0; i < count; ++i) {
+
+		scissorData[i].offset.x = packed[i * 4 + 0];
+		scissorData[i].offset.y = packed[i * 4 + 1];
+		scissorData[i].extent.width = (uint32_t)(packed[i * 4 + 2] < 0 ? 0 : packed[i * 4 + 2]);
+		scissorData[i].extent.height = (uint32_t)(packed[i * 4 + 3] < 0 ? 0 : packed[i * 4 + 3]);
+
+	}
+
+	vkCmdSetScissorWithCount (commandBuffer, count, scissorData);
+	lastVKError.clear ();
+	return true;
+
+	}
+
+
+	HL_PRIM bool HL_NAME(hl_vk_cmd_set_scissor_with_count) (HL_CFFIPointer* window, int instanceHigh, int instanceLow, int deviceHigh,
+		int deviceLow, int commandBufferHigh, int commandBufferLow, hl_varray* scissors) {
+	Window* targetWindow = (Window*)window->ptr;
+	VkInstance instance = (VkInstance)(uintptr_t)CombineVulkanHandle (instanceHigh, instanceLow);
+	VkDevice device = (VkDevice)(uintptr_t)CombineVulkanHandle (deviceHigh, deviceLow);
+
+	if (!targetWindow || !instance || !device) {
+
+		lastVKError = "Missing Vulkan window, instance, or device";
+		return false;
+
+	}
+
+	PFN_vkCmdSetScissorWithCount vkCmdSetScissorWithCount =
+		(PFN_vkCmdSetScissorWithCount)GetManagedVulkanDeviceProc (targetWindow, instance, device, "vkCmdSetScissorWithCount");
+	VkCommandBuffer commandBuffer = (VkCommandBuffer)(uintptr_t)CombineVulkanHandle (commandBufferHigh, commandBufferLow);
+	// 4 ints per VkRect2D: offset.x, offset.y, extent.width, extent.height
+	std::vector<int> packed = GetHLVulkanIntVector (scissors);
+	if (!vkCmdSetScissorWithCount || !commandBuffer || packed.size () < 4) return false;
+
+	uint32_t count = (uint32_t)(packed.size () / 4);
+	if (count > 16) count = 16;
+
+	VkRect2D scissorData[16];
+	memset (scissorData, 0, sizeof (scissorData));
+	for (uint32_t i = 0; i < count; ++i) {
+
+		scissorData[i].offset.x = packed[i * 4 + 0];
+		scissorData[i].offset.y = packed[i * 4 + 1];
+		scissorData[i].extent.width = (uint32_t)(packed[i * 4 + 2] < 0 ? 0 : packed[i * 4 + 2]);
+		scissorData[i].extent.height = (uint32_t)(packed[i * 4 + 3] < 0 ? 0 : packed[i * 4 + 3]);
+
+	}
+
+	vkCmdSetScissorWithCount (commandBuffer, count, scissorData);
+	lastVKError.clear ();
+	return true;
+
+	}

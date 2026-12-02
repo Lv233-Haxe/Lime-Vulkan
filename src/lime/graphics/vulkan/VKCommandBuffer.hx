@@ -38,6 +38,35 @@ class VKCommandBuffer
 		return false;
 	}
 
+	/**
+		Begins recording a secondary command buffer, filling in the
+		`VkCommandBufferInheritanceInfo` that `begin()` cannot express.
+
+		Pass the render pass / framebuffer / subpass when the secondary buffer
+		will be executed inside a render pass; use `VK.COMMAND_BUFFER_USAGE_RENDER_PASS_CONTINUE_BIT`
+		in `flags` in that case. For out-of-pass work, leave them null and use
+		flags 0 (or `COMMAND_BUFFER_USAGE_ONE_TIME_SUBMIT_BIT`).
+	**/
+	public function beginSecondary(flags:Int = VK.COMMAND_BUFFER_USAGE_RENDER_PASS_CONTINUE_BIT, renderPass:VKRenderPass = null,
+			framebuffer:VKFramebuffer = null, subpass:Int = 0, occlusionQueryEnable:Bool = false, queryFlags:Int = 0,
+			pipelineStatistics:Int = 0):Bool
+	{
+		#if (!macro && lime_cffi && lime_vulkan)
+		if (isValid() && pool != null && pool.device != null && pool.device.isValid())
+		{
+			var rpHandle = renderPass != null && renderPass.isValid() ? renderPass.handle : Int64.ofInt(0);
+			var fbHandle = framebuffer != null && framebuffer.isValid() ? framebuffer.handle : Int64.ofInt(0);
+			var state = [rpHandle.high, rpHandle.low, fbHandle.high, fbHandle.low, subpass, occlusionQueryEnable ? 1 : 0, queryFlags,
+				pipelineStatistics];
+			var device = pool.device;
+			return NativeCFFI.lime_vk_begin_command_buffer_secondary(device.instance.context.__windowHandle, device.instance.handle.high,
+				device.instance.handle.low, device.handle.high, device.handle.low, handle.high, handle.low, flags, state);
+		}
+		#end
+
+		return false;
+	}
+
 	public function dispose():Void
 	{
 		if (pool != null)

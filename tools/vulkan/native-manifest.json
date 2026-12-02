@@ -1,0 +1,586 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-11-04T10:52:32+00:00",
+  "purpose": "Pairs the in-repo Haxe layer with the native layer excluded by .gitignore:/project/.",
+  "refresh": "python tools/vulkan/audit.py --refresh",
+  "haxe_layer": {
+    "lime_vk_symbols_haxe": 565,
+    "lime_vk_symbols_cpp": 565,
+    "lime_vk_symbol_digest": "209d1e38ed74b85d5756ad488b632e1a44a1bf1391a74b5a83b0c38768b44111",
+    "vulkan_haxe_top_files": 87,
+    "structure_type_constants": 1251,
+    "format_constants": 370,
+    "device_feature_constants": 78,
+    "feature_struct_table": 267,
+    "lines_ExternalInterface_cpp": 69559,
+    "lines_NativeCFFI_hx": 21830,
+    "lines_VK_hx": 1182
+  },
+  "native_file_count": 94,
+  "native_files": [
+    {
+      "path": "project/Build.xml",
+      "bytes": 22726,
+      "lines": 622,
+      "sha256": "cbcafd23b23753c198eff0777b8e24977b38b235eede821cfb2c04fb6b0e0dac"
+    },
+    {
+      "path": "project/BuildHashlink.xml",
+      "bytes": 21776,
+      "lines": 460,
+      "sha256": "3ff7098820fa8dbb4c048b21e7ccb457c2c83ca4d66778d879c216eb70f5879b"
+    },
+    {
+      "path": "project/lib/cairo-files.xml",
+      "bytes": 8861,
+      "lines": 134,
+      "sha256": "b5c93d9cbb202d05370a26eee5dff3d6f8889221740733bb530a46131e6f9551"
+    },
+    {
+      "path": "project/lib/curl-files.xml",
+      "bytes": 10522,
+      "lines": 190,
+      "sha256": "14f6a46af34b7157416cd5420def88138f95b7b784c58fc17eb65ac9b0f2630d"
+    },
+    {
+      "path": "project/lib/efsw-files.xml",
+      "bytes": 3289,
+      "lines": 53,
+      "sha256": "02ff17e8757b87b7461420c2a128034b17124f5e829f349754b2ea584285cc26"
+    },
+    {
+      "path": "project/lib/freetype-files.xml",
+      "bytes": 9239,
+      "lines": 139,
+      "sha256": "d2963e08acf9aa9b761de42b81f301bfe59406ee72731ef2d3edd5524d6d7c7d"
+    },
+    {
+      "path": "project/lib/harfbuzz-files.xml",
+      "bytes": 5053,
+      "lines": 82,
+      "sha256": "e2ed14cb1d6b14d0a003e3830c71b9829e309090d46257dfa71793bc6628363f"
+    },
+    {
+      "path": "project/lib/jpeg-files.xml",
+      "bytes": 4036,
+      "lines": 80,
+      "sha256": "ec39201c78bb3e2c89afc9ac964ef72890c66c2206fbfbb36cfa2f5a4e65b94b"
+    },
+    {
+      "path": "project/lib/lzma-files.xml",
+      "bytes": 710,
+      "lines": 17,
+      "sha256": "5b6edd88953b0ba409ddb9ebc4be856b5aed768faa3bc62798f6858a4f8c54c9"
+    },
+    {
+      "path": "project/lib/mbedtls-files.xml",
+      "bytes": 7201,
+      "lines": 111,
+      "sha256": "1bcac05ea59dafd6742d06a8d13ce1e828e901d8e77636b1b24fcfc9d3f07b0c"
+    },
+    {
+      "path": "project/lib/mojoal-files.xml",
+      "bytes": 899,
+      "lines": 20,
+      "sha256": "19e719da22716b634d9644532514ba03e48d36306a3508bbdb57bb8239759d1a"
+    },
+    {
+      "path": "project/lib/neko-files.xml",
+      "bytes": 1731,
+      "lines": 36,
+      "sha256": "53856826a0fd211210a21e1ca8d0d2ffe6969153945d4bf647cca5f5ed572a22"
+    },
+    {
+      "path": "project/lib/ogg-files.xml",
+      "bytes": 828,
+      "lines": 24,
+      "sha256": "ed62bc4f5d786c91b7a330316cee5e24f5ee0b83b4bb0dc0a1969899c3e6baf1"
+    },
+    {
+      "path": "project/lib/openal-files.xml",
+      "bytes": 8575,
+      "lines": 156,
+      "sha256": "a4616b59d2c27e032ebbf140600331bd24296906dc1890d473e3a6fd97293b99"
+    },
+    {
+      "path": "project/lib/pixman-files.xml",
+      "bytes": 5395,
+      "lines": 80,
+      "sha256": "95f9c148a8f678f0d0e9dfa5fd580ec58906f2fb05c88893b1ca6a91935a5180"
+    },
+    {
+      "path": "project/lib/png-files.xml",
+      "bytes": 2020,
+      "lines": 51,
+      "sha256": "fa6aec61e0e7cc6428ac7e3f1481737fabf8ae745db332f97118c5c60c4f12da"
+    },
+    {
+      "path": "project/lib/sdl-files.xml",
+      "bytes": 52981,
+      "lines": 729,
+      "sha256": "326c8f6ca4690bee8f0e8b3d322b7ba50d5ec0afcb3dfd225ad5b788e5e0eeb1"
+    },
+    {
+      "path": "project/lib/sdl_sound-files.xml",
+      "bytes": 9853,
+      "lines": 181,
+      "sha256": "54d204ad80dc0db91234070a65ac2d35eff109c180eaa2ffb99186b059502721"
+    },
+    {
+      "path": "project/lib/tinyfiledialogs-files.xml",
+      "bytes": 292,
+      "lines": 12,
+      "sha256": "c4b39b1d5c1aa5b5c47941b64d7eb5a8fe59cab8218aa049ef4ccd399e4f88ba"
+    },
+    {
+      "path": "project/lib/vorbis-files.xml",
+      "bytes": 3560,
+      "lines": 69,
+      "sha256": "2cac0950aaeb389db9317d06d097638c1861c434ad521fb857762d33df6f459c"
+    },
+    {
+      "path": "project/lib/vpx-files.xml",
+      "bytes": 3629,
+      "lines": 61,
+      "sha256": "25b5fee05642cfe41669bfdb6d0f7d266184f5d1d0e70bc9a4a4ed2e5c7979ec"
+    },
+    {
+      "path": "project/lib/webm-files.xml",
+      "bytes": 547,
+      "lines": 17,
+      "sha256": "59f31458bda10d3f6853889b0719fc66d0ce6b8020cf8453aff442c4d9532b62"
+    },
+    {
+      "path": "project/lib/zlib-files.xml",
+      "bytes": 1161,
+      "lines": 29,
+      "sha256": "2914dc823e3f151d49b6038fb51ec59ecaa735377eedef1c2e26ce9cac2bbe9e"
+    },
+    {
+      "path": "project/src/ExternalInterface.cpp",
+      "bytes": 2966432,
+      "lines": 69559,
+      "sha256": "1a5c42e59ad79a97006a6d8ccda866c8a91a55bf78b17c79724746be8906f96a"
+    },
+    {
+      "path": "project/src/SDL3Extensions.cpp",
+      "bytes": 7888,
+      "lines": 318,
+      "sha256": "0f5dfdceb7c43919248806beb2a6407eb5489d8e84f691d655219f0a942a31ca"
+    },
+    {
+      "path": "project/src/app/ApplicationEvent.cpp",
+      "bytes": 1116,
+      "lines": 59,
+      "sha256": "05bc484f3c01880b9e05c6969cb9722ac4806ba2336d71919ef30e348b75c643"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLApplication.cpp",
+      "bytes": 39389,
+      "lines": 1792,
+      "sha256": "440544dbc593db315275e5dea5d5036ccef3ff0d4a650255bdb3ba9e3ac274ea"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLApplication.h",
+      "bytes": 4705,
+      "lines": 181,
+      "sha256": "34c8e1b3fd370051a83f36ac13b5e91beb53ae5c7da2c96b7ade80000b88fa57"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLCursor.h",
+      "bytes": 554,
+      "lines": 33,
+      "sha256": "d451ef183af693de76d6f2f99e52a094a27e78490f7514219688bc1adbdff1a5"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLGamepad.cpp",
+      "bytes": 2922,
+      "lines": 136,
+      "sha256": "d6c7ffff32713dbef3f3a84776430b072bb7069abf2262d21eb2c4ed7844a5e8"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLGamepad.h",
+      "bytes": 443,
+      "lines": 28,
+      "sha256": "dd94403aadf190ddad7e3a824cfd0ee4bcfe993c32c5c778dea80a620338beb4"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLJoystick.cpp",
+      "bytes": 2758,
+      "lines": 166,
+      "sha256": "10701f1ffd9306dcd8a9b5807a9118209693e640a2418c78a73188e104b6e235"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLJoystick.h",
+      "bytes": 379,
+      "lines": 29,
+      "sha256": "c39535e961bcfb08036785a2dbf90c39f5a3509b82b9724d29b954040d9ee533"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLKeyCode.cpp",
+      "bytes": 328,
+      "lines": 22,
+      "sha256": "cb26f75129d08dac70d9e7f902af88746db87361b021e6d931a2842fc04194f7"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLMutex.cpp",
+      "bytes": 601,
+      "lines": 67,
+      "sha256": "6f82d5de2cbdd77f1e15354b62ce73f48bd97a1baad162fc8f95f55dc1ba55ae"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLSystem.cpp",
+      "bytes": 19358,
+      "lines": 913,
+      "sha256": "cb69d2089f5964b6dd4b245f594f5895b0872b3fabb21a95d740e87ae14d8fbc"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLWindow.cpp",
+      "bytes": 44581,
+      "lines": 2099,
+      "sha256": "79b467c5e116c002bea0aef6893f49c768d2298485fdf75915f3c16d0e6120fc"
+    },
+    {
+      "path": "project/src/backend/sdl/SDLWindow.h",
+      "bytes": 4039,
+      "lines": 119,
+      "sha256": "ed65c9ecd5abffe5eb3978a95f99f9a9e2c887da7033115f63bd903fa6c594c4"
+    },
+    {
+      "path": "project/src/graphics/Image.cpp",
+      "bytes": 821,
+      "lines": 48,
+      "sha256": "cd6f277af3e1e3d085235bc9606f9b533d81e27227a21dbe9cb7a76e81a82854"
+    },
+    {
+      "path": "project/src/graphics/ImageBuffer.cpp",
+      "bytes": 3269,
+      "lines": 150,
+      "sha256": "12a73b5616521cc1120c20234eb0f26cda9f924bb453eac73e992e48bc142fe6"
+    },
+    {
+      "path": "project/src/graphics/RenderEvent.cpp",
+      "bytes": 825,
+      "lines": 53,
+      "sha256": "f2251afb78fbcdcf8424ecca750f0e47984d0f3aac12ed502572a339d9e5a777"
+    },
+    {
+      "path": "project/src/graphics/cairo/CairoBindings.cpp",
+      "bytes": 66817,
+      "lines": 2528,
+      "sha256": "9bfebcba023904071c59cf49ad9239cb262bf53e688e2774c5e0ba41d14a7957"
+    },
+    {
+      "path": "project/src/graphics/format/JPEG.cpp",
+      "bytes": 9442,
+      "lines": 497,
+      "sha256": "3e057a4b336ad583e873f89222fee2e27ae8d7602957acff81543ca05e2392ac"
+    },
+    {
+      "path": "project/src/graphics/format/PNG.cpp",
+      "bytes": 6886,
+      "lines": 322,
+      "sha256": "e866ec2318d1f2d9dc15f0bcdfbae6e499e13728c199ce7d66f5d7d63a76bb44"
+    },
+    {
+      "path": "project/src/graphics/opengl/OpenGL.h",
+      "bytes": 4950,
+      "lines": 182,
+      "sha256": "6ddb0255a93cdd4a1d6a1f8891f9fb0cfdc3f83d289565a2002cff5e7abd7eb0"
+    },
+    {
+      "path": "project/src/graphics/opengl/OpenGLBindings.cpp",
+      "bytes": 141747,
+      "lines": 6232,
+      "sha256": "e3954fb555d74b051195da408bddf00d7be1218060738524d4a8976c3531f9bc"
+    },
+    {
+      "path": "project/src/graphics/opengl/OpenGLBindings.h",
+      "bytes": 698,
+      "lines": 52,
+      "sha256": "63e467ea19e6c363d1943451b8e76bd1f9c5bea7182a9b44edf17461d1142523"
+    },
+    {
+      "path": "project/src/graphics/opengl/OpenGLExtensions.h",
+      "bytes": 26344,
+      "lines": 427,
+      "sha256": "dad74bc43b25aca5eda8793f408f1a9821520c41585e5a0e28700c4ea72a8b13"
+    },
+    {
+      "path": "project/src/graphics/utils/ImageDataUtil.cpp",
+      "bytes": 23977,
+      "lines": 896,
+      "sha256": "47444677446aed20afa8ff93df869688f2c25a5a70e9ea307cb975b4ed8f1f71"
+    },
+    {
+      "path": "project/src/graphics/vulkan/VKRenderer.cpp",
+      "bytes": 50575,
+      "lines": 1751,
+      "sha256": "03abd9accb0c50add9827a0d8bb2d5c1fe5a127fc8acb6390b0655e0b736180f"
+    },
+    {
+      "path": "project/src/hx/CFFIExt.cpp",
+      "bytes": 55,
+      "lines": 3,
+      "sha256": "6e33c99202aacd2782a1e85f0fbbfd0e07dfacfd4568ee918da3e8fe56eb5531"
+    },
+    {
+      "path": "project/src/math/ColorMatrix.cpp",
+      "bytes": 2583,
+      "lines": 182,
+      "sha256": "9178990d1729badc45f793c8a05546fe478832b8f7fbc851069fd7839804affe"
+    },
+    {
+      "path": "project/src/math/Matrix3.cpp",
+      "bytes": 1701,
+      "lines": 93,
+      "sha256": "0984ab2fa9de98d56285ace7be2598c526b6278b963a039dd99894c1902c0d9a"
+    },
+    {
+      "path": "project/src/math/Rectangle.cpp",
+      "bytes": 1956,
+      "lines": 109,
+      "sha256": "fd98e9167bcc06c8ab713a8919aab8a7aaa2de732ad72172328a7d8f2e9ae4db"
+    },
+    {
+      "path": "project/src/math/Vector2.cpp",
+      "bytes": 928,
+      "lines": 78,
+      "sha256": "e63c2d0017d03cfea663431044047054a5a6be11dcbfc6cbed43297f9789114f"
+    },
+    {
+      "path": "project/src/media/AudioBuffer.cpp",
+      "bytes": 1706,
+      "lines": 86,
+      "sha256": "0f97462e398f2c38ce11f8e0f4f5744659ca54f9acb5cae1ab728366b8f95d72"
+    },
+    {
+      "path": "project/src/media/SDLSound.cpp",
+      "bytes": 8858,
+      "lines": 442,
+      "sha256": "d9486766f7ca6d1ce5ae98ef84962d2536396cffd86f96347ca18fd65eda06e3"
+    },
+    {
+      "path": "project/src/media/SDLSoundBindings.cpp",
+      "bytes": 8733,
+      "lines": 428,
+      "sha256": "066a770fe6e3584f8034d2382be5389fdeb724aa1fb4ed3d5f7a45fdf36d010b"
+    },
+    {
+      "path": "project/src/media/codecs/vorbis/VorbisBindings.cpp",
+      "bytes": 22994,
+      "lines": 808,
+      "sha256": "4abd4ee8e71c2e0b9818b856afff46196d6ac0ecdb2ba25930018a343755f16b"
+    },
+    {
+      "path": "project/src/media/codecs/vorbis/VorbisFile.cpp",
+      "bytes": 3308,
+      "lines": 198,
+      "sha256": "f923504b045fa409a2191d198d44019f6cd3bec31be182a40892c6ddb2d931eb"
+    },
+    {
+      "path": "project/src/media/containers/FLAC.cpp",
+      "bytes": 2429,
+      "lines": 126,
+      "sha256": "44231fd9ab9943315b76907907dc9835766818aec9a8b34111d2bec642c374df"
+    },
+    {
+      "path": "project/src/media/containers/MP3.cpp",
+      "bytes": 2529,
+      "lines": 127,
+      "sha256": "90a2518b57160130191b0be91bb0e2805396d388fac2baea01d9379e77c87eaf"
+    },
+    {
+      "path": "project/src/media/containers/OGG.cpp",
+      "bytes": 1597,
+      "lines": 90,
+      "sha256": "f8433aed96d8619d3f2e54d765532ce2b9e6ad2f3ce4b805d3cc8f738934bce7"
+    },
+    {
+      "path": "project/src/media/containers/WAV.cpp",
+      "bytes": 4834,
+      "lines": 213,
+      "sha256": "4314a45d0a6f7efb182284500602f67e6314bc5d6b5b78920eba971427b4da8e"
+    },
+    {
+      "path": "project/src/media/openal/OpenALBindings.cpp",
+      "bytes": 83767,
+      "lines": 3897,
+      "sha256": "2390731ef0213cd000a2d3d0d9abb2394d11342d6ba99853ebe6524719fc7cb3"
+    },
+    {
+      "path": "project/src/net/curl/CURLBindings.cpp",
+      "bytes": 74457,
+      "lines": 2921,
+      "sha256": "8a87a874414de892462d0181af5e22ccde244aae79040ba72aec0c0cfd7cd7bc"
+    },
+    {
+      "path": "project/src/system/CFFI.cpp",
+      "bytes": 7718,
+      "lines": 154,
+      "sha256": "a94720f3dd5b87f1b09142c9e9dee42f32e7dc919db2b8859dac5c857b95d3a5"
+    },
+    {
+      "path": "project/src/system/CFFIPointer.cpp",
+      "bytes": 852,
+      "lines": 61,
+      "sha256": "20455595762ebb70fe57554a3966767a3e6db20685930f3822375264b81681e3"
+    },
+    {
+      "path": "project/src/system/ClipboardEvent.cpp",
+      "bytes": 894,
+      "lines": 54,
+      "sha256": "b05c395c196b8653c085051d6df7c8a94af7c92df7f43c531d070adc3355fbf4"
+    },
+    {
+      "path": "project/src/system/Display.cpp",
+      "bytes": 202,
+      "lines": 13,
+      "sha256": "b9a3f6df2f8b93bae5010357967c78d3fd379c262f60ba13ff97cb8378e2eccb"
+    },
+    {
+      "path": "project/src/system/DisplayMode.cpp",
+      "bytes": 1845,
+      "lines": 88,
+      "sha256": "dc137cce2cadddbbc707aabef1940bb790475e43a8f093249e067be824a5d924"
+    },
+    {
+      "path": "project/src/system/FileWatcher.cpp",
+      "bytes": 2538,
+      "lines": 140,
+      "sha256": "10fdbd533f0765e11961ea15cf149458bd9394597c3051a1827b996bb9562081"
+    },
+    {
+      "path": "project/src/system/JNI.cpp",
+      "bytes": 40884,
+      "lines": 2114,
+      "sha256": "0e93abe78eb4619c0edb8072efc46dde7199c8a03eb4d793b07d4e58f4a33636"
+    },
+    {
+      "path": "project/src/system/Locale.cpp",
+      "bytes": 965,
+      "lines": 56,
+      "sha256": "b5ea8d30ba7f6306b0f5812e6a9859d07fcd867ec010e1a258c355be336ca929"
+    },
+    {
+      "path": "project/src/system/OrientationEvent.cpp",
+      "bytes": 1373,
+      "lines": 64,
+      "sha256": "596c7e8fcf863da352e35a87a634aaa03e085c11f5b2feef3697ac8d72e9dbb0"
+    },
+    {
+      "path": "project/src/system/SensorEvent.cpp",
+      "bytes": 1442,
+      "lines": 74,
+      "sha256": "343d1e6a61ee39c3f29ae33f2c7d7a15668f17e04e51ae0e557c1783462aef0b"
+    },
+    {
+      "path": "project/src/system/System.cpp",
+      "bytes": 7987,
+      "lines": 423,
+      "sha256": "c5b8029a933379261407e3a27dbe55031ed1ff24fc1f7216120c8dfa97497942"
+    },
+    {
+      "path": "project/src/system/ValuePointer.cpp",
+      "bytes": 3749,
+      "lines": 270,
+      "sha256": "ff562a93de75828e6eb0b4fed6d785ed9d711cd85e2079fa5dc3b53662008b34"
+    },
+    {
+      "path": "project/src/text/Font.cpp",
+      "bytes": 37907,
+      "lines": 1524,
+      "sha256": "8c05f2c1845a6a47f0f8d3f9b561768e21dd6617456e9d4a11f93d4e160341fb"
+    },
+    {
+      "path": "project/src/text/harfbuzz/HarfbuzzBindings.cpp",
+      "bytes": 61121,
+      "lines": 2334,
+      "sha256": "009ef8778288b3adfeb5cc7a4abfc9551d13f3b51749bdf7576e0a62bd3b0d19"
+    },
+    {
+      "path": "project/src/ui/DropEvent.cpp",
+      "bytes": 1142,
+      "lines": 62,
+      "sha256": "9e22f1a1827ebfbac463d142489271e463b9931e32baa665822ca94cca0ecdce"
+    },
+    {
+      "path": "project/src/ui/FileDialog.cpp",
+      "bytes": 10568,
+      "lines": 457,
+      "sha256": "ddb5045011bc81945456ce30a85f336bfa2874fcf5302d01133129ada4bd9898"
+    },
+    {
+      "path": "project/src/ui/GamepadEvent.cpp",
+      "bytes": 1773,
+      "lines": 79,
+      "sha256": "c3e89f93d82048d8f6f93031c22f79242cb5706f8275b34f6c96aaabe256ccfa"
+    },
+    {
+      "path": "project/src/ui/JoystickEvent.cpp",
+      "bytes": 1758,
+      "lines": 79,
+      "sha256": "f2f69944a2cdfe482ea5a86369565cd6e6c24b50c9cdbca447caf067bee4c153"
+    },
+    {
+      "path": "project/src/ui/KeyEvent.cpp",
+      "bytes": 1601,
+      "lines": 74,
+      "sha256": "d977258de6221aa6d618e67dd7f9e11ece9ce27eeedb9032294da0c76feb44e4"
+    },
+    {
+      "path": "project/src/ui/MouseEvent.cpp",
+      "bytes": 2274,
+      "lines": 97,
+      "sha256": "34c9346fe46abc4131dcaaf115e895c5c6fb24dfefbda10f919cbc7786304239"
+    },
+    {
+      "path": "project/src/ui/TextEvent.cpp",
+      "bytes": 1784,
+      "lines": 86,
+      "sha256": "27679726708e51fa029002b493a22a2263e645630ad8c068c58f2688d0b656f1"
+    },
+    {
+      "path": "project/src/ui/TouchEvent.cpp",
+      "bytes": 1960,
+      "lines": 89,
+      "sha256": "0bcdc8a415c252f0831421039e39da7a16c5828c5f70cd80e1bf1cb253724cc9"
+    },
+    {
+      "path": "project/src/ui/WindowEvent.cpp",
+      "bytes": 2006,
+      "lines": 108,
+      "sha256": "98b535638906d6fc1935dc7629554afec72e341742762088dd1d70e6eedd0369"
+    },
+    {
+      "path": "project/src/utils/ArrayBufferView.cpp",
+      "bytes": 1986,
+      "lines": 114,
+      "sha256": "f52a929c14eafe98543c76b1c952fef5b4139f8d267790a55f58ce902d6a9dd7"
+    },
+    {
+      "path": "project/src/utils/Bytes.cpp",
+      "bytes": 5033,
+      "lines": 325,
+      "sha256": "2cf94c920e540ac897dfff85953c87208ce207437d9bf1b507869b72202baa2b"
+    },
+    {
+      "path": "project/src/utils/compress/LZMA.cpp",
+      "bytes": 3540,
+      "lines": 97,
+      "sha256": "343839c3d5bb47cb8125d36ede5baa78216396766c281eb27a52ef1ce14690d1"
+    },
+    {
+      "path": "project/src/utils/compress/Zlib.cpp",
+      "bytes": 3145,
+      "lines": 168,
+      "sha256": "8d84b321f602e22749d8515feba3e23a12a179ef3c8524d6a12aaf175da0e975"
+    },
+    {
+      "path": "project/src/vm/NekoVM.cpp",
+      "bytes": 1596,
+      "lines": 70,
+      "sha256": "71464ecf3084b9a24ea54fadbb825c2f98a8df2ec58b89cd52582b84de45e397"
+    }
+  ]
+}

@@ -29,6 +29,7 @@ class VK
 	public static inline var SUBOPTIMAL_KHR = 1000001003;
 	public static inline var ERROR_INITIALIZATION_FAILED = -3;
 	public static inline var ERROR_OUT_OF_DATE_KHR = -1000001004;
+	public static inline var ERROR_SURFACE_LOST_KHR = -1000001144;
 
 	public static inline var KHR_SWAPCHAIN_EXTENSION_NAME = "VK_KHR_swapchain";
 	public static inline var EXT_EXTENDED_DYNAMIC_STATE_3_EXTENSION_NAME = "VK_EXT_extended_dynamic_state3";

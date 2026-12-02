@@ -185,6 +185,32 @@ class VKPhysicalDevice
 	}
 
 	/**
+		Creates a device with `queueCount` queues from one queue family.
+
+		Queues are created together with the device (Vulkan does not allow adding
+		them later); the returned `VKDevice.queues` array exposes all of them,
+		with `graphicsQueue` being queue 0. This leaves optional features
+		disabled, same as `createDevice()`.
+	**/
+	public function createDeviceMultiQueue(queueFamily:VKQueueFamilyInfo, queueCount:Int = 2, extensions:Array<String> = null):VKDevice
+	{
+		if (queueFamily == null) return null;
+		if (extensions == null) extensions = [VK.KHR_SWAPCHAIN_EXTENSION_NAME];
+		if (instance == null || instance.context == null || !instance.isValid()) return null;
+
+		#if (!macro && lime_cffi && lime_vulkan)
+		var data:Dynamic = NativeCFFI.lime_vk_create_device_multi_queue(instance.context.__windowHandle, instance.handle.high, instance.handle.low,
+			handle.high, handle.low, queueFamily.index, queueCount, extensions);
+		if (data != null)
+		{
+			return new VKDevice(this, queueFamily, extensions, data);
+		}
+		#end
+
+		return null;
+	}
+
+	/**
 		Returns the first queue family that matches the requested capabilities.
 	**/
 	public function getQueueFamily(requireGraphics:Bool = true, requirePresent:Bool = false, requireCompute:Bool = false,

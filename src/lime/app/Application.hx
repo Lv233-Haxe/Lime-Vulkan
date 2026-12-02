@@ -110,11 +110,20 @@ class Application extends Module
 	**/
 	public var vsyncMode(get, set):VSyncMode;
 
+	/**
+		TPS/FPS split: the rate (per second) at which `onUpdate` fires, decoupled
+		from the render (RENDER event) rate. Only supported on native targets
+		with a decoupled logic clock; `<= 0` glues the update tick back onto the
+		render tick, which reproduces the legacy single-clock behavior.
+	**/
+	public var updateRate(get, set):Float;
+
 	@:noCompletion private var __backend:ApplicationBackend;
 	@:noCompletion private var __frameRate:Float;
 	@:noCompletion private var __frameConfigured:Bool;
 	@:noCompletion private var __frameOptions:FrameOptions;
 	@:noCompletion private var __frameProfile:FrameProfile;
+	@:noCompletion private var __logicRate:Float;
 	@:noCompletion private var __preloader:Preloader;
 	@:noCompletion private var __vsyncMode:VSyncMode;
 	@:noCompletion private var __window:Window;
@@ -131,6 +140,7 @@ class Application extends Module
 				"frameOptions": {get: p.get_frameOptions, set: p.set_frameOptions},
 				"frameProfile": {get: p.get_frameProfile, set: p.set_frameProfile},
 				"preloader": {get: p.get_preloader},
+				"updateRate": {get: p.get_updateRate, set: p.set_updateRate},
 				"vsyncMode": {get: p.get_vsyncMode, set: p.set_vsyncMode},
 				"window": {get: p.get_window},
 				"windows": {get: p.get_windows}
@@ -161,12 +171,18 @@ class Application extends Module
 				uncapMode: UncapMode.Off
 			};
 		__frameProfile = FrameProfile.Balanced;
+		__logicRate = 0;
 		__windowByID = new Map();
 		__windows = new Array();
 		__vsyncMode = VSyncMode.Off;
 
 		__backend = new ApplicationBackend(this);
 		__backend.configureFrameTiming(__frameProfile, __frameRate, __copyFrameOptions(__frameOptions));
+		// NOTE: configureLogicRate is intentionally NOT called here — the C++ side
+		// initializes the logic tick to "follow the render tick" on its own, and
+		// touching the CFFI entry in the constructor would hard-crash a build
+		// pairing this Haxe source with a pre-split ndll. It is only invoked from
+		// the updateRate setter (i.e. only when the split is actually used).
 		__backend.setVSyncMode(__vsyncMode);
 
 		__registerLimeModule(this);
@@ -734,6 +750,29 @@ class Application extends Module
 	{
 		__applyFrameConfiguration(__frameProfile, __frameOptions, value, true);
 		return __vsyncMode;
+	}
+
+	@:noCompletion private inline function get_updateRate():Float
+	{
+		return __logicRate;
+	}
+
+	@:noCompletion private function set_updateRate(value:Float):Float
+	{
+		__applyLogicRate(value);
+		return __logicRate;
+	}
+
+	// TPS/FPS split: push the decoupled logic tick rate to the backend.
+	// rate <= 0 re-attaches the logic tick to the render tick (legacy behavior).
+	@:noCompletion private function __applyLogicRate(rate:Float):Void
+	{
+		__logicRate = __normalizeFrameRate(rate);
+
+		if (__backend != null)
+		{
+			__backend.configureLogicRate(__logicRate);
+		}
 	}
 
 	@:noCompletion private function get_deviceOrientation():Orientation

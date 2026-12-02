@@ -1,0 +1,4485 @@
+{
+ "total": 559,
+ "problems": {},
+ "unresolved_pfn_calls": [],
+ "rows": [
+  {
+   "name": "lime_vk_acquire_drm_display_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_acquire_next_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_acquire_next_image_2_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_acquire_next_image_khr",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_acquire_profiling_lock_khr",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_allocate_command_buffer",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_allocate_descriptor_set",
+   "issues": [],
+   "sig": "oiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_allocate_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_allocate_memory_ex",
+   "issues": [],
+   "sig": "oiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_anti_lag_update_amd",
+   "issues": [],
+   "sig": "oiiiioob"
+  },
+  {
+   "name": "lime_vk_begin_command_buffer",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_acceleration_structure_memory_nv",
+   "issues": [],
+   "sig": "oiiiiioob"
+  },
+  {
+   "name": "lime_vk_bind_buffer_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_buffer_memory2",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_image_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_image_memory2",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_optical_flow_session_image_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_bind_video_session_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_conditional_rendering_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_conditional_rendering_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_custom_resolve_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_cmd_begin_gpa_sample_amd",
+   "issues": [],
+   "sig": "oiiiiiiiiooo"
+  },
+  {
+   "name": "lime_vk_cmd_begin_gpa_session_amd",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_begin_query",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_begin_query_indexed_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_begin_render_pass",
+   "issues": [],
+   "sig": "oiiiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_render_pass2",
+   "issues": [],
+   "sig": "oiiiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_rendering",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_transform_feedback_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_transform_feedback_ext",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_begin_video_coding_khr",
+   "issues": [],
+   "sig": "oiiiiiiooob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_buffers_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_set",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_set_dynamic_offset",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_set_ex",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_descriptor_sets_2",
+   "issues": [],
+   "sig": "oiiiiiiooob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_index_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_index_buffer_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_index_buffer_3_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_pipeline",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_pipeline_shader_group_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_resource_heap_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_sampler_heap_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_shaders_ext",
+   "issues": [],
+   "sig": "oiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_shading_rate_image_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_transform_feedback_buffers_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_transform_feedback_buffers_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiooob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_vertex_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_bind_vertex_buffers_2",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_bind_vertex_buffers_3_khr",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_blit_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_blit_image_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_build_partitioned_acceleration_structures_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_clear_attachments",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_clear_color_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_clear_depth_stencil_image",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_control_video_coding_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_acceleration_structure_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_acceleration_structure_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_copy_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_buffer_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_buffer_to_image_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_buffer_to_image_region",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_gpa_session_results_amd",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_copy_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_image_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_image_to_buffer_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_image_to_buffer_region",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_image_to_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_indirect_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_indirect_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_to_image_indirect_khr",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_to_image_indirect_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_memory_to_image_khr",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_micromap_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_query_pool_results",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_copy_query_pool_results_to_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_cmd_debug_marker_begin_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_cmd_debug_marker_end_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_debug_marker_insert_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_cmd_decode_video_khr",
+   "issues": [],
+   "sig": "oiiiiiiooooob"
+  },
+  {
+   "name": "lime_vk_cmd_decompress_memory_ext",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_decompress_memory_indirect_count_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_decompress_memory_indirect_count_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_decompress_memory_nv",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_dispatch",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_dispatch_base",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_dispatch_indirect",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_dispatch_indirect_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indexed",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indexed_indirect",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indexed_indirect_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indexed_indirect_count",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indexed_indirect_count_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect_byte_count_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect_byte_count_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect_count",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_indirect_count_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_indirect_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_indirect_count_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_indirect_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_indirect_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_mesh_tasks_nv",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_multi_ext",
+   "issues": [],
+   "sig": "oiiiiiiioiiib"
+  },
+  {
+   "name": "lime_vk_cmd_draw_multi_indexed_ext",
+   "issues": [],
+   "sig": "oiiiiiiioiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_encode_video_khr",
+   "issues": [],
+   "sig": "oiiiiiiooooob"
+  },
+  {
+   "name": "lime_vk_cmd_end_conditional_rendering_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_gpa_sample_amd",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_gpa_session_amd",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_query",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_query_indexed_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_render_pass",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_render_pass2",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_rendering",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_end_rendering_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_end_transform_feedback_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_end_transform_feedback_ext",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_end_video_coding_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_execute_commands",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_execute_generated_commands_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_execute_generated_commands_nv",
+   "issues": [],
+   "sig": "oiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_fill_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_fill_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_cmd_insert_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_cmd_next_subpass",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_next_subpass2",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_optical_flow_execute_nv",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_pipeline_barrier2",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_pipeline_barrier_image",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_pipeline_barrier_image2",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_preprocess_generated_commands_ext",
+   "issues": [],
+   "sig": "oiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_cmd_preprocess_generated_commands_nv",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_push_constants",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_push_constants_2",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_push_data_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_push_descriptor_set",
+   "issues": [],
+   "sig": "oiiiiiiiiiiioooob"
+  },
+  {
+   "name": "lime_vk_cmd_push_descriptor_set_2",
+   "issues": [],
+   "sig": "oiiiiiiooooob"
+  },
+  {
+   "name": "lime_vk_cmd_push_descriptor_set_with_template",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_push_descriptor_set_with_template_2",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_reset_event",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_reset_event_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_reset_query_pool",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_resolve_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_resolve_image_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_alpha_to_coverage_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_alpha_to_one_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_attachment_feedback_loop_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_blend_constants",
+   "issues": [],
+   "sig": "oiiiiiiddddb"
+  },
+  {
+   "name": "lime_vk_cmd_set_checkpoint_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_coarse_sample_order_nv",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_set_color_blend_advanced_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_color_blend_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_color_blend_equation_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_color_write_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_color_write_mask_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_compute_occupancy_priority_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_conservative_rasterization_mode_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_modulation_mode_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_modulation_table_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_modulation_table_nv",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_reduction_mode_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_to_color_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_coverage_to_color_location_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_cull_mode",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_bias",
+   "issues": [],
+   "sig": "oiiiiiidddb"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_bias_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_bias_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_bounds",
+   "issues": [],
+   "sig": "oiiiiiiddb"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_bounds_test_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_clamp_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_clamp_range_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_clip_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_clip_negative_one_to_one_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_compare_op",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_test_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_depth_write_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_descriptor_buffer_offsets_2_ext",
+   "issues": [],
+   "sig": "oiiiiiiooob"
+  },
+  {
+   "name": "lime_vk_cmd_set_descriptor_buffer_offsets_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_set_device_mask",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_discard_rectangle_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_discard_rectangle_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_discard_rectangle_mode_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_event",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_event_2",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_exclusive_scissor_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_exclusive_scissor_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_extra_primitive_overestimation_size_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_fragment_shading_rate_enum_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_fragment_shading_rate_khr",
+   "issues": [],
+   "sig": "oiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_front_face",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_line_rasterization_mode_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_line_stipple",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_line_stipple_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_line_width",
+   "issues": [],
+   "sig": "oiiiiiidb"
+  },
+  {
+   "name": "lime_vk_cmd_set_logic_op_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_logic_op_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_patch_control_points_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_polygon_mode_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_primitive_restart_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_primitive_restart_index_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_primitive_topology",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_provoking_vertex_mode_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_rasterization_samples_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_rasterization_stream_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_rasterizer_discard_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_ray_tracing_pipeline_stack_size_khr",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_rendering_attachment_locations",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_set_rendering_input_attachment_indices",
+   "issues": [],
+   "sig": "oiiiiiioooob"
+  },
+  {
+   "name": "lime_vk_cmd_set_representative_fragment_test_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_sample_locations_enable_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_sample_locations_ext",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_set_sample_mask_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_scissor",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_scissor_with_count",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_shading_rate_image_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_stencil_compare_mask",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_stencil_op",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_stencil_reference",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_stencil_test_enable",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_stencil_write_mask",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_tessellation_domain_origin_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_vertex_input_ext",
+   "issues": [],
+   "sig": "oiiiiiiioiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport",
+   "issues": [],
+   "sig": "oiiiiiiddddddb"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport_shading_rate_palette_nv",
+   "issues": [],
+   "sig": "oiiiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport_swizzle_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport_w_scaling_enable_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport_w_scaling_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_set_viewport_with_count",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_trace_rays_indirect_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_trace_rays_indirect_khr",
+   "issues": [],
+   "sig": "oiiiiiiooooiib"
+  },
+  {
+   "name": "lime_vk_cmd_trace_rays_khr",
+   "issues": [],
+   "sig": "oiiiiiiooooiiib"
+  },
+  {
+   "name": "lime_vk_cmd_update_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_update_memory_khr",
+   "issues": [],
+   "sig": "oiiiiiioiob"
+  },
+  {
+   "name": "lime_vk_cmd_update_pipeline_indirect_buffer_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_wait_events",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_wait_events_2",
+   "issues": [],
+   "sig": "oiiiiiioob"
+  },
+  {
+   "name": "lime_vk_cmd_write_acceleration_structures_properties_khr",
+   "issues": [],
+   "sig": "oiiiiiiioiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_acceleration_structures_properties_nv",
+   "issues": [],
+   "sig": "oiiiiiiioiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_buffer_marker_2_amd",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_buffer_marker_amd",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_marker_to_memory_amd",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_cmd_write_micromaps_properties_ext",
+   "issues": [],
+   "sig": "oiiiiiiioiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_timestamp",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_cmd_write_timestamp_2",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_compile_deferred_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_copy_acceleration_structure_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_copy_image_to_image",
+   "issues": [],
+   "sig": "oiiiioob"
+  },
+  {
+   "name": "lime_vk_copy_image_to_memory",
+   "issues": [],
+   "sig": "oiiiiooob"
+  },
+  {
+   "name": "lime_vk_copy_memory_to_image",
+   "issues": [],
+   "sig": "oiiiiooob"
+  },
+  {
+   "name": "lime_vk_copy_micromap_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_create_acceleration_structure_2_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_acceleration_structure_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_buffer",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_buffer_view",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_command_pool",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_compute_pipeline",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_cu_function_nvx",
+   "issues": [],
+   "sig": "oiiiioso"
+  },
+  {
+   "name": "lime_vk_create_cu_module_nvx",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_create_deferred_operation_khr",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_create_descriptor_pool",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_descriptor_set_layout",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_descriptor_update_template",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_device",
+   "issues": [],
+   "sig": "oiiiiioo"
+  },
+  {
+   "name": "lime_vk_create_device_with_features",
+   "issues": [],
+   "sig": "oiiiiiooo"
+  },
+  {
+   "name": "lime_vk_create_display_mode_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_create_display_plane_surface_khr",
+   "issues": [],
+   "sig": "oiioo"
+  },
+  {
+   "name": "lime_vk_create_event",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_create_external_compute_queue_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_fence",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_create_framebuffer",
+   "issues": [],
+   "sig": "oiiiiiioiiio"
+  },
+  {
+   "name": "lime_vk_create_gpa_session_amd",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_graphics_pipeline",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiioo"
+  },
+  {
+   "name": "lime_vk_create_headless_surface_ext",
+   "issues": [],
+   "sig": "oiioo"
+  },
+  {
+   "name": "lime_vk_create_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_image_ex",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_image_view",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_image_view_ex",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_indirect_commands_layout_nv",
+   "issues": [],
+   "sig": "oiiiioooooo"
+  },
+  {
+   "name": "lime_vk_create_instance",
+   "issues": [],
+   "sig": "oso"
+  },
+  {
+   "name": "lime_vk_create_micromap_ext",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_optical_flow_session_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_pipeline_cache",
+   "issues": [],
+   "sig": "oiiiioiio"
+  },
+  {
+   "name": "lime_vk_create_pipeline_layout",
+   "issues": [],
+   "sig": "oiiiioiio"
+  },
+  {
+   "name": "lime_vk_create_private_data_slot",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_create_query_pool",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_render_pass",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_render_pass2",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_create_sampler",
+   "issues": [],
+   "sig": "oiiiiiiibdiddo"
+  },
+  {
+   "name": "lime_vk_create_sampler_ycbcr_conversion",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_semaphore",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_create_shader_module",
+   "issues": [],
+   "sig": "oiiiioiio"
+  },
+  {
+   "name": "lime_vk_create_shared_swapchains_khr",
+   "issues": [],
+   "sig": "oiiiiioooo"
+  },
+  {
+   "name": "lime_vk_create_swapchain",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_swapchain_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_create_timeline_semaphore",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_create_validation_cache_ext",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_create_video_session_parameters_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_debug_marker_set_object_name_ext",
+   "issues": [],
+   "sig": "oiiiiosb"
+  },
+  {
+   "name": "lime_vk_debug_marker_set_object_tag_ext",
+   "issues": [],
+   "sig": "oiiiioob"
+  },
+  {
+   "name": "lime_vk_debug_report_message_ext",
+   "issues": [],
+   "sig": "oiiiiiiiiissb"
+  },
+  {
+   "name": "lime_vk_deferred_operation_join_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_acceleration_structure_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_acceleration_structure_nv",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_buffer",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_buffer_view",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_command_pool",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_cu_function_nvx",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_cu_module_nvx",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_debug_report_callback_ext",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_debug_utils_messenger_ext",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_deferred_operation_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_descriptor_pool",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_descriptor_set_layout",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_descriptor_update_template",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_device",
+   "issues": [],
+   "sig": "oiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_event",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_external_compute_queue_nv",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_fence",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_framebuffer",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_gpa_session_amd",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_image",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_image_view",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_indirect_commands_layout_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_indirect_commands_layout_nv",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_indirect_execution_set_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_instance",
+   "issues": [],
+   "sig": "oiiv"
+  },
+  {
+   "name": "lime_vk_destroy_micromap_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_optical_flow_session_nv",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_pipeline",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_pipeline_binary_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_pipeline_cache",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_pipeline_layout",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_private_data_slot",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_query_pool",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_render_pass",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_sampler",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_sampler_ycbcr_conversion",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_semaphore",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_shader_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_shader_module",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_surface",
+   "issues": [],
+   "sig": "oiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_surface_khr",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_swapchain",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_destroy_swapchain_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_validation_cache_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_video_session_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_destroy_video_session_parameters_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_device_wait_idle",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_display_power_control_ext",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_download_memory",
+   "issues": [],
+   "sig": "oiiiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_end_command_buffer",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_enumerate_device_extension_properties",
+   "issues": [],
+   "sig": "oiiiiso"
+  },
+  {
+   "name": "lime_vk_enumerate_device_layer_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_enumerate_instance_extension_properties",
+   "issues": [],
+   "sig": "oso"
+  },
+  {
+   "name": "lime_vk_enumerate_instance_layer_properties",
+   "issues": [],
+   "sig": "oo"
+  },
+  {
+   "name": "lime_vk_enumerate_instance_version",
+   "issues": [],
+   "sig": "oo"
+  },
+  {
+   "name": "lime_vk_enumerate_physical_device_groups",
+   "issues": [],
+   "sig": "oiio"
+  },
+  {
+   "name": "lime_vk_flush_mapped_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_free_command_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiv"
+  },
+  {
+   "name": "lime_vk_free_descriptor_set",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_free_memory",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_get_acceleration_structure_device_address_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_acceleration_structure_memory_requirements_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_buffer_device_address",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_buffer_memory_requirements",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_buffer_memory_requirements2",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_buffer_opaque_capture_address",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_calibrated_timestamps_khr",
+   "issues": [],
+   "sig": "oiiiiioooo"
+  },
+  {
+   "name": "lime_vk_get_deferred_operation_max_concurrency_khr",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_deferred_operation_result_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_get_descriptor_indexing_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_descriptor_set_layout_binding_offset_ext",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_descriptor_set_layout_size_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_descriptor_set_layout_support",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_device_acceleration_structure_compatibility_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_device_buffer_memory_requirements",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_device_combined_image_sampler_index_nvx",
+   "issues": [],
+   "sig": "oiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_group_peer_memory_features",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_group_present_capabilities_khr",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_group_surface_present_modes_khr",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_image_memory_requirements",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_device_image_sparse_memory_requirements",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_device_image_subresource_layout",
+   "issues": [],
+   "sig": "oiiiiooooo"
+  },
+  {
+   "name": "lime_vk_get_device_memory_commitment",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_memory_opaque_capture_address",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_micromap_compatibility_ext",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_device_queue",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_device_queue2",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_display_mode_properties_2_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_display_mode_properties_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_display_plane_capabilities_2_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_display_plane_capabilities_khr",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_display_plane_supported_displays_khr",
+   "issues": [],
+   "sig": "oiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_drm_display_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_event_status",
+   "issues": [],
+   "sig": "oiiiiiii"
+  },
+  {
+   "name": "lime_vk_get_fence_fd_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_fence_status",
+   "issues": [],
+   "sig": "oiiiiiii"
+  },
+  {
+   "name": "lime_vk_get_generated_commands_memory_requirements_ext",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_generated_commands_memory_requirements_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_gpa_device_clock_info_amd",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_gpa_session_status_amd",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_get_image_drm_format_modifier_properties_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_memory_requirements",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_memory_requirements2",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_sparse_memory_requirements",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_sparse_memory_requirements2",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_subresource_layout",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_subresource_layout_2",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_image_view_address_nvx",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_image_view_handle_64_nvx",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_image_view_handle_nvx",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_inline_uniform_block_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_last_error",
+   "issues": [],
+   "sig": "o"
+  },
+  {
+   "name": "lime_vk_get_memory_fd_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_memory_fd_properties_khr",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_memory_host_pointer_properties_ext",
+   "issues": [],
+   "sig": "oiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_partitioned_acceleration_structures_build_sizes_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_calibrateable_time_domains_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_cooperative_matrix_properties_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_cooperative_matrix_properties_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_cooperative_vector_properties_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_descriptor_size_ext",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_display_plane_properties_2_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_display_plane_properties_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_external_buffer_properties",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_external_fence_properties",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_external_image_format_properties_nv",
+   "issues": [],
+   "sig": "oiiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_external_semaphore_properties",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_features",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_features2",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_format_properties",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_format_properties2",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_fragment_shading_rates_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_image_format_properties",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_image_format_properties2",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_memory_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_memory_properties2",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_multisample_properties_ext",
+   "issues": [],
+   "sig": "oiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_optical_flow_image_formats_nv",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_present_rectangles_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_properties2",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_queue_family_performance_query_passes_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_queue_family_properties2",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_sparse_image_format_properties",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_sparse_image_format_properties2",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_supported_framebuffer_mixed_samples_combinations_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_capabilities",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_capabilities_2_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_capabilities_2_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_capabilities_khr",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_formats",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_formats_2_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_formats_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_present_modes",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_present_modes_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_surface_support_khr",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_tool_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_physical_device_video_encode_quality_level_properties_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_physical_device_video_format_properties_khr",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_physical_devices",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_pipeline_cache_data",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_get_pipeline_indirect_device_address_nv",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_pipeline_key_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_pipeline_properties_ext",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_private_data",
+   "issues": [],
+   "sig": "oiiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_query_pool_results",
+   "issues": [],
+   "sig": "oiiiiiioiiiib"
+  },
+  {
+   "name": "lime_vk_get_ray_tracing_shader_group_stack_size_khr",
+   "issues": [],
+   "sig": "oiiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_render_area_granularity",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_rendering_area_granularity",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_semaphore_counter_value",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_semaphore_fd_khr",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_get_shader_module_create_info_identifier_ext",
+   "issues": [],
+   "sig": "oiiiiooo"
+  },
+  {
+   "name": "lime_vk_get_shader_module_identifier_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_sleep_status_legacy_nv",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_subgroup_size_control_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_get_swapchain_counter_ext",
+   "issues": [],
+   "sig": "oiiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_swapchain_images",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_swapchain_images_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_swapchain_status_khr",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_get_swapchain_timing_properties_ext",
+   "issues": [],
+   "sig": "oiiiiiio"
+  },
+  {
+   "name": "lime_vk_get_video_session_memory_requirements_khr",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_get_vulkan12_properties",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_import_fence_fd_khr",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_import_semaphore_fd_khr",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_invalidate_mapped_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_latency_sleep_legacy_nv",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_latency_sleep_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_map_memory",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_map_memory_2",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_merge_pipeline_caches",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_merge_validation_caches_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_queue_begin_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_queue_bind_sparse",
+   "issues": [],
+   "sig": "oiiiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_queue_end_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_queue_insert_debug_utils_label_ext",
+   "issues": [],
+   "sig": "oiiiiiiosb"
+  },
+  {
+   "name": "lime_vk_queue_notify_out_of_band_legacy_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_queue_notify_out_of_band_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_queue_present",
+   "issues": [],
+   "sig": "oiiiiiiiiiiii"
+  },
+  {
+   "name": "lime_vk_queue_submit",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_queue_submit_2",
+   "issues": [],
+   "sig": "oiiiiiiioooiib"
+  },
+  {
+   "name": "lime_vk_queue_submit_synced",
+   "issues": [],
+   "sig": "oiiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_queue_wait_idle",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_register_device_event_ext",
+   "issues": [],
+   "sig": "oiiiioo"
+  },
+  {
+   "name": "lime_vk_register_display_event_ext",
+   "issues": [],
+   "sig": "oiiiiiioo"
+  },
+  {
+   "name": "lime_vk_release_captured_pipeline_data_khr",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_release_display_ext",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_release_profiling_lock_khr",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_release_swapchain_images_khr",
+   "issues": [],
+   "sig": "oiiiioob"
+  },
+  {
+   "name": "lime_vk_reset_command_buffer",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_command_pool",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_descriptor_pool",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_event",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_fence",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_gpa_session_amd",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_reset_query_pool",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_debug_utils_object_name_ext",
+   "issues": [],
+   "sig": "oiiiiosb"
+  },
+  {
+   "name": "lime_vk_set_debug_utils_object_tag_ext",
+   "issues": [],
+   "sig": "oiiiioob"
+  },
+  {
+   "name": "lime_vk_set_device_memory_priority_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_event",
+   "issues": [],
+   "sig": "oiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_gpa_device_clock_mode_amd",
+   "issues": [],
+   "sig": "oiiiio"
+  },
+  {
+   "name": "lime_vk_set_hdr_metadata_ext",
+   "issues": [],
+   "sig": "oiiiiioob"
+  },
+  {
+   "name": "lime_vk_set_latency_marker_legacy_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_latency_marker_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_set_latency_sleep_mode_legacy_nv",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_latency_sleep_mode_nv",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_set_local_dimming_amd",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_private_data",
+   "issues": [],
+   "sig": "oiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_set_swapchain_present_timing_queue_size_ext",
+   "issues": [],
+   "sig": "oiiiiiiib"
+  },
+  {
+   "name": "lime_vk_shutdown_latency_device_legacy_nv",
+   "issues": [],
+   "sig": "oiiiib"
+  },
+  {
+   "name": "lime_vk_signal_semaphore",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_transition_image_layout",
+   "issues": [],
+   "sig": "oiiiiiob"
+  },
+  {
+   "name": "lime_vk_trim_command_pool",
+   "issues": [],
+   "sig": "oiiiiiiiv"
+  },
+  {
+   "name": "lime_vk_unmap_memory",
+   "issues": [],
+   "sig": "oiiiiiiv"
+  },
+  {
+   "name": "lime_vk_unmap_memory_2",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_unregister_custom_border_color_ext",
+   "issues": [],
+   "sig": "oiiiiib"
+  },
+  {
+   "name": "lime_vk_update_descriptor_set_buffer",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_update_descriptor_set_image",
+   "issues": [],
+   "sig": "oiiiiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_update_descriptor_set_with_template",
+   "issues": [],
+   "sig": "oiiiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_update_descriptor_sets",
+   "issues": [],
+   "sig": "oiiiiob"
+  },
+  {
+   "name": "lime_vk_update_indirect_execution_set_pipeline_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_update_indirect_execution_set_shader_ext",
+   "issues": [],
+   "sig": "oiiiiiiiob"
+  },
+  {
+   "name": "lime_vk_update_video_session_parameters_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_upload_memory",
+   "issues": [],
+   "sig": "oiiiiiiiioiib"
+  },
+  {
+   "name": "lime_vk_wait_for_fence",
+   "issues": [],
+   "sig": "oiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_wait_for_fences",
+   "issues": [],
+   "sig": "oiiiioiib"
+  },
+  {
+   "name": "lime_vk_wait_for_present_2_khr",
+   "issues": [],
+   "sig": "oiiiiiiob"
+  },
+  {
+   "name": "lime_vk_wait_for_present_khr",
+   "issues": [],
+   "sig": "oiiiiiiiiiib"
+  },
+  {
+   "name": "lime_vk_wait_semaphores",
+   "issues": [],
+   "sig": "oiiiioiib"
+  },
+  {
+   "name": "lime_vk_write_mapped_memory",
+   "issues": [],
+   "sig": "oiiiiiiiioiib"
+  }
+ ],
+ "neko_sigs": {
+  "lime_vk_create_instance": "oso",
+  "lime_vk_destroy_instance": "oiiv",
+  "lime_vk_destroy_surface": "oiiiiv",
+  "lime_vk_get_physical_devices": "oiiiio",
+  "lime_vk_create_device": "oiiiiioo",
+  "lime_vk_destroy_device": "oiiiiv",
+  "lime_vk_device_wait_idle": "oiiiib",
+  "lime_vk_queue_wait_idle": "oiiiiiib",
+  "lime_vk_create_command_pool": "oiiiiiio",
+  "lime_vk_destroy_command_pool": "oiiiiiiv",
+  "lime_vk_reset_command_pool": "oiiiiiiib",
+  "lime_vk_allocate_command_buffer": "oiiiiiiio",
+  "lime_vk_free_command_buffer": "oiiiiiiiiv",
+  "lime_vk_begin_command_buffer": "oiiiiiiib",
+  "lime_vk_end_command_buffer": "oiiiiiib",
+  "lime_vk_reset_command_buffer": "oiiiiiiib",
+  "lime_vk_create_semaphore": "oiiiio",
+  "lime_vk_destroy_semaphore": "oiiiiiiv",
+  "lime_vk_create_timeline_semaphore": "oiiiiiio",
+  "lime_vk_get_semaphore_counter_value": "oiiiiiio",
+  "lime_vk_signal_semaphore": "oiiiiiiiib",
+  "lime_vk_wait_semaphores": "oiiiioiib",
+  "lime_vk_create_fence": "oiiiiio",
+  "lime_vk_destroy_fence": "oiiiiiiv",
+  "lime_vk_wait_for_fence": "oiiiiiiiib",
+  "lime_vk_reset_fence": "oiiiiiib",
+  "lime_vk_queue_submit": "oiiiiiiiiiib",
+  "lime_vk_queue_bind_sparse": "oiiiiiiiiiiob",
+  "lime_vk_allocate_memory": "oiiiiiiiiiio",
+  "lime_vk_free_memory": "oiiiiiiv",
+  "lime_vk_upload_memory": "oiiiiiiiioiib",
+  "lime_vk_download_memory": "oiiiiiiiioiib",
+  "lime_vk_map_memory": "oiiiiiiiiiiib",
+  "lime_vk_unmap_memory": "oiiiiiiv",
+  "lime_vk_write_mapped_memory": "oiiiiiiiioiib",
+  "lime_vk_flush_mapped_memory": "oiiiiiiiiiib",
+  "lime_vk_invalidate_mapped_memory": "oiiiiiiiiiib",
+  "lime_vk_create_buffer": "oiiiiiiio",
+  "lime_vk_destroy_buffer": "oiiiiiiv",
+  "lime_vk_get_buffer_memory_requirements": "oiiiiiio",
+  "lime_vk_bind_buffer_memory": "oiiiiiiiiiib",
+  "lime_vk_create_image": "oiiiiiiiiiiiiiio",
+  "lime_vk_create_image_ex": "oiiiiiiiiiiiiiiio",
+  "lime_vk_destroy_image": "oiiiiiiv",
+  "lime_vk_get_image_memory_requirements": "oiiiiiio",
+  "lime_vk_get_image_subresource_layout": "oiiiiiiiiio",
+  "lime_vk_bind_image_memory": "oiiiiiiiiiib",
+  "lime_vk_create_swapchain": "oiiiiiiiiiiiiiio",
+  "lime_vk_destroy_swapchain": "oiiiiiiv",
+  "lime_vk_get_swapchain_images": "oiiiiiio",
+  "lime_vk_acquire_next_image": "oiiiiiiiiiiiio",
+  "lime_vk_queue_present": "oiiiiiiiiiiii",
+  "lime_vk_create_image_view": "oiiiiiiiiio",
+  "lime_vk_destroy_image_view": "oiiiiiiv",
+  "lime_vk_create_image_view_ex": "oiiiiiiiiiiiiio",
+  "lime_vk_create_render_pass": "oiiiioo",
+  "lime_vk_get_last_error": "o",
+  "lime_vk_destroy_render_pass": "oiiiiiiv",
+  "lime_vk_create_framebuffer": "oiiiiiioiiio",
+  "lime_vk_destroy_framebuffer": "oiiiiiiv",
+  "lime_vk_create_shader_module": "oiiiioiio",
+  "lime_vk_destroy_shader_module": "oiiiiiiv",
+  "lime_vk_create_sampler": "oiiiiiiibdiddo",
+  "lime_vk_destroy_sampler": "oiiiiiiv",
+  "lime_vk_create_descriptor_set_layout": "oiiiioo",
+  "lime_vk_destroy_descriptor_set_layout": "oiiiiiiv",
+  "lime_vk_create_descriptor_pool": "oiiiioo",
+  "lime_vk_destroy_descriptor_pool": "oiiiiiiv",
+  "lime_vk_reset_descriptor_pool": "oiiiiiiib",
+  "lime_vk_allocate_descriptor_set": "oiiiiiiiio",
+  "lime_vk_free_descriptor_set": "oiiiiiiiib",
+  "lime_vk_update_descriptor_set_image": "oiiiiiiiiiiiiib",
+  "lime_vk_update_descriptor_set_buffer": "oiiiiiiiiiiiib",
+  "lime_vk_update_descriptor_sets": "oiiiiob",
+  "lime_vk_create_pipeline_layout": "oiiiioiio",
+  "lime_vk_destroy_pipeline_layout": "oiiiiiiv",
+  "lime_vk_create_pipeline_cache": "oiiiioiio",
+  "lime_vk_get_pipeline_cache_data": "oiiiiiiob",
+  "lime_vk_destroy_pipeline_cache": "oiiiiiiv",
+  "lime_vk_create_graphics_pipeline": "oiiiiiiiiiiiioo",
+  "lime_vk_destroy_pipeline": "oiiiiiiv",
+  "lime_vk_queue_submit_synced": "oiiiiiiiiob",
+  "lime_vk_cmd_begin_render_pass": "oiiiiiiiiiioob",
+  "lime_vk_cmd_end_render_pass": "oiiiiiib",
+  "lime_vk_cmd_bind_pipeline": "oiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_set": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_set_ex": "oiiiiiiiiiiob",
+  "lime_vk_cmd_bind_descriptor_set_dynamic_offset": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_bind_vertex_buffer": "oiiiiiiiiiiib",
+  "lime_vk_cmd_bind_index_buffer": "oiiiiiiiiiiib",
+  "lime_vk_cmd_set_viewport": "oiiiiiiddddddb",
+  "lime_vk_cmd_set_scissor": "oiiiiiiiiiib",
+  "lime_vk_cmd_draw": "oiiiiiiiiiib",
+  "lime_vk_cmd_draw_indexed": "oiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indirect": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indexed_indirect": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_copy_buffer": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_buffer_to_image_region": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_to_buffer_region": "oiiiiiiiiiiob",
+  "lime_vk_cmd_pipeline_barrier_image": "oiiiiiiiiob",
+  "lime_vk_cmd_pipeline_barrier_image2": "oiiiiiiiiob",
+  "lime_vk_cmd_begin_rendering": "oiiiiiiiioob",
+  "lime_vk_cmd_end_rendering": "oiiiiiib",
+  "lime_vk_cmd_pipeline_barrier2": "oiiiiiiob",
+  "lime_vk_cmd_clear_color_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_clear_depth_stencil_image": "oiiiiiiiioob",
+  "lime_vk_cmd_clear_attachments": "oiiiiiioob",
+  "lime_vk_cmd_blit_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_push_constants": "oiiiiiiiioob",
+  "lime_vk_create_event": "oiiiiio",
+  "lime_vk_destroy_event": "oiiiiiiv",
+  "lime_vk_get_event_status": "oiiiiiii",
+  "lime_vk_get_fence_status": "oiiiiiii",
+  "lime_vk_cmd_set_event": "oiiiiiiiiib",
+  "lime_vk_cmd_reset_event": "oiiiiiiiiib",
+  "lime_vk_cmd_wait_events": "oiiiiiiiiob",
+  "lime_vk_cmd_dispatch": "oiiiiiiiiib",
+  "lime_vk_cmd_dispatch_indirect": "oiiiiiiiiiib",
+  "lime_vk_cmd_next_subpass": "oiiiiiiib",
+  "lime_vk_cmd_execute_commands": "oiiiiiiob",
+  "lime_vk_cmd_set_line_width": "oiiiiiidb",
+  "lime_vk_cmd_set_depth_bias": "oiiiiiidddb",
+  "lime_vk_cmd_set_blend_constants": "oiiiiiiddddb",
+  "lime_vk_cmd_set_depth_bounds": "oiiiiiiddb",
+  "lime_vk_cmd_set_stencil_compare_mask": "oiiiiiiiib",
+  "lime_vk_cmd_set_stencil_write_mask": "oiiiiiiiib",
+  "lime_vk_cmd_set_stencil_reference": "oiiiiiiiib",
+  "lime_vk_create_compute_pipeline": "oiiiiiiiiiiiio",
+  "lime_vk_cmd_copy_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_resolve_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_update_buffer": "oiiiiiiiiiiob",
+  "lime_vk_cmd_fill_buffer": "oiiiiiiiiiiiiib",
+  "lime_vk_wait_for_fences": "oiiiioiib",
+  "lime_vk_cmd_begin_query": "oiiiiiiiiiib",
+  "lime_vk_cmd_end_query": "oiiiiiiiiib",
+  "lime_vk_cmd_reset_query_pool": "oiiiiiiiiiib",
+  "lime_vk_cmd_write_timestamp": "oiiiiiiiiiib",
+  "lime_vk_cmd_copy_query_pool_results": "oiiiiiiiiiiob",
+  "lime_vk_create_query_pool": "oiiiiiio",
+  "lime_vk_destroy_query_pool": "oiiiiiiv",
+  "lime_vk_reset_query_pool": "oiiiiiiiib",
+  "lime_vk_get_query_pool_results": "oiiiiiioiiiib",
+  "lime_vk_get_physical_device_features": "oiiiio",
+  "lime_vk_get_physical_device_format_properties": "oiiiiio",
+  "lime_vk_get_physical_device_image_format_properties": "oiiiiiiiiio",
+  "lime_vk_get_physical_device_memory_properties": "oiiiio",
+  "lime_vk_get_physical_device_sparse_image_format_properties": "oiiiiiiiiio",
+  "lime_vk_create_buffer_view": "oiiiiiiiiio",
+  "lime_vk_destroy_buffer_view": "oiiiiiiv",
+  "lime_vk_get_device_queue": "oiiiiiio",
+  "lime_vk_get_device_memory_commitment": "oiiiiiio",
+  "lime_vk_get_image_sparse_memory_requirements": "oiiiiiio",
+  "lime_vk_merge_pipeline_caches": "oiiiiiiob",
+  "lime_vk_get_render_area_granularity": "oiiiiiio",
+  "lime_vk_set_event": "oiiiiiib",
+  "lime_vk_reset_event": "oiiiiiib",
+  "lime_vk_enumerate_instance_extension_properties": "oso",
+  "lime_vk_enumerate_instance_layer_properties": "oo",
+  "lime_vk_enumerate_device_extension_properties": "oiiiiso",
+  "lime_vk_enumerate_device_layer_properties": "oiiiio",
+  "lime_vk_enumerate_instance_version": "oo",
+  "lime_vk_get_physical_device_features2": "oiiiioo",
+  "lime_vk_get_descriptor_indexing_properties": "oiiiio",
+  "lime_vk_get_vulkan12_properties": "oiiiio",
+  "lime_vk_get_inline_uniform_block_properties": "oiiiio",
+  "lime_vk_get_subgroup_size_control_properties": "oiiiio",
+  "lime_vk_get_buffer_memory_requirements2": "oiiiiiio",
+  "lime_vk_get_image_memory_requirements2": "oiiiiiio",
+  "lime_vk_bind_buffer_memory2": "oiiiiiiiiiib",
+  "lime_vk_bind_image_memory2": "oiiiiiiiiiib",
+  "lime_vk_get_device_queue2": "oiiiiiiio",
+  "lime_vk_get_descriptor_set_layout_support": "oiiiioo",
+  "lime_vk_get_buffer_device_address": "oiiiiiio",
+  "lime_vk_get_buffer_opaque_capture_address": "oiiiiiio",
+  "lime_vk_get_device_memory_opaque_capture_address": "oiiiiiio",
+  "lime_vk_cmd_draw_indirect_count": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_count": "oiiiiiiob",
+  "lime_vk_trim_command_pool": "oiiiiiiiv",
+  "lime_vk_create_render_pass2": "oiiiioo",
+  "lime_vk_cmd_begin_render_pass2": "oiiiiiiiiiioob",
+  "lime_vk_cmd_next_subpass2": "oiiiiiiib",
+  "lime_vk_cmd_end_render_pass2": "oiiiiiib",
+  "lime_vk_create_descriptor_update_template": "oiiiioo",
+  "lime_vk_destroy_descriptor_update_template": "oiiiiiiv",
+  "lime_vk_update_descriptor_set_with_template": "oiiiiiiiioiib",
+  "lime_vk_get_physical_device_external_buffer_properties": "oiiiiiiio",
+  "lime_vk_get_physical_device_external_fence_properties": "oiiiiio",
+  "lime_vk_get_physical_device_external_semaphore_properties": "oiiiiio",
+  "lime_vk_get_physical_device_properties2": "oiiiio",
+  "lime_vk_get_physical_device_format_properties2": "oiiiiio",
+  "lime_vk_get_physical_device_image_format_properties2": "oiiiiiiiiio",
+  "lime_vk_get_physical_device_memory_properties2": "oiiiio",
+  "lime_vk_get_physical_device_queue_family_properties2": "oiiiiiio",
+  "lime_vk_get_physical_device_sparse_image_format_properties2": "oiiiiiiiiio",
+  "lime_vk_create_sampler_ycbcr_conversion": "oiiiiiiiiiiiiiiio",
+  "lime_vk_destroy_sampler_ycbcr_conversion": "oiiiiiiv",
+  "lime_vk_enumerate_physical_device_groups": "oiio",
+  "lime_vk_get_device_group_peer_memory_features": "oiiiiiiio",
+  "lime_vk_cmd_set_device_mask": "oiiiiiiib",
+  "lime_vk_cmd_dispatch_base": "oiiiiiiiiiiiib",
+  "lime_vk_get_image_sparse_memory_requirements2": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_capabilities": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_formats": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_present_modes": "oiiiiiio",
+  "lime_vk_create_device_with_features": "oiiiiiooo",
+  "lime_vk_allocate_memory_ex": "oiiiiiiiiiiio",
+  "lime_vk_cmd_set_cull_mode": "oiiiiiiib",
+  "lime_vk_cmd_set_front_face": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_topology": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_write_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_compare_op": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bounds_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_stencil_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_stencil_op": "oiiiiiiiiiiib",
+  "lime_vk_cmd_set_rasterizer_discard_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bias_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_restart_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_viewport_with_count": "oiiiiiiob",
+  "lime_vk_cmd_set_scissor_with_count": "oiiiiiiob",
+  "lime_vk_get_physical_device_tool_properties": "oiiiio",
+  "lime_vk_cmd_bind_vertex_buffers_2": "oiiiiiiiob",
+  "lime_vk_create_private_data_slot": "oiiiiio",
+  "lime_vk_destroy_private_data_slot": "oiiiiiiv",
+  "lime_vk_set_private_data": "oiiiiiiiiiiib",
+  "lime_vk_get_private_data": "oiiiiiiiiio",
+  "lime_vk_cmd_copy_buffer_2": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_2": "oiiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_buffer_to_image_2": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_to_buffer_2": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_blit_image_2": "oiiiiiiiiiiiiiob",
+  "lime_vk_cmd_resolve_image_2": "oiiiiiiiiiiiiob",
+  "lime_vk_cmd_write_timestamp_2": "oiiiiiiiiiiib",
+  "lime_vk_queue_submit_2": "oiiiiiiioooiib",
+  "lime_vk_cmd_set_event_2": "oiiiiiiiiob",
+  "lime_vk_cmd_reset_event_2": "oiiiiiiiiiib",
+  "lime_vk_cmd_wait_events_2": "oiiiiiioob",
+  "lime_vk_get_device_buffer_memory_requirements": "oiiiioo",
+  "lime_vk_get_device_image_memory_requirements": "oiiiioo",
+  "lime_vk_get_device_image_sparse_memory_requirements": "oiiiioo",
+  "lime_vk_acquire_drm_display_ext": "oiiiiiiib",
+  "lime_vk_acquire_next_image_2_khr": "oiiiioo",
+  "lime_vk_acquire_next_image_khr": "oiiiiiiiiiiiio",
+  "lime_vk_acquire_profiling_lock_khr": "oiiiiob",
+  "lime_vk_bind_optical_flow_session_image_nv": "oiiiiiiiiiib",
+  "lime_vk_bind_video_session_memory_khr": "oiiiiiiiob",
+  "lime_vk_cmd_begin_conditional_rendering_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_conditional_rendering_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_custom_resolve_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_cmd_begin_gpa_session_amd": "oiiiiiiiib",
+  "lime_vk_cmd_begin_query_indexed_ext": "oiiiiiiiiiiib",
+  "lime_vk_cmd_begin_transform_feedback_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_begin_transform_feedback_ext": "oiiiiiiiioob",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_ext": "oiiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_buffers_ext": "oiiiiiiiob",
+  "lime_vk_cmd_bind_index_buffer_3_khr": "oiiiiiiob",
+  "lime_vk_cmd_bind_pipeline_shader_group_nv": "oiiiiiiiiiib",
+  "lime_vk_cmd_bind_resource_heap_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_sampler_heap_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_shaders_ext": "oiiiiiiioob",
+  "lime_vk_cmd_bind_shading_rate_image_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_bind_transform_feedback_buffers_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_bind_transform_feedback_buffers_ext": "oiiiiiiiiooob",
+  "lime_vk_cmd_bind_vertex_buffers_3_khr": "oiiiiiiiiob",
+  "lime_vk_cmd_build_partitioned_acceleration_structures_nv": "oiiiiiiob",
+  "lime_vk_cmd_control_video_coding_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_acceleration_structure_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_acceleration_structure_nv": "oiiiiiiiiiiib",
+  "lime_vk_cmd_copy_gpa_session_results_amd": "oiiiiiiiib",
+  "lime_vk_cmd_copy_memory_indirect_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_memory_indirect_nv": "oiiiiiiiiiib",
+  "lime_vk_cmd_copy_memory_to_image_indirect_nv": "oiiiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_micromap_ext": "oiiiiiiob",
+  "lime_vk_cmd_copy_query_pool_results_to_memory_khr": "oiiiiiiiiiioiib",
+  "lime_vk_cmd_debug_marker_begin_ext": "oiiiiiiosb",
+  "lime_vk_cmd_debug_marker_end_ext": "oiiiiiib",
+  "lime_vk_cmd_debug_marker_insert_ext": "oiiiiiiosb",
+  "lime_vk_cmd_decompress_memory_indirect_count_ext": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_decompress_memory_indirect_count_nv": "oiiiiiiiiiiib",
+  "lime_vk_cmd_decompress_memory_nv": "oiiiiiiiob",
+  "lime_vk_cmd_dispatch_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_count_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indirect_byte_count_2_ext": "oiiiiiiiioiib",
+  "lime_vk_cmd_draw_indirect_byte_count_ext": "oiiiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indirect_count_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_ext": "oiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_count_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_ext": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_nv": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_nv": "oiiiiiiiib",
+  "lime_vk_cmd_draw_multi_ext": "oiiiiiiioiiib",
+  "lime_vk_cmd_draw_multi_indexed_ext": "oiiiiiiioiiiob",
+  "lime_vk_cmd_end_conditional_rendering_ext": "oiiiiiib",
+  "lime_vk_cmd_end_debug_utils_label_ext": "oiiiiiib",
+  "lime_vk_cmd_end_gpa_sample_amd": "oiiiiiiiiib",
+  "lime_vk_cmd_end_gpa_session_amd": "oiiiiiiiib",
+  "lime_vk_cmd_end_query_indexed_ext": "oiiiiiiiiiib",
+  "lime_vk_cmd_end_rendering_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_end_transform_feedback_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_end_transform_feedback_ext": "oiiiiiiiioob",
+  "lime_vk_cmd_end_video_coding_khr": "oiiiiiiob",
+  "lime_vk_cmd_execute_generated_commands_ext": "oiiiiiiiob",
+  "lime_vk_cmd_fill_memory_khr": "oiiiiiioiib",
+  "lime_vk_cmd_insert_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_cmd_preprocess_generated_commands_ext": "oiiiiiioiib",
+  "lime_vk_cmd_set_alpha_to_coverage_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_alpha_to_one_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_attachment_feedback_loop_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_color_blend_advanced_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_blend_enable_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_blend_equation_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_write_enable_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_color_write_mask_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_compute_occupancy_priority_nv": "oiiiiiiob",
+  "lime_vk_cmd_set_conservative_rasterization_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_mode_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_table_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_table_nv": "oiiiiiiiob",
+  "lime_vk_cmd_set_coverage_reduction_mode_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_to_color_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_to_color_location_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bias_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_set_depth_clamp_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_clamp_range_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_depth_clip_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_clip_negative_one_to_one_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_ext": "oiiiiiiiiiiioob",
+  "lime_vk_cmd_set_discard_rectangle_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_discard_rectangle_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_discard_rectangle_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_exclusive_scissor_enable_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_exclusive_scissor_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_extra_primitive_overestimation_size_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_fragment_shading_rate_enum_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_set_fragment_shading_rate_khr": "oiiiiiioiib",
+  "lime_vk_cmd_set_line_rasterization_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_line_stipple_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_logic_op_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_logic_op_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_patch_control_points_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_polygon_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_restart_index_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_provoking_vertex_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_rasterization_samples_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_rasterization_stream_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_ray_tracing_pipeline_stack_size_khr": "oiiiiiiib",
+  "lime_vk_cmd_set_representative_fragment_test_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_sample_locations_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_sample_mask_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_shading_rate_image_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_tessellation_domain_origin_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_vertex_input_ext": "oiiiiiiioiob",
+  "lime_vk_cmd_set_viewport_swizzle_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_viewport_w_scaling_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_viewport_w_scaling_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_trace_rays_indirect_2_khr": "oiiiiiiiib",
+  "lime_vk_cmd_trace_rays_indirect_khr": "oiiiiiiooooiib",
+  "lime_vk_cmd_trace_rays_khr": "oiiiiiiooooiiib",
+  "lime_vk_cmd_update_pipeline_indirect_buffer_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_write_acceleration_structures_properties_khr": "oiiiiiiioiiiib",
+  "lime_vk_cmd_write_acceleration_structures_properties_nv": "oiiiiiiioiiiib",
+  "lime_vk_cmd_write_buffer_marker_2_amd": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_write_buffer_marker_amd": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_write_marker_to_memory_amd": "oiiiiiiob",
+  "lime_vk_cmd_write_micromaps_properties_ext": "oiiiiiiioiiiib",
+  "lime_vk_compile_deferred_nv": "oiiiiiiib",
+  "lime_vk_copy_acceleration_structure_khr": "oiiiiiiob",
+  "lime_vk_copy_micromap_ext": "oiiiiiiob",
+  "lime_vk_create_acceleration_structure_2_khr": "oiiiioo",
+  "lime_vk_create_acceleration_structure_khr": "oiiiioo",
+  "lime_vk_create_cu_function_nvx": "oiiiioso",
+  "lime_vk_create_deferred_operation_khr": "oiiiio",
+  "lime_vk_create_display_mode_khr": "oiiiiiioo",
+  "lime_vk_create_display_plane_surface_khr": "oiioo",
+  "lime_vk_create_external_compute_queue_nv": "oiiiioo",
+  "lime_vk_create_gpa_session_amd": "oiiiioo",
+  "lime_vk_create_headless_surface_ext": "oiioo",
+  "lime_vk_create_micromap_ext": "oiiiioo",
+  "lime_vk_create_optical_flow_session_nv": "oiiiioo",
+  "lime_vk_create_video_session_parameters_khr": "oiiiioo",
+  "lime_vk_debug_marker_set_object_name_ext": "oiiiiosb",
+  "lime_vk_debug_report_message_ext": "oiiiiiiiiissb",
+  "lime_vk_deferred_operation_join_khr": "oiiiiiib",
+  "lime_vk_destroy_acceleration_structure_khr": "oiiiiiib",
+  "lime_vk_destroy_acceleration_structure_nv": "oiiiiiib",
+  "lime_vk_destroy_cu_function_nvx": "oiiiiiib",
+  "lime_vk_destroy_cu_module_nvx": "oiiiiiib",
+  "lime_vk_destroy_debug_report_callback_ext": "oiiiib",
+  "lime_vk_destroy_debug_utils_messenger_ext": "oiiiib",
+  "lime_vk_destroy_deferred_operation_khr": "oiiiiiib",
+  "lime_vk_destroy_external_compute_queue_nv": "oiiiiiib",
+  "lime_vk_destroy_gpa_session_amd": "oiiiiiib",
+  "lime_vk_destroy_indirect_commands_layout_ext": "oiiiiiib",
+  "lime_vk_destroy_indirect_commands_layout_nv": "oiiiiiib",
+  "lime_vk_destroy_indirect_execution_set_ext": "oiiiiiib",
+  "lime_vk_destroy_micromap_ext": "oiiiiiib",
+  "lime_vk_destroy_optical_flow_session_nv": "oiiiiiib",
+  "lime_vk_destroy_pipeline_binary_khr": "oiiiiiib",
+  "lime_vk_destroy_shader_ext": "oiiiiiib",
+  "lime_vk_destroy_surface_khr": "oiiiib",
+  "lime_vk_destroy_swapchain_khr": "oiiiiiib",
+  "lime_vk_destroy_validation_cache_ext": "oiiiiiib",
+  "lime_vk_destroy_video_session_khr": "oiiiiiib",
+  "lime_vk_destroy_video_session_parameters_khr": "oiiiiiib",
+  "lime_vk_display_power_control_ext": "oiiiiiiob",
+  "lime_vk_get_acceleration_structure_device_address_khr": "oiiiioo",
+  "lime_vk_get_acceleration_structure_memory_requirements_nv": "oiiiioo",
+  "lime_vk_get_calibrated_timestamps_khr": "oiiiiioooo",
+  "lime_vk_get_deferred_operation_max_concurrency_khr": "oiiiiiio",
+  "lime_vk_get_deferred_operation_result_khr": "oiiiiiib",
+  "lime_vk_get_descriptor_set_layout_binding_offset_ext": "oiiiiiiio",
+  "lime_vk_get_descriptor_set_layout_size_ext": "oiiiiiio",
+  "lime_vk_get_device_combined_image_sampler_index_nvx": "oiiiiiiiio",
+  "lime_vk_get_device_group_present_capabilities_khr": "oiiiio",
+  "lime_vk_get_device_group_surface_present_modes_khr": "oiiiiiio",
+  "lime_vk_get_display_mode_properties_2_khr": "oiiiiiioo",
+  "lime_vk_get_display_mode_properties_khr": "oiiiiiioo",
+  "lime_vk_get_display_plane_capabilities_2_khr": "oiiiioo",
+  "lime_vk_get_display_plane_capabilities_khr": "oiiiiiiio",
+  "lime_vk_get_display_plane_supported_displays_khr": "oiiiiioo",
+  "lime_vk_get_drm_display_ext": "oiiiiiio",
+  "lime_vk_get_fence_fd_khr": "oiiiioo",
+  "lime_vk_get_generated_commands_memory_requirements_ext": "oiiiioo",
+  "lime_vk_get_generated_commands_memory_requirements_nv": "oiiiioo",
+  "lime_vk_get_gpa_device_clock_info_amd": "oiiiio",
+  "lime_vk_get_gpa_session_status_amd": "oiiiiiib",
+  "lime_vk_get_image_drm_format_modifier_properties_ext": "oiiiiiio",
+  "lime_vk_get_image_view_address_nvx": "oiiiiiio",
+  "lime_vk_get_image_view_handle_64_nvx": "oiiiioo",
+  "lime_vk_get_image_view_handle_nvx": "oiiiioo",
+  "lime_vk_get_memory_fd_khr": "oiiiioo",
+  "lime_vk_get_memory_fd_properties_khr": "oiiiiiio",
+  "lime_vk_get_partitioned_acceleration_structures_build_sizes_nv": "oiiiioo",
+  "lime_vk_get_physical_device_calibrateable_time_domains_khr": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_khr": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_vector_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_descriptor_size_ext": "oiiiiio",
+  "lime_vk_get_physical_device_display_plane_properties_2_khr": "oiiiioo",
+  "lime_vk_get_physical_device_display_plane_properties_khr": "oiiiioo",
+  "lime_vk_get_physical_device_external_image_format_properties_nv": "oiiiiiiiiiio",
+  "lime_vk_get_physical_device_fragment_shading_rates_khr": "oiiiioo",
+  "lime_vk_get_physical_device_multisample_properties_ext": "oiiiiio",
+  "lime_vk_get_physical_device_optical_flow_image_formats_nv": "oiiiiooo",
+  "lime_vk_get_physical_device_present_rectangles_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_supported_framebuffer_mixed_samples_combinations_nv": "oiiiioo",
+  "lime_vk_get_physical_device_surface_capabilities_2_ext": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_capabilities_2_khr": "oiiiioo",
+  "lime_vk_get_physical_device_surface_capabilities_khr": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_formats_2_khr": "oiiiiooo",
+  "lime_vk_get_physical_device_surface_formats_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_surface_present_modes_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_surface_support_khr": "oiiiiiiio",
+  "lime_vk_get_physical_device_video_format_properties_khr": "oiiiiooo",
+  "lime_vk_get_pipeline_indirect_device_address_nv": "oiiiioo",
+  "lime_vk_get_pipeline_key_khr": "oiiiioo",
+  "lime_vk_get_pipeline_properties_ext": "oiiiioo",
+  "lime_vk_get_ray_tracing_shader_group_stack_size_khr": "oiiiiiiiio",
+  "lime_vk_get_semaphore_fd_khr": "oiiiioo",
+  "lime_vk_get_shader_module_identifier_ext": "oiiiiiio",
+  "lime_vk_get_sleep_status_legacy_nv": "oiiiio",
+  "lime_vk_get_swapchain_counter_ext": "oiiiiiiio",
+  "lime_vk_get_swapchain_images_khr": "oiiiiiioo",
+  "lime_vk_get_swapchain_status_khr": "oiiiiiib",
+  "lime_vk_get_swapchain_timing_properties_ext": "oiiiiiio",
+  "lime_vk_get_video_session_memory_requirements_khr": "oiiiiiioo",
+  "lime_vk_import_fence_fd_khr": "oiiiiob",
+  "lime_vk_import_semaphore_fd_khr": "oiiiiob",
+  "lime_vk_latency_sleep_legacy_nv": "oiiiiiiiib",
+  "lime_vk_latency_sleep_nv": "oiiiiiiob",
+  "lime_vk_merge_validation_caches_ext": "oiiiiiiiob",
+  "lime_vk_queue_begin_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_queue_end_debug_utils_label_ext": "oiiiiiib",
+  "lime_vk_queue_insert_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_queue_notify_out_of_band_legacy_nv": "oiiiiiiib",
+  "lime_vk_queue_notify_out_of_band_nv": "oiiiiiiob",
+  "lime_vk_register_device_event_ext": "oiiiioo",
+  "lime_vk_register_display_event_ext": "oiiiiiioo",
+  "lime_vk_release_captured_pipeline_data_khr": "oiiiiob",
+  "lime_vk_release_display_ext": "oiiiiiib",
+  "lime_vk_release_profiling_lock_khr": "oiiiib",
+  "lime_vk_reset_gpa_session_amd": "oiiiiiib",
+  "lime_vk_set_debug_utils_object_name_ext": "oiiiiosb",
+  "lime_vk_set_device_memory_priority_ext": "oiiiiiiib",
+  "lime_vk_set_gpa_device_clock_mode_amd": "oiiiio",
+  "lime_vk_set_hdr_metadata_ext": "oiiiiioob",
+  "lime_vk_set_latency_marker_legacy_nv": "oiiiiiiib",
+  "lime_vk_set_latency_marker_nv": "oiiiiiiob",
+  "lime_vk_set_latency_sleep_mode_legacy_nv": "oiiiiiiib",
+  "lime_vk_set_latency_sleep_mode_nv": "oiiiiiiob",
+  "lime_vk_set_local_dimming_amd": "oiiiiiiib",
+  "lime_vk_set_swapchain_present_timing_queue_size_ext": "oiiiiiiib",
+  "lime_vk_shutdown_latency_device_legacy_nv": "oiiiib",
+  "lime_vk_unregister_custom_border_color_ext": "oiiiiib",
+  "lime_vk_update_indirect_execution_set_pipeline_ext": "oiiiiiiiob",
+  "lime_vk_update_indirect_execution_set_shader_ext": "oiiiiiiiob",
+  "lime_vk_update_video_session_parameters_khr": "oiiiiiiob",
+  "lime_vk_wait_for_present_2_khr": "oiiiiiiob",
+  "lime_vk_wait_for_present_khr": "oiiiiiiiiiib",
+  "lime_vk_cmd_push_constants_2": "oiiiiiioob",
+  "lime_vk_cmd_push_descriptor_set_with_template_2": "oiiiiiioob",
+  "lime_vk_cmd_update_memory_khr": "oiiiiiioiob",
+  "lime_vk_create_validation_cache_ext": "oiiiiooo",
+  "lime_vk_debug_marker_set_object_tag_ext": "oiiiioob",
+  "lime_vk_set_debug_utils_object_tag_ext": "oiiiioob",
+  "lime_vk_cmd_bind_descriptor_sets_2": "oiiiiiiooob",
+  "lime_vk_cmd_push_descriptor_set": "oiiiiiiiiiiioooob",
+  "lime_vk_cmd_push_descriptor_set_2": "oiiiiiiooooob",
+  "lime_vk_cmd_push_descriptor_set_with_template": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_set_rendering_attachment_locations": "oiiiiiioob",
+  "lime_vk_cmd_set_rendering_input_attachment_indices": "oiiiiiioooob",
+  "lime_vk_copy_image_to_image": "oiiiioob",
+  "lime_vk_copy_image_to_memory": "oiiiiooob",
+  "lime_vk_copy_memory_to_image": "oiiiiooob",
+  "lime_vk_get_device_image_subresource_layout": "oiiiiooooo",
+  "lime_vk_get_rendering_area_granularity": "oiiiiooo",
+  "lime_vk_map_memory_2": "oiiiioo",
+  "lime_vk_anti_lag_update_amd": "oiiiioob",
+  "lime_vk_bind_acceleration_structure_memory_nv": "oiiiiioob",
+  "lime_vk_cmd_begin_gpa_sample_amd": "oiiiiiiiiooo",
+  "lime_vk_cmd_begin_video_coding_khr": "oiiiiiiooob",
+  "lime_vk_cmd_copy_image_to_memory_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_to_image_indirect_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_to_image_khr": "oiiiiiioob",
+  "lime_vk_cmd_decode_video_khr": "oiiiiiiooooob",
+  "lime_vk_cmd_decompress_memory_ext": "oiiiiiioob",
+  "lime_vk_cmd_encode_video_khr": "oiiiiiiooooob",
+  "lime_vk_cmd_execute_generated_commands_nv": "oiiiiiiioob",
+  "lime_vk_cmd_optical_flow_execute_nv": "oiiiiiiiioob",
+  "lime_vk_cmd_preprocess_generated_commands_nv": "oiiiiiioob",
+  "lime_vk_cmd_push_data_ext": "oiiiiiiob",
+  "lime_vk_cmd_set_checkpoint_nv": "oiiiiiiob",
+  "lime_vk_cmd_set_coarse_sample_order_nv": "oiiiiiiiioob",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_2_ext": "oiiiiiiooob",
+  "lime_vk_cmd_set_sample_locations_ext": "oiiiiiioob",
+  "lime_vk_cmd_set_viewport_shading_rate_palette_nv": "oiiiiiiiioob",
+  "lime_vk_create_cu_module_nvx": "oiiiiooo",
+  "lime_vk_create_indirect_commands_layout_nv": "oiiiioooooo",
+  "lime_vk_create_shared_swapchains_khr": "oiiiiioooo",
+  "lime_vk_create_swapchain_khr": "oiiiiooo",
+  "lime_vk_get_device_acceleration_structure_compatibility_khr": "oiiiiooo",
+  "lime_vk_get_device_micromap_compatibility_ext": "oiiiiooo",
+  "lime_vk_get_memory_host_pointer_properties_ext": "oiiiiioo",
+  "lime_vk_get_physical_device_queue_family_performance_query_passes_khr": "oiiiiooo",
+  "lime_vk_get_physical_device_video_encode_quality_level_properties_khr": "oiiiiooo",
+  "lime_vk_get_shader_module_create_info_identifier_ext": "oiiiiooo",
+  "lime_vk_release_swapchain_images_khr": "oiiiioob",
+  "lime_vk_cmd_bind_index_buffer_2": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_set_line_stipple": "oiiiiiiiib",
+  "lime_vk_get_image_subresource_layout_2": "oiiiiiioo",
+  "lime_vk_transition_image_layout": "oiiiiiob",
+  "lime_vk_unmap_memory_2": "oiiiiob"
+ },
+ "haxe_sigs": {
+  "lime_vk_create_instance": "oso",
+  "lime_vk_destroy_instance": "oiiv",
+  "lime_vk_destroy_surface": "oiiiiv",
+  "lime_vk_get_physical_devices": "oiiiio",
+  "lime_vk_create_device": "oiiiiioo",
+  "lime_vk_destroy_device": "oiiiiv",
+  "lime_vk_device_wait_idle": "oiiiib",
+  "lime_vk_queue_wait_idle": "oiiiiiib",
+  "lime_vk_create_command_pool": "oiiiiiio",
+  "lime_vk_destroy_command_pool": "oiiiiiiv",
+  "lime_vk_reset_command_pool": "oiiiiiiib",
+  "lime_vk_allocate_command_buffer": "oiiiiiiio",
+  "lime_vk_free_command_buffer": "oiiiiiiiiv",
+  "lime_vk_begin_command_buffer": "oiiiiiiib",
+  "lime_vk_end_command_buffer": "oiiiiiib",
+  "lime_vk_reset_command_buffer": "oiiiiiiib",
+  "lime_vk_create_semaphore": "oiiiio",
+  "lime_vk_create_timeline_semaphore": "oiiiiiio",
+  "lime_vk_get_semaphore_counter_value": "oiiiiiio",
+  "lime_vk_signal_semaphore": "oiiiiiiiib",
+  "lime_vk_wait_semaphores": "oiiiioiib",
+  "lime_vk_destroy_semaphore": "oiiiiiiv",
+  "lime_vk_create_fence": "oiiiiio",
+  "lime_vk_destroy_fence": "oiiiiiiv",
+  "lime_vk_wait_for_fence": "oiiiiiiiib",
+  "lime_vk_reset_fence": "oiiiiiib",
+  "lime_vk_queue_submit": "oiiiiiiiiiib",
+  "lime_vk_queue_bind_sparse": "oiiiiiiiiiiob",
+  "lime_vk_allocate_memory": "oiiiiiiiiiio",
+  "lime_vk_free_memory": "oiiiiiiv",
+  "lime_vk_upload_memory": "oiiiiiiiioiib",
+  "lime_vk_download_memory": "oiiiiiiiioiib",
+  "lime_vk_map_memory": "oiiiiiiiiiiib",
+  "lime_vk_unmap_memory": "oiiiiiiv",
+  "lime_vk_write_mapped_memory": "oiiiiiiiioiib",
+  "lime_vk_flush_mapped_memory": "oiiiiiiiiiib",
+  "lime_vk_invalidate_mapped_memory": "oiiiiiiiiiib",
+  "lime_vk_create_buffer": "oiiiiiiio",
+  "lime_vk_destroy_buffer": "oiiiiiiv",
+  "lime_vk_get_buffer_memory_requirements": "oiiiiiio",
+  "lime_vk_bind_buffer_memory": "oiiiiiiiiiib",
+  "lime_vk_create_image": "oiiiiiiiiiiiiiio",
+  "lime_vk_create_image_ex": "oiiiiiiiiiiiiiiio",
+  "lime_vk_destroy_image": "oiiiiiiv",
+  "lime_vk_get_image_memory_requirements": "oiiiiiio",
+  "lime_vk_get_image_subresource_layout": "oiiiiiiiiio",
+  "lime_vk_bind_image_memory": "oiiiiiiiiiib",
+  "lime_vk_create_swapchain": "oiiiiiiiiiiiiiio",
+  "lime_vk_destroy_swapchain": "oiiiiiiv",
+  "lime_vk_get_swapchain_images": "oiiiiiio",
+  "lime_vk_acquire_next_image": "oiiiiiiiiiiiio",
+  "lime_vk_queue_present": "oiiiiiiiiiiii",
+  "lime_vk_create_image_view": "oiiiiiiiiio",
+  "lime_vk_destroy_image_view": "oiiiiiiv",
+  "lime_vk_create_image_view_ex": "oiiiiiiiiiiiiio",
+  "lime_vk_create_render_pass": "oiiiioo",
+  "lime_vk_destroy_render_pass": "oiiiiiiv",
+  "lime_vk_create_framebuffer": "oiiiiiioiiio",
+  "lime_vk_destroy_framebuffer": "oiiiiiiv",
+  "lime_vk_create_shader_module": "oiiiioiio",
+  "lime_vk_destroy_shader_module": "oiiiiiiv",
+  "lime_vk_create_sampler": "oiiiiiiibdiddo",
+  "lime_vk_destroy_sampler": "oiiiiiiv",
+  "lime_vk_create_descriptor_set_layout": "oiiiioo",
+  "lime_vk_destroy_descriptor_set_layout": "oiiiiiiv",
+  "lime_vk_create_descriptor_pool": "oiiiioo",
+  "lime_vk_destroy_descriptor_pool": "oiiiiiiv",
+  "lime_vk_reset_descriptor_pool": "oiiiiiiib",
+  "lime_vk_allocate_descriptor_set": "oiiiiiiiio",
+  "lime_vk_free_descriptor_set": "oiiiiiiiib",
+  "lime_vk_update_descriptor_set_image": "oiiiiiiiiiiiiib",
+  "lime_vk_update_descriptor_set_buffer": "oiiiiiiiiiiiib",
+  "lime_vk_update_descriptor_sets": "oiiiiob",
+  "lime_vk_create_pipeline_layout": "oiiiioiio",
+  "lime_vk_destroy_pipeline_layout": "oiiiiiiv",
+  "lime_vk_create_pipeline_cache": "oiiiioiio",
+  "lime_vk_destroy_pipeline_cache": "oiiiiiiv",
+  "lime_vk_get_pipeline_cache_data": "oiiiiiiob",
+  "lime_vk_create_graphics_pipeline": "oiiiiiiiiiiiioo",
+  "lime_vk_destroy_pipeline": "oiiiiiiv",
+  "lime_vk_queue_submit_synced": "oiiiiiiiiob",
+  "lime_vk_cmd_begin_render_pass": "oiiiiiiiiiioob",
+  "lime_vk_cmd_end_render_pass": "oiiiiiib",
+  "lime_vk_cmd_begin_rendering": "oiiiiiiiioob",
+  "lime_vk_cmd_end_rendering": "oiiiiiib",
+  "lime_vk_cmd_bind_pipeline": "oiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_set": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_set_ex": "oiiiiiiiiiiob",
+  "lime_vk_cmd_bind_descriptor_set_dynamic_offset": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_bind_vertex_buffer": "oiiiiiiiiiiib",
+  "lime_vk_cmd_bind_index_buffer": "oiiiiiiiiiiib",
+  "lime_vk_cmd_set_viewport": "oiiiiiiddddddb",
+  "lime_vk_cmd_set_scissor": "oiiiiiiiiiib",
+  "lime_vk_cmd_draw": "oiiiiiiiiiib",
+  "lime_vk_cmd_draw_indexed": "oiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indirect": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indexed_indirect": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_copy_buffer": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_buffer_to_image_region": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_to_buffer_region": "oiiiiiiiiiiob",
+  "lime_vk_cmd_pipeline_barrier_image": "oiiiiiiiiob",
+  "lime_vk_cmd_pipeline_barrier2": "oiiiiiiob",
+  "lime_vk_cmd_pipeline_barrier_image2": "oiiiiiiiiob",
+  "lime_vk_cmd_clear_color_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_clear_depth_stencil_image": "oiiiiiiiioob",
+  "lime_vk_cmd_clear_attachments": "oiiiiiioob",
+  "lime_vk_cmd_blit_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_push_constants": "oiiiiiiiioob",
+  "lime_vk_create_event": "oiiiiio",
+  "lime_vk_destroy_event": "oiiiiiiv",
+  "lime_vk_get_event_status": "oiiiiiii",
+  "lime_vk_get_fence_status": "oiiiiiii",
+  "lime_vk_cmd_set_event": "oiiiiiiiiib",
+  "lime_vk_cmd_reset_event": "oiiiiiiiiib",
+  "lime_vk_cmd_wait_events": "oiiiiiiiiob",
+  "lime_vk_cmd_dispatch": "oiiiiiiiiib",
+  "lime_vk_cmd_dispatch_indirect": "oiiiiiiiiiib",
+  "lime_vk_cmd_next_subpass": "oiiiiiiib",
+  "lime_vk_cmd_execute_commands": "oiiiiiiob",
+  "lime_vk_cmd_set_line_width": "oiiiiiidb",
+  "lime_vk_cmd_set_depth_bias": "oiiiiiidddb",
+  "lime_vk_cmd_set_blend_constants": "oiiiiiiddddb",
+  "lime_vk_cmd_set_depth_bounds": "oiiiiiiddb",
+  "lime_vk_cmd_set_stencil_compare_mask": "oiiiiiiiib",
+  "lime_vk_cmd_set_stencil_write_mask": "oiiiiiiiib",
+  "lime_vk_cmd_set_stencil_reference": "oiiiiiiiib",
+  "lime_vk_create_compute_pipeline": "oiiiiiiiiiiiio",
+  "lime_vk_cmd_copy_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_resolve_image": "oiiiiiiiiiiob",
+  "lime_vk_cmd_update_buffer": "oiiiiiiiiiiob",
+  "lime_vk_cmd_fill_buffer": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_begin_query": "oiiiiiiiiiib",
+  "lime_vk_cmd_end_query": "oiiiiiiiiib",
+  "lime_vk_cmd_reset_query_pool": "oiiiiiiiiiib",
+  "lime_vk_cmd_write_timestamp": "oiiiiiiiiiib",
+  "lime_vk_cmd_copy_query_pool_results": "oiiiiiiiiiiob",
+  "lime_vk_create_query_pool": "oiiiiiio",
+  "lime_vk_destroy_query_pool": "oiiiiiiv",
+  "lime_vk_reset_query_pool": "oiiiiiiiib",
+  "lime_vk_get_query_pool_results": "oiiiiiioiiiib",
+  "lime_vk_wait_for_fences": "oiiiioiib",
+  "lime_vk_get_physical_device_features": "oiiiio",
+  "lime_vk_get_physical_device_format_properties": "oiiiiio",
+  "lime_vk_get_physical_device_image_format_properties": "oiiiiiiiiio",
+  "lime_vk_get_physical_device_memory_properties": "oiiiio",
+  "lime_vk_get_physical_device_sparse_image_format_properties": "oiiiiiiiiio",
+  "lime_vk_create_buffer_view": "oiiiiiiiiio",
+  "lime_vk_destroy_buffer_view": "oiiiiiiv",
+  "lime_vk_get_device_queue": "oiiiiiio",
+  "lime_vk_get_device_memory_commitment": "oiiiiiio",
+  "lime_vk_get_image_sparse_memory_requirements": "oiiiiiio",
+  "lime_vk_merge_pipeline_caches": "oiiiiiiob",
+  "lime_vk_get_render_area_granularity": "oiiiiiio",
+  "lime_vk_set_event": "oiiiiiib",
+  "lime_vk_reset_event": "oiiiiiib",
+  "lime_vk_enumerate_instance_extension_properties": "oso",
+  "lime_vk_enumerate_instance_layer_properties": "oo",
+  "lime_vk_enumerate_device_extension_properties": "oiiiiso",
+  "lime_vk_enumerate_device_layer_properties": "oiiiio",
+  "lime_vk_enumerate_instance_version": "oo",
+  "lime_vk_get_physical_device_features2": "oiiiioo",
+  "lime_vk_get_descriptor_indexing_properties": "oiiiio",
+  "lime_vk_get_vulkan12_properties": "oiiiio",
+  "lime_vk_get_inline_uniform_block_properties": "oiiiio",
+  "lime_vk_get_subgroup_size_control_properties": "oiiiio",
+  "lime_vk_get_buffer_memory_requirements2": "oiiiiiio",
+  "lime_vk_get_image_memory_requirements2": "oiiiiiio",
+  "lime_vk_bind_buffer_memory2": "oiiiiiiiiiib",
+  "lime_vk_bind_image_memory2": "oiiiiiiiiiib",
+  "lime_vk_get_device_queue2": "oiiiiiiio",
+  "lime_vk_get_descriptor_set_layout_support": "oiiiioo",
+  "lime_vk_get_buffer_device_address": "oiiiiiio",
+  "lime_vk_get_buffer_opaque_capture_address": "oiiiiiio",
+  "lime_vk_get_device_memory_opaque_capture_address": "oiiiiiio",
+  "lime_vk_cmd_draw_indirect_count": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_count": "oiiiiiiob",
+  "lime_vk_trim_command_pool": "oiiiiiiiv",
+  "lime_vk_create_render_pass2": "oiiiioo",
+  "lime_vk_cmd_begin_render_pass2": "oiiiiiiiiiioob",
+  "lime_vk_cmd_next_subpass2": "oiiiiiiib",
+  "lime_vk_cmd_end_render_pass2": "oiiiiiib",
+  "lime_vk_create_descriptor_update_template": "oiiiioo",
+  "lime_vk_destroy_descriptor_update_template": "oiiiiiiv",
+  "lime_vk_update_descriptor_set_with_template": "oiiiiiiiioiib",
+  "lime_vk_get_physical_device_external_buffer_properties": "oiiiiiiio",
+  "lime_vk_get_physical_device_external_fence_properties": "oiiiiio",
+  "lime_vk_get_physical_device_external_semaphore_properties": "oiiiiio",
+  "lime_vk_get_physical_device_properties2": "oiiiio",
+  "lime_vk_get_physical_device_format_properties2": "oiiiiio",
+  "lime_vk_get_physical_device_image_format_properties2": "oiiiiiiiiio",
+  "lime_vk_get_physical_device_memory_properties2": "oiiiio",
+  "lime_vk_get_physical_device_queue_family_properties2": "oiiiiiio",
+  "lime_vk_get_physical_device_sparse_image_format_properties2": "oiiiiiiiiio",
+  "lime_vk_create_sampler_ycbcr_conversion": "oiiiiiiiiiiiiiiio",
+  "lime_vk_destroy_sampler_ycbcr_conversion": "oiiiiiiv",
+  "lime_vk_enumerate_physical_device_groups": "oiio",
+  "lime_vk_get_device_group_peer_memory_features": "oiiiiiiio",
+  "lime_vk_cmd_set_device_mask": "oiiiiiiib",
+  "lime_vk_cmd_dispatch_base": "oiiiiiiiiiiiib",
+  "lime_vk_get_image_sparse_memory_requirements2": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_capabilities": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_formats": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_present_modes": "oiiiiiio",
+  "lime_vk_create_device_with_features": "oiiiiiooo",
+  "lime_vk_allocate_memory_ex": "oiiiiiiiiiiio",
+  "lime_vk_cmd_set_cull_mode": "oiiiiiiib",
+  "lime_vk_cmd_set_front_face": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_topology": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_write_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_compare_op": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bounds_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_stencil_test_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_stencil_op": "oiiiiiiiiiiib",
+  "lime_vk_cmd_set_rasterizer_discard_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bias_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_restart_enable": "oiiiiiiib",
+  "lime_vk_cmd_set_viewport_with_count": "oiiiiiiob",
+  "lime_vk_cmd_set_scissor_with_count": "oiiiiiiob",
+  "lime_vk_get_physical_device_tool_properties": "oiiiio",
+  "lime_vk_cmd_bind_vertex_buffers_2": "oiiiiiiiob",
+  "lime_vk_create_private_data_slot": "oiiiiio",
+  "lime_vk_destroy_private_data_slot": "oiiiiiiv",
+  "lime_vk_set_private_data": "oiiiiiiiiiiib",
+  "lime_vk_get_private_data": "oiiiiiiiiio",
+  "lime_vk_cmd_copy_buffer_2": "oiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_2": "oiiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_buffer_to_image_2": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_image_to_buffer_2": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_blit_image_2": "oiiiiiiiiiiiiiob",
+  "lime_vk_cmd_resolve_image_2": "oiiiiiiiiiiiiob",
+  "lime_vk_cmd_write_timestamp_2": "oiiiiiiiiiiib",
+  "lime_vk_queue_submit_2": "oiiiiiiioooiib",
+  "lime_vk_cmd_set_event_2": "oiiiiiiiiob",
+  "lime_vk_cmd_reset_event_2": "oiiiiiiiiiib",
+  "lime_vk_cmd_wait_events_2": "oiiiiiioob",
+  "lime_vk_get_device_buffer_memory_requirements": "oiiiioo",
+  "lime_vk_get_device_image_memory_requirements": "oiiiioo",
+  "lime_vk_get_device_image_sparse_memory_requirements": "oiiiioo",
+  "lime_vk_acquire_drm_display_ext": "oiiiiiiib",
+  "lime_vk_acquire_next_image_2_khr": "oiiiioo",
+  "lime_vk_acquire_next_image_khr": "oiiiiiiiiiiiio",
+  "lime_vk_acquire_profiling_lock_khr": "oiiiiob",
+  "lime_vk_bind_optical_flow_session_image_nv": "oiiiiiiiiiib",
+  "lime_vk_bind_video_session_memory_khr": "oiiiiiiiob",
+  "lime_vk_cmd_begin_conditional_rendering_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_conditional_rendering_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_custom_resolve_ext": "oiiiiiiob",
+  "lime_vk_cmd_begin_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_cmd_begin_gpa_session_amd": "oiiiiiiiib",
+  "lime_vk_cmd_begin_query_indexed_ext": "oiiiiiiiiiiib",
+  "lime_vk_cmd_begin_transform_feedback_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_begin_transform_feedback_ext": "oiiiiiiiioob",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_ext": "oiiiiiiiiiib",
+  "lime_vk_cmd_bind_descriptor_buffers_ext": "oiiiiiiiob",
+  "lime_vk_cmd_bind_index_buffer_3_khr": "oiiiiiiob",
+  "lime_vk_cmd_bind_pipeline_shader_group_nv": "oiiiiiiiiiib",
+  "lime_vk_cmd_bind_resource_heap_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_sampler_heap_ext": "oiiiiiiob",
+  "lime_vk_cmd_bind_shaders_ext": "oiiiiiiioob",
+  "lime_vk_cmd_bind_shading_rate_image_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_bind_transform_feedback_buffers_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_bind_transform_feedback_buffers_ext": "oiiiiiiiiooob",
+  "lime_vk_cmd_bind_vertex_buffers_3_khr": "oiiiiiiiiob",
+  "lime_vk_cmd_build_partitioned_acceleration_structures_nv": "oiiiiiiob",
+  "lime_vk_cmd_control_video_coding_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_acceleration_structure_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_acceleration_structure_nv": "oiiiiiiiiiiib",
+  "lime_vk_cmd_copy_gpa_session_results_amd": "oiiiiiiiib",
+  "lime_vk_cmd_copy_memory_indirect_khr": "oiiiiiiob",
+  "lime_vk_cmd_copy_memory_indirect_nv": "oiiiiiiiiiib",
+  "lime_vk_cmd_copy_memory_to_image_indirect_nv": "oiiiiiiiiiiiiiob",
+  "lime_vk_cmd_copy_micromap_ext": "oiiiiiiob",
+  "lime_vk_cmd_copy_query_pool_results_to_memory_khr": "oiiiiiiiiiioiib",
+  "lime_vk_cmd_debug_marker_begin_ext": "oiiiiiiosb",
+  "lime_vk_cmd_debug_marker_end_ext": "oiiiiiib",
+  "lime_vk_cmd_debug_marker_insert_ext": "oiiiiiiosb",
+  "lime_vk_cmd_decompress_memory_indirect_count_ext": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_decompress_memory_indirect_count_nv": "oiiiiiiiiiiib",
+  "lime_vk_cmd_decompress_memory_nv": "oiiiiiiiob",
+  "lime_vk_cmd_dispatch_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indexed_indirect_count_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indirect_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_indirect_byte_count_2_ext": "oiiiiiiiioiib",
+  "lime_vk_cmd_draw_indirect_byte_count_ext": "oiiiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_indirect_count_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_ext": "oiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_count_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_ext": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_nv": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_draw_mesh_tasks_nv": "oiiiiiiiib",
+  "lime_vk_cmd_draw_multi_ext": "oiiiiiiioiiib",
+  "lime_vk_cmd_draw_multi_indexed_ext": "oiiiiiiioiiiob",
+  "lime_vk_cmd_end_conditional_rendering_ext": "oiiiiiib",
+  "lime_vk_cmd_end_debug_utils_label_ext": "oiiiiiib",
+  "lime_vk_cmd_end_gpa_sample_amd": "oiiiiiiiiib",
+  "lime_vk_cmd_end_gpa_session_amd": "oiiiiiiiib",
+  "lime_vk_cmd_end_query_indexed_ext": "oiiiiiiiiiib",
+  "lime_vk_cmd_end_rendering_2_khr": "oiiiiiiob",
+  "lime_vk_cmd_end_transform_feedback_2_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_end_transform_feedback_ext": "oiiiiiiiioob",
+  "lime_vk_cmd_end_video_coding_khr": "oiiiiiiob",
+  "lime_vk_cmd_execute_generated_commands_ext": "oiiiiiiiob",
+  "lime_vk_cmd_fill_memory_khr": "oiiiiiioiib",
+  "lime_vk_cmd_insert_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_cmd_preprocess_generated_commands_ext": "oiiiiiioiib",
+  "lime_vk_cmd_set_alpha_to_coverage_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_alpha_to_one_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_attachment_feedback_loop_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_color_blend_advanced_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_blend_enable_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_blend_equation_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_color_write_enable_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_color_write_mask_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_compute_occupancy_priority_nv": "oiiiiiiob",
+  "lime_vk_cmd_set_conservative_rasterization_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_mode_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_table_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_modulation_table_nv": "oiiiiiiiob",
+  "lime_vk_cmd_set_coverage_reduction_mode_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_to_color_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_coverage_to_color_location_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_bias_2_ext": "oiiiiiiob",
+  "lime_vk_cmd_set_depth_clamp_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_clamp_range_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_depth_clip_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_depth_clip_negative_one_to_one_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_ext": "oiiiiiiiiiiioob",
+  "lime_vk_cmd_set_discard_rectangle_ext": "oiiiiiiiiob",
+  "lime_vk_cmd_set_discard_rectangle_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_discard_rectangle_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_exclusive_scissor_enable_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_exclusive_scissor_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_extra_primitive_overestimation_size_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_fragment_shading_rate_enum_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_set_fragment_shading_rate_khr": "oiiiiiioiib",
+  "lime_vk_cmd_set_line_rasterization_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_line_stipple_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_logic_op_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_logic_op_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_patch_control_points_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_polygon_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_primitive_restart_index_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_provoking_vertex_mode_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_rasterization_samples_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_rasterization_stream_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_ray_tracing_pipeline_stack_size_khr": "oiiiiiiib",
+  "lime_vk_cmd_set_representative_fragment_test_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_sample_locations_enable_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_sample_mask_ext": "oiiiiiiiob",
+  "lime_vk_cmd_set_shading_rate_image_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_tessellation_domain_origin_ext": "oiiiiiiib",
+  "lime_vk_cmd_set_vertex_input_ext": "oiiiiiiioiob",
+  "lime_vk_cmd_set_viewport_swizzle_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_set_viewport_w_scaling_enable_nv": "oiiiiiiib",
+  "lime_vk_cmd_set_viewport_w_scaling_nv": "oiiiiiiiiob",
+  "lime_vk_cmd_trace_rays_indirect_2_khr": "oiiiiiiiib",
+  "lime_vk_cmd_trace_rays_indirect_khr": "oiiiiiiooooiib",
+  "lime_vk_cmd_trace_rays_khr": "oiiiiiiooooiiib",
+  "lime_vk_cmd_update_pipeline_indirect_buffer_nv": "oiiiiiiiiib",
+  "lime_vk_cmd_write_acceleration_structures_properties_khr": "oiiiiiiioiiiib",
+  "lime_vk_cmd_write_acceleration_structures_properties_nv": "oiiiiiiioiiiib",
+  "lime_vk_cmd_write_buffer_marker_2_amd": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_write_buffer_marker_amd": "oiiiiiiiiiiiib",
+  "lime_vk_cmd_write_marker_to_memory_amd": "oiiiiiiob",
+  "lime_vk_cmd_write_micromaps_properties_ext": "oiiiiiiioiiiib",
+  "lime_vk_compile_deferred_nv": "oiiiiiiib",
+  "lime_vk_copy_acceleration_structure_khr": "oiiiiiiob",
+  "lime_vk_copy_micromap_ext": "oiiiiiiob",
+  "lime_vk_create_acceleration_structure_2_khr": "oiiiioo",
+  "lime_vk_create_acceleration_structure_khr": "oiiiioo",
+  "lime_vk_create_cu_function_nvx": "oiiiioso",
+  "lime_vk_create_deferred_operation_khr": "oiiiio",
+  "lime_vk_create_display_mode_khr": "oiiiiiioo",
+  "lime_vk_create_display_plane_surface_khr": "oiioo",
+  "lime_vk_create_external_compute_queue_nv": "oiiiioo",
+  "lime_vk_create_gpa_session_amd": "oiiiioo",
+  "lime_vk_create_headless_surface_ext": "oiioo",
+  "lime_vk_create_micromap_ext": "oiiiioo",
+  "lime_vk_create_optical_flow_session_nv": "oiiiioo",
+  "lime_vk_create_video_session_parameters_khr": "oiiiioo",
+  "lime_vk_debug_marker_set_object_name_ext": "oiiiiosb",
+  "lime_vk_debug_report_message_ext": "oiiiiiiiiissb",
+  "lime_vk_deferred_operation_join_khr": "oiiiiiib",
+  "lime_vk_destroy_acceleration_structure_khr": "oiiiiiib",
+  "lime_vk_destroy_acceleration_structure_nv": "oiiiiiib",
+  "lime_vk_destroy_cu_function_nvx": "oiiiiiib",
+  "lime_vk_destroy_cu_module_nvx": "oiiiiiib",
+  "lime_vk_destroy_debug_report_callback_ext": "oiiiib",
+  "lime_vk_destroy_debug_utils_messenger_ext": "oiiiib",
+  "lime_vk_destroy_deferred_operation_khr": "oiiiiiib",
+  "lime_vk_destroy_external_compute_queue_nv": "oiiiiiib",
+  "lime_vk_destroy_gpa_session_amd": "oiiiiiib",
+  "lime_vk_destroy_indirect_commands_layout_ext": "oiiiiiib",
+  "lime_vk_destroy_indirect_commands_layout_nv": "oiiiiiib",
+  "lime_vk_destroy_indirect_execution_set_ext": "oiiiiiib",
+  "lime_vk_destroy_micromap_ext": "oiiiiiib",
+  "lime_vk_destroy_optical_flow_session_nv": "oiiiiiib",
+  "lime_vk_destroy_pipeline_binary_khr": "oiiiiiib",
+  "lime_vk_destroy_shader_ext": "oiiiiiib",
+  "lime_vk_destroy_surface_khr": "oiiiib",
+  "lime_vk_destroy_swapchain_khr": "oiiiiiib",
+  "lime_vk_destroy_validation_cache_ext": "oiiiiiib",
+  "lime_vk_destroy_video_session_khr": "oiiiiiib",
+  "lime_vk_destroy_video_session_parameters_khr": "oiiiiiib",
+  "lime_vk_display_power_control_ext": "oiiiiiiob",
+  "lime_vk_get_acceleration_structure_device_address_khr": "oiiiioo",
+  "lime_vk_get_acceleration_structure_memory_requirements_nv": "oiiiioo",
+  "lime_vk_get_calibrated_timestamps_khr": "oiiiiioooo",
+  "lime_vk_get_deferred_operation_max_concurrency_khr": "oiiiiiio",
+  "lime_vk_get_deferred_operation_result_khr": "oiiiiiib",
+  "lime_vk_get_descriptor_set_layout_binding_offset_ext": "oiiiiiiio",
+  "lime_vk_get_descriptor_set_layout_size_ext": "oiiiiiio",
+  "lime_vk_get_device_combined_image_sampler_index_nvx": "oiiiiiiiio",
+  "lime_vk_get_device_group_present_capabilities_khr": "oiiiio",
+  "lime_vk_get_device_group_surface_present_modes_khr": "oiiiiiio",
+  "lime_vk_get_display_mode_properties_2_khr": "oiiiiiioo",
+  "lime_vk_get_display_mode_properties_khr": "oiiiiiioo",
+  "lime_vk_get_display_plane_capabilities_2_khr": "oiiiioo",
+  "lime_vk_get_display_plane_capabilities_khr": "oiiiiiiio",
+  "lime_vk_get_display_plane_supported_displays_khr": "oiiiiioo",
+  "lime_vk_get_drm_display_ext": "oiiiiiio",
+  "lime_vk_get_fence_fd_khr": "oiiiioo",
+  "lime_vk_get_generated_commands_memory_requirements_ext": "oiiiioo",
+  "lime_vk_get_generated_commands_memory_requirements_nv": "oiiiioo",
+  "lime_vk_get_gpa_device_clock_info_amd": "oiiiio",
+  "lime_vk_get_gpa_session_status_amd": "oiiiiiib",
+  "lime_vk_get_image_drm_format_modifier_properties_ext": "oiiiiiio",
+  "lime_vk_get_image_view_address_nvx": "oiiiiiio",
+  "lime_vk_get_image_view_handle_64_nvx": "oiiiioo",
+  "lime_vk_get_image_view_handle_nvx": "oiiiioo",
+  "lime_vk_get_memory_fd_khr": "oiiiioo",
+  "lime_vk_get_memory_fd_properties_khr": "oiiiiiio",
+  "lime_vk_get_partitioned_acceleration_structures_build_sizes_nv": "oiiiioo",
+  "lime_vk_get_physical_device_calibrateable_time_domains_khr": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_khr": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_cooperative_vector_properties_nv": "oiiiioo",
+  "lime_vk_get_physical_device_descriptor_size_ext": "oiiiiio",
+  "lime_vk_get_physical_device_display_plane_properties_2_khr": "oiiiioo",
+  "lime_vk_get_physical_device_display_plane_properties_khr": "oiiiioo",
+  "lime_vk_get_physical_device_external_image_format_properties_nv": "oiiiiiiiiiio",
+  "lime_vk_get_physical_device_fragment_shading_rates_khr": "oiiiioo",
+  "lime_vk_get_physical_device_multisample_properties_ext": "oiiiiio",
+  "lime_vk_get_physical_device_optical_flow_image_formats_nv": "oiiiiooo",
+  "lime_vk_get_physical_device_present_rectangles_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_supported_framebuffer_mixed_samples_combinations_nv": "oiiiioo",
+  "lime_vk_get_physical_device_surface_capabilities_2_ext": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_capabilities_2_khr": "oiiiioo",
+  "lime_vk_get_physical_device_surface_capabilities_khr": "oiiiiiio",
+  "lime_vk_get_physical_device_surface_formats_2_khr": "oiiiiooo",
+  "lime_vk_get_physical_device_surface_formats_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_surface_present_modes_khr": "oiiiiiioo",
+  "lime_vk_get_physical_device_surface_support_khr": "oiiiiiiio",
+  "lime_vk_get_physical_device_video_format_properties_khr": "oiiiiooo",
+  "lime_vk_get_pipeline_indirect_device_address_nv": "oiiiioo",
+  "lime_vk_get_pipeline_key_khr": "oiiiioo",
+  "lime_vk_get_pipeline_properties_ext": "oiiiioo",
+  "lime_vk_get_ray_tracing_shader_group_stack_size_khr": "oiiiiiiiio",
+  "lime_vk_get_semaphore_fd_khr": "oiiiioo",
+  "lime_vk_get_shader_module_identifier_ext": "oiiiiiio",
+  "lime_vk_get_sleep_status_legacy_nv": "oiiiio",
+  "lime_vk_get_swapchain_counter_ext": "oiiiiiiio",
+  "lime_vk_get_swapchain_images_khr": "oiiiiiioo",
+  "lime_vk_get_swapchain_status_khr": "oiiiiiib",
+  "lime_vk_get_swapchain_timing_properties_ext": "oiiiiiio",
+  "lime_vk_get_video_session_memory_requirements_khr": "oiiiiiioo",
+  "lime_vk_import_fence_fd_khr": "oiiiiob",
+  "lime_vk_import_semaphore_fd_khr": "oiiiiob",
+  "lime_vk_latency_sleep_legacy_nv": "oiiiiiiiib",
+  "lime_vk_latency_sleep_nv": "oiiiiiiob",
+  "lime_vk_merge_validation_caches_ext": "oiiiiiiiob",
+  "lime_vk_queue_begin_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_queue_end_debug_utils_label_ext": "oiiiiiib",
+  "lime_vk_queue_insert_debug_utils_label_ext": "oiiiiiiosb",
+  "lime_vk_queue_notify_out_of_band_legacy_nv": "oiiiiiiib",
+  "lime_vk_queue_notify_out_of_band_nv": "oiiiiiiob",
+  "lime_vk_register_device_event_ext": "oiiiioo",
+  "lime_vk_register_display_event_ext": "oiiiiiioo",
+  "lime_vk_release_captured_pipeline_data_khr": "oiiiiob",
+  "lime_vk_release_display_ext": "oiiiiiib",
+  "lime_vk_release_profiling_lock_khr": "oiiiib",
+  "lime_vk_reset_gpa_session_amd": "oiiiiiib",
+  "lime_vk_set_debug_utils_object_name_ext": "oiiiiosb",
+  "lime_vk_set_device_memory_priority_ext": "oiiiiiiib",
+  "lime_vk_set_gpa_device_clock_mode_amd": "oiiiio",
+  "lime_vk_set_hdr_metadata_ext": "oiiiiioob",
+  "lime_vk_set_latency_marker_legacy_nv": "oiiiiiiib",
+  "lime_vk_set_latency_marker_nv": "oiiiiiiob",
+  "lime_vk_set_latency_sleep_mode_legacy_nv": "oiiiiiiib",
+  "lime_vk_set_latency_sleep_mode_nv": "oiiiiiiob",
+  "lime_vk_set_local_dimming_amd": "oiiiiiiib",
+  "lime_vk_set_swapchain_present_timing_queue_size_ext": "oiiiiiiib",
+  "lime_vk_shutdown_latency_device_legacy_nv": "oiiiib",
+  "lime_vk_unregister_custom_border_color_ext": "oiiiiib",
+  "lime_vk_update_indirect_execution_set_pipeline_ext": "oiiiiiiiob",
+  "lime_vk_update_indirect_execution_set_shader_ext": "oiiiiiiiob",
+  "lime_vk_update_video_session_parameters_khr": "oiiiiiiob",
+  "lime_vk_wait_for_present_2_khr": "oiiiiiiob",
+  "lime_vk_wait_for_present_khr": "oiiiiiiiiiib",
+  "lime_vk_cmd_push_constants_2": "oiiiiiioob",
+  "lime_vk_cmd_push_descriptor_set_with_template_2": "oiiiiiioob",
+  "lime_vk_cmd_update_memory_khr": "oiiiiiioiob",
+  "lime_vk_create_validation_cache_ext": "oiiiiooo",
+  "lime_vk_debug_marker_set_object_tag_ext": "oiiiioob",
+  "lime_vk_set_debug_utils_object_tag_ext": "oiiiioob",
+  "lime_vk_cmd_bind_descriptor_sets_2": "oiiiiiiooob",
+  "lime_vk_cmd_push_descriptor_set": "oiiiiiiiiiiioooob",
+  "lime_vk_cmd_push_descriptor_set_2": "oiiiiiiooooob",
+  "lime_vk_cmd_push_descriptor_set_with_template": "oiiiiiiiiiiiob",
+  "lime_vk_cmd_set_rendering_attachment_locations": "oiiiiiioob",
+  "lime_vk_cmd_set_rendering_input_attachment_indices": "oiiiiiioooob",
+  "lime_vk_copy_image_to_image": "oiiiioob",
+  "lime_vk_copy_image_to_memory": "oiiiiooob",
+  "lime_vk_copy_memory_to_image": "oiiiiooob",
+  "lime_vk_get_device_image_subresource_layout": "oiiiiooooo",
+  "lime_vk_get_rendering_area_granularity": "oiiiiooo",
+  "lime_vk_map_memory_2": "oiiiioo",
+  "lime_vk_anti_lag_update_amd": "oiiiioob",
+  "lime_vk_bind_acceleration_structure_memory_nv": "oiiiiioob",
+  "lime_vk_cmd_begin_gpa_sample_amd": "oiiiiiiiiooo",
+  "lime_vk_cmd_begin_video_coding_khr": "oiiiiiiooob",
+  "lime_vk_cmd_copy_image_to_memory_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_to_image_indirect_khr": "oiiiiiioob",
+  "lime_vk_cmd_copy_memory_to_image_khr": "oiiiiiioob",
+  "lime_vk_cmd_decode_video_khr": "oiiiiiiooooob",
+  "lime_vk_cmd_decompress_memory_ext": "oiiiiiioob",
+  "lime_vk_cmd_encode_video_khr": "oiiiiiiooooob",
+  "lime_vk_cmd_execute_generated_commands_nv": "oiiiiiiioob",
+  "lime_vk_cmd_optical_flow_execute_nv": "oiiiiiiiioob",
+  "lime_vk_cmd_preprocess_generated_commands_nv": "oiiiiiioob",
+  "lime_vk_cmd_push_data_ext": "oiiiiiiob",
+  "lime_vk_cmd_set_checkpoint_nv": "oiiiiiiob",
+  "lime_vk_cmd_set_coarse_sample_order_nv": "oiiiiiiiioob",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_2_ext": "oiiiiiiooob",
+  "lime_vk_cmd_set_sample_locations_ext": "oiiiiiioob",
+  "lime_vk_cmd_set_viewport_shading_rate_palette_nv": "oiiiiiiiioob",
+  "lime_vk_create_cu_module_nvx": "oiiiiooo",
+  "lime_vk_create_indirect_commands_layout_nv": "oiiiioooooo",
+  "lime_vk_create_shared_swapchains_khr": "oiiiiioooo",
+  "lime_vk_create_swapchain_khr": "oiiiiooo",
+  "lime_vk_get_device_acceleration_structure_compatibility_khr": "oiiiiooo",
+  "lime_vk_get_device_micromap_compatibility_ext": "oiiiiooo",
+  "lime_vk_get_memory_host_pointer_properties_ext": "oiiiiioo",
+  "lime_vk_get_physical_device_queue_family_performance_query_passes_khr": "oiiiiooo",
+  "lime_vk_get_physical_device_video_encode_quality_level_properties_khr": "oiiiiooo",
+  "lime_vk_get_shader_module_create_info_identifier_ext": "oiiiiooo",
+  "lime_vk_release_swapchain_images_khr": "oiiiioob",
+  "lime_vk_cmd_bind_index_buffer_2": "oiiiiiiiiiiiiib",
+  "lime_vk_cmd_set_line_stipple": "oiiiiiiiib",
+  "lime_vk_get_image_subresource_layout_2": "oiiiiiioo",
+  "lime_vk_transition_image_layout": "oiiiiiob",
+  "lime_vk_unmap_memory_2": "oiiiiob",
+  "lime_vk_get_last_error": "o"
+ },
+ "hlprim_regs": {
+  "lime_vk_create_instance": "_DYN, hl_vk_create_instance, _TCFFIPOINTER _STRING",
+  "lime_vk_destroy_instance": "_VOID, hl_vk_destroy_instance, _TCFFIPOINTER _I32 _I32",
+  "lime_vk_destroy_surface": "_VOID, hl_vk_destroy_surface, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_devices": "_ARR, hl_vk_get_physical_devices, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_create_device": "_DYN, hl_vk_create_device, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_device": "_VOID, hl_vk_destroy_device, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_device_wait_idle": "_BOOL, hl_vk_device_wait_idle, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_queue_wait_idle": "_BOOL, hl_vk_queue_wait_idle, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_command_pool": "_DYN, hl_vk_create_command_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_command_pool": "_VOID, hl_vk_destroy_command_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_command_pool": "_BOOL, hl_vk_reset_command_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_allocate_command_buffer": "_DYN, hl_vk_allocate_command_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_free_command_buffer": "_VOID, hl_vk_free_command_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_begin_command_buffer": "_BOOL, hl_vk_begin_command_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_end_command_buffer": "_BOOL, hl_vk_end_command_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_command_buffer": "_BOOL, hl_vk_reset_command_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_semaphore": "_DYN, hl_vk_create_semaphore, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_semaphore": "_VOID, hl_vk_destroy_semaphore, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_fence": "_DYN, hl_vk_create_fence, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_fence": "_VOID, hl_vk_destroy_fence, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_wait_for_fence": "_BOOL, hl_vk_wait_for_fence, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_fence": "_BOOL, hl_vk_reset_fence, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_submit": "_BOOL, hl_vk_queue_submit, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_bind_sparse": "_BOOL, hl_vk_queue_bind_sparse, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_allocate_memory": "_DYN, hl_vk_allocate_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_free_memory": "_VOID, hl_vk_free_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_upload_memory": "_BOOL, hl_vk_upload_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_download_memory": "_BOOL, hl_vk_download_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_map_memory": "_BOOL, hl_vk_map_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_unmap_memory": "_VOID, hl_vk_unmap_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_write_mapped_memory": "_BOOL, hl_vk_write_mapped_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_flush_mapped_memory": "_BOOL, hl_vk_flush_mapped_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_invalidate_mapped_memory": "_BOOL, hl_vk_invalidate_mapped_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_buffer": "_DYN, hl_vk_create_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_buffer": "_VOID, hl_vk_destroy_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_buffer_memory_requirements": "_DYN, hl_vk_get_buffer_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_bind_buffer_memory": "_BOOL, hl_vk_bind_buffer_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_image": "_DYN, hl_vk_create_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_image_ex": "_DYN, hl_vk_create_image_ex, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_image": "_VOID, hl_vk_destroy_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_memory_requirements": "_DYN, hl_vk_get_image_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_subresource_layout": "_DYN, hl_vk_get_image_subresource_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_bind_image_memory": "_BOOL, hl_vk_bind_image_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_swapchain": "_DYN, hl_vk_create_swapchain, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_swapchain": "_VOID, hl_vk_destroy_swapchain, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_swapchain_images": "_ARR, hl_vk_get_swapchain_images, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_acquire_next_image": "_DYN, hl_vk_acquire_next_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_present": "_I32, hl_vk_queue_present, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_image_view": "_DYN, hl_vk_create_image_view, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_image_view": "_VOID, hl_vk_destroy_image_view, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_image_view_ex": "_DYN, hl_vk_create_image_view_ex, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_render_pass": "_DYN, hl_vk_create_render_pass, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_render_pass": "_VOID, hl_vk_destroy_render_pass, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_framebuffer": "_DYN, hl_vk_create_framebuffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32",
+  "lime_vk_destroy_framebuffer": "_VOID, hl_vk_destroy_framebuffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_shader_module": "_DYN, hl_vk_create_shader_module, _TCFFIPOINTER _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_destroy_shader_module": "_VOID, hl_vk_destroy_shader_module, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_sampler": "_DYN, hl_vk_create_sampler, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _BOOL _F64 _I32 _F64 _F64",
+  "lime_vk_destroy_sampler": "_VOID, hl_vk_destroy_sampler, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_descriptor_set_layout": "_DYN, hl_vk_create_descriptor_set_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_descriptor_set_layout": "_VOID, hl_vk_destroy_descriptor_set_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_descriptor_pool": "_DYN, hl_vk_create_descriptor_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_descriptor_pool": "_VOID, hl_vk_destroy_descriptor_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_descriptor_pool": "_BOOL, hl_vk_reset_descriptor_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_allocate_descriptor_set": "_DYN, hl_vk_allocate_descriptor_set, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_free_descriptor_set": "_BOOL, hl_vk_free_descriptor_set, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_update_descriptor_set_image": "_BOOL, hl_vk_update_descriptor_set_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_update_descriptor_set_buffer": "_BOOL, hl_vk_update_descriptor_set_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_update_descriptor_sets": "_BOOL, hl_vk_update_descriptor_sets, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_pipeline_layout": "_DYN, hl_vk_create_pipeline_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_destroy_pipeline_layout": "_VOID, hl_vk_destroy_pipeline_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_pipeline_cache": "_DYN, hl_vk_create_pipeline_cache, _TCFFIPOINTER _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_destroy_pipeline_cache": "_VOID, hl_vk_destroy_pipeline_cache, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_pipeline_cache_data": "_BOOL, hl_vk_get_pipeline_cache_data, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES",
+  "lime_vk_create_graphics_pipeline": "_DYN, hl_vk_create_graphics_pipeline, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_pipeline": "_VOID, hl_vk_destroy_pipeline, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_submit_synced": "_BOOL, hl_vk_queue_submit_synced, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_render_pass": "_BOOL, hl_vk_cmd_begin_render_pass, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_end_render_pass": "_BOOL, hl_vk_cmd_end_render_pass, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_pipeline": "_BOOL, hl_vk_cmd_bind_pipeline, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_descriptor_set": "_BOOL, hl_vk_cmd_bind_descriptor_set, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_descriptor_set_ex": "_BOOL, hl_vk_cmd_bind_descriptor_set_ex, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_descriptor_set_dynamic_offset": "_BOOL, hl_vk_cmd_bind_descriptor_set_dynamic_offset, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_vertex_buffer": "_BOOL, hl_vk_cmd_bind_vertex_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_index_buffer": "_BOOL, hl_vk_cmd_bind_index_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_viewport": "_BOOL, hl_vk_cmd_set_viewport, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _F64 _F64 _F64 _F64 _F64 _F64",
+  "lime_vk_cmd_set_scissor": "_BOOL, hl_vk_cmd_set_scissor, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw": "_BOOL, hl_vk_cmd_draw, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_indexed": "_BOOL, hl_vk_cmd_draw_indexed, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_indirect": "_BOOL, hl_vk_cmd_draw_indirect, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_indexed_indirect": "_BOOL, hl_vk_cmd_draw_indexed_indirect, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_buffer": "_BOOL, hl_vk_cmd_copy_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_buffer_to_image_region": "_BOOL, hl_vk_cmd_copy_buffer_to_image_region, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_image_to_buffer_region": "_BOOL, hl_vk_cmd_copy_image_to_buffer_region, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_pipeline_barrier_image": "_BOOL, hl_vk_cmd_pipeline_barrier_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_rendering": "_BOOL, hl_vk_cmd_begin_rendering, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_end_rendering": "_BOOL, hl_vk_cmd_end_rendering, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_pipeline_barrier2": "_BOOL, hl_vk_cmd_pipeline_barrier2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_pipeline_barrier_image2": "_BOOL, hl_vk_cmd_pipeline_barrier_image2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_clear_color_image": "_BOOL, hl_vk_cmd_clear_color_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_clear_depth_stencil_image": "_BOOL, hl_vk_cmd_clear_depth_stencil_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_clear_attachments": "_BOOL, hl_vk_cmd_clear_attachments, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_blit_image": "_BOOL, hl_vk_cmd_blit_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_push_constants": "_BOOL, hl_vk_cmd_push_constants, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_create_event": "_DYN, hl_vk_create_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_event": "_VOID, hl_vk_destroy_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_event_status": "_I32, hl_vk_get_event_status, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_fence_status": "_I32, hl_vk_get_fence_status, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_event": "_BOOL, hl_vk_cmd_set_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_reset_event": "_BOOL, hl_vk_cmd_reset_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_wait_events": "_BOOL, hl_vk_cmd_wait_events, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_dispatch": "_BOOL, hl_vk_cmd_dispatch, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_dispatch_indirect": "_BOOL, hl_vk_cmd_dispatch_indirect, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_next_subpass": "_BOOL, hl_vk_cmd_next_subpass, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_execute_commands": "_BOOL, hl_vk_cmd_execute_commands, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_line_width": "_BOOL, hl_vk_cmd_set_line_width, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _F64",
+  "lime_vk_cmd_set_depth_bias": "_BOOL, hl_vk_cmd_set_depth_bias, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _F64 _F64 _F64",
+  "lime_vk_cmd_set_blend_constants": "_BOOL, hl_vk_cmd_set_blend_constants, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _F64 _F64 _F64 _F64",
+  "lime_vk_cmd_set_depth_bounds": "_BOOL, hl_vk_cmd_set_depth_bounds, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _F64 _F64",
+  "lime_vk_cmd_set_stencil_compare_mask": "_BOOL, hl_vk_cmd_set_stencil_compare_mask, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_stencil_write_mask": "_BOOL, hl_vk_cmd_set_stencil_write_mask, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_stencil_reference": "_BOOL, hl_vk_cmd_set_stencil_reference, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_compute_pipeline": "_DYN, hl_vk_create_compute_pipeline, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_image": "_BOOL, hl_vk_cmd_copy_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_resolve_image": "_BOOL, hl_vk_cmd_resolve_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_update_buffer": "_BOOL, hl_vk_cmd_update_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES",
+  "lime_vk_cmd_fill_buffer": "_BOOL, hl_vk_cmd_fill_buffer, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_begin_query": "_BOOL, hl_vk_cmd_begin_query, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_query": "_BOOL, hl_vk_cmd_end_query, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_reset_query_pool": "_BOOL, hl_vk_cmd_reset_query_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_timestamp": "_BOOL, hl_vk_cmd_write_timestamp, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_query_pool_results": "_BOOL, hl_vk_cmd_copy_query_pool_results, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_query_pool": "_DYN, hl_vk_create_query_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_query_pool": "_VOID, hl_vk_destroy_query_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_query_pool": "_BOOL, hl_vk_reset_query_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_query_pool_results": "_BOOL, hl_vk_get_query_pool_results, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES _I32 _I32 _I32 _I32",
+  "lime_vk_wait_for_fences": "_BOOL, hl_vk_wait_for_fences, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_create_timeline_semaphore": "_DYN, hl_vk_create_timeline_semaphore, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_semaphore_counter_value": "_DYN, hl_vk_get_semaphore_counter_value, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_signal_semaphore": "_BOOL, hl_vk_signal_semaphore, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_wait_semaphores": "_BOOL, hl_vk_wait_semaphores, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_get_last_error": "_BYTES, hl_vk_get_last_error, _NO_ARG",
+  "lime_vk_cmd_bind_index_buffer_2": "_BOOL, hl_vk_cmd_bind_index_buffer_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_line_stipple": "_BOOL, hl_vk_cmd_set_line_stipple, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_subresource_layout_2": "_ARR, hl_vk_get_image_subresource_layout_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_transition_image_layout": "_BOOL, hl_vk_transition_image_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_unmap_memory_2": "_BOOL, hl_vk_unmap_memory_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_anti_lag_update_amd": "_BOOL, hl_vk_anti_lag_update_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_bind_acceleration_structure_memory_nv": "_BOOL, hl_vk_bind_acceleration_structure_memory_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_begin_gpa_sample_amd": "_ARR, hl_vk_cmd_begin_gpa_sample_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_begin_video_coding_khr": "_BOOL, hl_vk_cmd_begin_video_coding_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_cmd_copy_image_to_memory_khr": "_BOOL, hl_vk_cmd_copy_image_to_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_copy_memory_khr": "_BOOL, hl_vk_cmd_copy_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_copy_memory_to_image_indirect_khr": "_BOOL, hl_vk_cmd_copy_memory_to_image_indirect_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_copy_memory_to_image_khr": "_BOOL, hl_vk_cmd_copy_memory_to_image_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_decode_video_khr": "_BOOL, hl_vk_cmd_decode_video_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _ARR",
+  "lime_vk_cmd_decompress_memory_ext": "_BOOL, hl_vk_cmd_decompress_memory_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_encode_video_khr": "_BOOL, hl_vk_cmd_encode_video_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _ARR",
+  "lime_vk_cmd_execute_generated_commands_nv": "_BOOL, hl_vk_cmd_execute_generated_commands_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_optical_flow_execute_nv": "_BOOL, hl_vk_cmd_optical_flow_execute_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_preprocess_generated_commands_nv": "_BOOL, hl_vk_cmd_preprocess_generated_commands_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_push_data_ext": "_BOOL, hl_vk_cmd_push_data_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_checkpoint_nv": "_BOOL, hl_vk_cmd_set_checkpoint_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES",
+  "lime_vk_cmd_set_coarse_sample_order_nv": "_BOOL, hl_vk_cmd_set_coarse_sample_order_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_2_ext": "_BOOL, hl_vk_cmd_set_descriptor_buffer_offsets_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_cmd_set_sample_locations_ext": "_BOOL, hl_vk_cmd_set_sample_locations_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_set_viewport_shading_rate_palette_nv": "_BOOL, hl_vk_cmd_set_viewport_shading_rate_palette_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_create_cu_module_nvx": "_ARR, hl_vk_create_cu_module_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_create_indirect_commands_layout_nv": "_ARR, hl_vk_create_indirect_commands_layout_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _ARR",
+  "lime_vk_create_shared_swapchains_khr": "_ARR, hl_vk_create_shared_swapchains_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_create_swapchain_khr": "_ARR, hl_vk_create_swapchain_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_device_acceleration_structure_compatibility_khr": "_ARR, hl_vk_get_device_acceleration_structure_compatibility_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_device_micromap_compatibility_ext": "_ARR, hl_vk_get_device_micromap_compatibility_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_memory_host_pointer_properties_ext": "_ARR, hl_vk_get_memory_host_pointer_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _TBYTES",
+  "lime_vk_get_physical_device_queue_family_performance_query_passes_khr": "_ARR, hl_vk_get_physical_device_queue_family_performance_query_passes_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_physical_device_video_encode_quality_level_properties_khr": "_ARR, hl_vk_get_physical_device_video_encode_quality_level_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_shader_module_create_info_identifier_ext": "_ARR, hl_vk_get_shader_module_create_info_identifier_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_release_swapchain_images_khr": "_BOOL, hl_vk_release_swapchain_images_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_bind_descriptor_sets_2": "_BOOL, hl_vk_cmd_bind_descriptor_sets_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_cmd_push_descriptor_set": "_BOOL, hl_vk_cmd_push_descriptor_set, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR",
+  "lime_vk_cmd_push_descriptor_set_2": "_BOOL, hl_vk_cmd_push_descriptor_set_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _ARR",
+  "lime_vk_cmd_push_descriptor_set_with_template": "_BOOL, hl_vk_cmd_push_descriptor_set_with_template, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES",
+  "lime_vk_cmd_set_rendering_attachment_locations": "_BOOL, hl_vk_cmd_set_rendering_attachment_locations, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_set_rendering_input_attachment_indices": "_BOOL, hl_vk_cmd_set_rendering_input_attachment_indices, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR",
+  "lime_vk_copy_image_to_image": "_BOOL, hl_vk_copy_image_to_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_copy_image_to_memory": "_BOOL, hl_vk_copy_image_to_memory, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR _TBYTES",
+  "lime_vk_copy_memory_to_image": "_BOOL, hl_vk_copy_memory_to_image, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR _TBYTES",
+  "lime_vk_get_device_image_subresource_layout": "_ARR, hl_vk_get_device_image_subresource_layout, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR",
+  "lime_vk_get_rendering_area_granularity": "_ARR, hl_vk_get_rendering_area_granularity, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_map_memory_2": "_ARR, hl_vk_map_memory_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_push_constants_2": "_BOOL, hl_vk_cmd_push_constants_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_cmd_push_descriptor_set_with_template_2": "_BOOL, hl_vk_cmd_push_descriptor_set_with_template_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_cmd_update_memory_khr": "_BOOL, hl_vk_cmd_update_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _TBYTES",
+  "lime_vk_create_validation_cache_ext": "_ARR, hl_vk_create_validation_cache_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_debug_marker_set_object_tag_ext": "_BOOL, hl_vk_debug_marker_set_object_tag_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_set_debug_utils_object_tag_ext": "_BOOL, hl_vk_set_debug_utils_object_tag_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _TBYTES",
+  "lime_vk_acquire_drm_display_ext": "_BOOL, hl_vk_acquire_drm_display_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_acquire_next_image_2_khr": "_ARR, hl_vk_acquire_next_image_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_acquire_next_image_khr": "_ARR, hl_vk_acquire_next_image_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_acquire_profiling_lock_khr": "_BOOL, hl_vk_acquire_profiling_lock_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_bind_optical_flow_session_image_nv": "_BOOL, hl_vk_bind_optical_flow_session_image_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_bind_video_session_memory_khr": "_BOOL, hl_vk_bind_video_session_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_conditional_rendering_2_ext": "_BOOL, hl_vk_cmd_begin_conditional_rendering_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_conditional_rendering_ext": "_BOOL, hl_vk_cmd_begin_conditional_rendering_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_custom_resolve_ext": "_BOOL, hl_vk_cmd_begin_custom_resolve_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_debug_utils_label_ext": "_BOOL, hl_vk_cmd_begin_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_cmd_begin_gpa_session_amd": "_BOOL, hl_vk_cmd_begin_gpa_session_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_begin_query_indexed_ext": "_BOOL, hl_vk_cmd_begin_query_indexed_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_begin_transform_feedback_2_ext": "_BOOL, hl_vk_cmd_begin_transform_feedback_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_transform_feedback_ext": "_BOOL, hl_vk_cmd_begin_transform_feedback_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_2_ext": "_BOOL, hl_vk_cmd_bind_descriptor_buffer_embedded_samplers_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_descriptor_buffer_embedded_samplers_ext": "_BOOL, hl_vk_cmd_bind_descriptor_buffer_embedded_samplers_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_descriptor_buffers_ext": "_BOOL, hl_vk_cmd_bind_descriptor_buffers_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_index_buffer_3_khr": "_BOOL, hl_vk_cmd_bind_index_buffer_3_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_pipeline_shader_group_nv": "_BOOL, hl_vk_cmd_bind_pipeline_shader_group_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_resource_heap_ext": "_BOOL, hl_vk_cmd_bind_resource_heap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_sampler_heap_ext": "_BOOL, hl_vk_cmd_bind_sampler_heap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_shaders_ext": "_BOOL, hl_vk_cmd_bind_shaders_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_bind_shading_rate_image_nv": "_BOOL, hl_vk_cmd_bind_shading_rate_image_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_transform_feedback_buffers_2_ext": "_BOOL, hl_vk_cmd_bind_transform_feedback_buffers_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_bind_transform_feedback_buffers_ext": "_BOOL, hl_vk_cmd_bind_transform_feedback_buffers_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_cmd_bind_vertex_buffers_3_khr": "_BOOL, hl_vk_cmd_bind_vertex_buffers_3_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_build_partitioned_acceleration_structures_nv": "_BOOL, hl_vk_cmd_build_partitioned_acceleration_structures_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_control_video_coding_khr": "_BOOL, hl_vk_cmd_control_video_coding_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_acceleration_structure_khr": "_BOOL, hl_vk_cmd_copy_acceleration_structure_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_acceleration_structure_nv": "_BOOL, hl_vk_cmd_copy_acceleration_structure_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_gpa_session_results_amd": "_BOOL, hl_vk_cmd_copy_gpa_session_results_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_memory_indirect_khr": "_BOOL, hl_vk_cmd_copy_memory_indirect_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_memory_indirect_nv": "_BOOL, hl_vk_cmd_copy_memory_indirect_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_copy_memory_to_image_indirect_nv": "_BOOL, hl_vk_cmd_copy_memory_to_image_indirect_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_micromap_ext": "_BOOL, hl_vk_cmd_copy_micromap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_query_pool_results_to_memory_khr": "_BOOL, hl_vk_cmd_copy_query_pool_results_to_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_cmd_debug_marker_begin_ext": "_BOOL, hl_vk_cmd_debug_marker_begin_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_cmd_debug_marker_end_ext": "_BOOL, hl_vk_cmd_debug_marker_end_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_debug_marker_insert_ext": "_BOOL, hl_vk_cmd_debug_marker_insert_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_cmd_decompress_memory_indirect_count_ext": "_BOOL, hl_vk_cmd_decompress_memory_indirect_count_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_decompress_memory_indirect_count_nv": "_BOOL, hl_vk_cmd_decompress_memory_indirect_count_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_decompress_memory_nv": "_BOOL, hl_vk_cmd_decompress_memory_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_dispatch_indirect_2_khr": "_BOOL, hl_vk_cmd_dispatch_indirect_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_indexed_indirect_2_khr": "_BOOL, hl_vk_cmd_draw_indexed_indirect_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_indexed_indirect_count_2_khr": "_BOOL, hl_vk_cmd_draw_indexed_indirect_count_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_indirect_2_khr": "_BOOL, hl_vk_cmd_draw_indirect_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_indirect_byte_count_2_ext": "_BOOL, hl_vk_cmd_draw_indirect_byte_count_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_cmd_draw_indirect_byte_count_ext": "_BOOL, hl_vk_cmd_draw_indirect_byte_count_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_indirect_count_2_khr": "_BOOL, hl_vk_cmd_draw_indirect_count_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_mesh_tasks_ext": "_BOOL, hl_vk_cmd_draw_mesh_tasks_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_2_ext": "_BOOL, hl_vk_cmd_draw_mesh_tasks_indirect_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_count_2_ext": "_BOOL, hl_vk_cmd_draw_mesh_tasks_indirect_count_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_ext": "_BOOL, hl_vk_cmd_draw_mesh_tasks_indirect_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_mesh_tasks_indirect_nv": "_BOOL, hl_vk_cmd_draw_mesh_tasks_indirect_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_mesh_tasks_nv": "_BOOL, hl_vk_cmd_draw_mesh_tasks_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_multi_ext": "_BOOL, hl_vk_cmd_draw_multi_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32",
+  "lime_vk_cmd_draw_multi_indexed_ext": "_BOOL, hl_vk_cmd_draw_multi_indexed_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_end_conditional_rendering_ext": "_BOOL, hl_vk_cmd_end_conditional_rendering_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_debug_utils_label_ext": "_BOOL, hl_vk_cmd_end_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_gpa_sample_amd": "_BOOL, hl_vk_cmd_end_gpa_sample_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_gpa_session_amd": "_BOOL, hl_vk_cmd_end_gpa_session_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_query_indexed_ext": "_BOOL, hl_vk_cmd_end_query_indexed_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_rendering_2_khr": "_BOOL, hl_vk_cmd_end_rendering_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_end_transform_feedback_2_ext": "_BOOL, hl_vk_cmd_end_transform_feedback_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_end_transform_feedback_ext": "_BOOL, hl_vk_cmd_end_transform_feedback_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_end_video_coding_khr": "_BOOL, hl_vk_cmd_end_video_coding_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_execute_generated_commands_ext": "_BOOL, hl_vk_cmd_execute_generated_commands_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_fill_memory_khr": "_BOOL, hl_vk_cmd_fill_memory_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_cmd_insert_debug_utils_label_ext": "_BOOL, hl_vk_cmd_insert_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_cmd_preprocess_generated_commands_ext": "_BOOL, hl_vk_cmd_preprocess_generated_commands_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_cmd_set_alpha_to_coverage_enable_ext": "_BOOL, hl_vk_cmd_set_alpha_to_coverage_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_alpha_to_one_enable_ext": "_BOOL, hl_vk_cmd_set_alpha_to_one_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_attachment_feedback_loop_enable_ext": "_BOOL, hl_vk_cmd_set_attachment_feedback_loop_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_color_blend_advanced_ext": "_BOOL, hl_vk_cmd_set_color_blend_advanced_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_color_blend_enable_ext": "_BOOL, hl_vk_cmd_set_color_blend_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_color_blend_equation_ext": "_BOOL, hl_vk_cmd_set_color_blend_equation_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_color_write_enable_ext": "_BOOL, hl_vk_cmd_set_color_write_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_color_write_mask_ext": "_BOOL, hl_vk_cmd_set_color_write_mask_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_compute_occupancy_priority_nv": "_BOOL, hl_vk_cmd_set_compute_occupancy_priority_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_conservative_rasterization_mode_ext": "_BOOL, hl_vk_cmd_set_conservative_rasterization_mode_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_coverage_modulation_mode_nv": "_BOOL, hl_vk_cmd_set_coverage_modulation_mode_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_coverage_modulation_table_enable_nv": "_BOOL, hl_vk_cmd_set_coverage_modulation_table_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_coverage_modulation_table_nv": "_BOOL, hl_vk_cmd_set_coverage_modulation_table_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_coverage_reduction_mode_nv": "_BOOL, hl_vk_cmd_set_coverage_reduction_mode_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_coverage_to_color_enable_nv": "_BOOL, hl_vk_cmd_set_coverage_to_color_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_coverage_to_color_location_nv": "_BOOL, hl_vk_cmd_set_coverage_to_color_location_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_bias_2_ext": "_BOOL, hl_vk_cmd_set_depth_bias_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_depth_clamp_enable_ext": "_BOOL, hl_vk_cmd_set_depth_clamp_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_clamp_range_ext": "_BOOL, hl_vk_cmd_set_depth_clamp_range_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_depth_clip_enable_ext": "_BOOL, hl_vk_cmd_set_depth_clip_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_clip_negative_one_to_one_ext": "_BOOL, hl_vk_cmd_set_depth_clip_negative_one_to_one_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_descriptor_buffer_offsets_ext": "_BOOL, hl_vk_cmd_set_descriptor_buffer_offsets_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_set_discard_rectangle_ext": "_BOOL, hl_vk_cmd_set_discard_rectangle_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_discard_rectangle_enable_ext": "_BOOL, hl_vk_cmd_set_discard_rectangle_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_discard_rectangle_mode_ext": "_BOOL, hl_vk_cmd_set_discard_rectangle_mode_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_exclusive_scissor_enable_nv": "_BOOL, hl_vk_cmd_set_exclusive_scissor_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_exclusive_scissor_nv": "_BOOL, hl_vk_cmd_set_exclusive_scissor_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_extra_primitive_overestimation_size_ext": "_BOOL, hl_vk_cmd_set_extra_primitive_overestimation_size_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_fragment_shading_rate_enum_nv": "_BOOL, hl_vk_cmd_set_fragment_shading_rate_enum_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_fragment_shading_rate_khr": "_BOOL, hl_vk_cmd_set_fragment_shading_rate_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32",
+  "lime_vk_cmd_set_line_rasterization_mode_ext": "_BOOL, hl_vk_cmd_set_line_rasterization_mode_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_line_stipple_enable_ext": "_BOOL, hl_vk_cmd_set_line_stipple_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_logic_op_ext": "_BOOL, hl_vk_cmd_set_logic_op_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_logic_op_enable_ext": "_BOOL, hl_vk_cmd_set_logic_op_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_patch_control_points_ext": "_BOOL, hl_vk_cmd_set_patch_control_points_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_polygon_mode_ext": "_BOOL, hl_vk_cmd_set_polygon_mode_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_primitive_restart_index_ext": "_BOOL, hl_vk_cmd_set_primitive_restart_index_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_provoking_vertex_mode_ext": "_BOOL, hl_vk_cmd_set_provoking_vertex_mode_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_rasterization_samples_ext": "_BOOL, hl_vk_cmd_set_rasterization_samples_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_rasterization_stream_ext": "_BOOL, hl_vk_cmd_set_rasterization_stream_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_ray_tracing_pipeline_stack_size_khr": "_BOOL, hl_vk_cmd_set_ray_tracing_pipeline_stack_size_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_representative_fragment_test_enable_nv": "_BOOL, hl_vk_cmd_set_representative_fragment_test_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_sample_locations_enable_ext": "_BOOL, hl_vk_cmd_set_sample_locations_enable_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_sample_mask_ext": "_BOOL, hl_vk_cmd_set_sample_mask_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_shading_rate_image_enable_nv": "_BOOL, hl_vk_cmd_set_shading_rate_image_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_tessellation_domain_origin_ext": "_BOOL, hl_vk_cmd_set_tessellation_domain_origin_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_vertex_input_ext": "_BOOL, hl_vk_cmd_set_vertex_input_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _ARR",
+  "lime_vk_cmd_set_viewport_swizzle_nv": "_BOOL, hl_vk_cmd_set_viewport_swizzle_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_viewport_w_scaling_enable_nv": "_BOOL, hl_vk_cmd_set_viewport_w_scaling_enable_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_viewport_w_scaling_nv": "_BOOL, hl_vk_cmd_set_viewport_w_scaling_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_trace_rays_indirect_2_khr": "_BOOL, hl_vk_cmd_trace_rays_indirect_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_trace_rays_indirect_khr": "_BOOL, hl_vk_cmd_trace_rays_indirect_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _I32 _I32",
+  "lime_vk_cmd_trace_rays_khr": "_BOOL, hl_vk_cmd_trace_rays_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _ARR _I32 _I32 _I32",
+  "lime_vk_cmd_update_pipeline_indirect_buffer_nv": "_BOOL, hl_vk_cmd_update_pipeline_indirect_buffer_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_acceleration_structures_properties_khr": "_BOOL, hl_vk_cmd_write_acceleration_structures_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_acceleration_structures_properties_nv": "_BOOL, hl_vk_cmd_write_acceleration_structures_properties_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_buffer_marker_2_amd": "_BOOL, hl_vk_cmd_write_buffer_marker_2_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_buffer_marker_amd": "_BOOL, hl_vk_cmd_write_buffer_marker_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_write_marker_to_memory_amd": "_BOOL, hl_vk_cmd_write_marker_to_memory_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_write_micromaps_properties_ext": "_BOOL, hl_vk_cmd_write_micromaps_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _I32 _I32 _I32 _I32",
+  "lime_vk_compile_deferred_nv": "_BOOL, hl_vk_compile_deferred_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_copy_acceleration_structure_khr": "_BOOL, hl_vk_copy_acceleration_structure_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_copy_micromap_ext": "_BOOL, hl_vk_copy_micromap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_acceleration_structure_2_khr": "_ARR, hl_vk_create_acceleration_structure_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_acceleration_structure_khr": "_ARR, hl_vk_create_acceleration_structure_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_cu_function_nvx": "_ARR, hl_vk_create_cu_function_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_create_deferred_operation_khr": "_ARR, hl_vk_create_deferred_operation_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_create_display_mode_khr": "_ARR, hl_vk_create_display_mode_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_display_plane_surface_khr": "_ARR, hl_vk_create_display_plane_surface_khr, _TCFFIPOINTER _I32 _I32 _ARR",
+  "lime_vk_create_external_compute_queue_nv": "_ARR, hl_vk_create_external_compute_queue_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_gpa_session_amd": "_ARR, hl_vk_create_gpa_session_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_headless_surface_ext": "_ARR, hl_vk_create_headless_surface_ext, _TCFFIPOINTER _I32 _I32 _ARR",
+  "lime_vk_create_micromap_ext": "_ARR, hl_vk_create_micromap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_optical_flow_session_nv": "_ARR, hl_vk_create_optical_flow_session_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_video_session_parameters_khr": "_ARR, hl_vk_create_video_session_parameters_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_debug_marker_set_object_name_ext": "_BOOL, hl_vk_debug_marker_set_object_name_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_debug_report_message_ext": "_BOOL, hl_vk_debug_report_message_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _STRING _STRING",
+  "lime_vk_deferred_operation_join_khr": "_BOOL, hl_vk_deferred_operation_join_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_acceleration_structure_khr": "_BOOL, hl_vk_destroy_acceleration_structure_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_acceleration_structure_nv": "_BOOL, hl_vk_destroy_acceleration_structure_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_cu_function_nvx": "_BOOL, hl_vk_destroy_cu_function_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_cu_module_nvx": "_BOOL, hl_vk_destroy_cu_module_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_debug_report_callback_ext": "_BOOL, hl_vk_destroy_debug_report_callback_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_debug_utils_messenger_ext": "_BOOL, hl_vk_destroy_debug_utils_messenger_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_deferred_operation_khr": "_BOOL, hl_vk_destroy_deferred_operation_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_external_compute_queue_nv": "_BOOL, hl_vk_destroy_external_compute_queue_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_gpa_session_amd": "_BOOL, hl_vk_destroy_gpa_session_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_indirect_commands_layout_ext": "_BOOL, hl_vk_destroy_indirect_commands_layout_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_indirect_commands_layout_nv": "_BOOL, hl_vk_destroy_indirect_commands_layout_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_indirect_execution_set_ext": "_BOOL, hl_vk_destroy_indirect_execution_set_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_micromap_ext": "_BOOL, hl_vk_destroy_micromap_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_optical_flow_session_nv": "_BOOL, hl_vk_destroy_optical_flow_session_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_pipeline_binary_khr": "_BOOL, hl_vk_destroy_pipeline_binary_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_shader_ext": "_BOOL, hl_vk_destroy_shader_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_surface_khr": "_BOOL, hl_vk_destroy_surface_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_swapchain_khr": "_BOOL, hl_vk_destroy_swapchain_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_validation_cache_ext": "_BOOL, hl_vk_destroy_validation_cache_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_video_session_khr": "_BOOL, hl_vk_destroy_video_session_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_video_session_parameters_khr": "_BOOL, hl_vk_destroy_video_session_parameters_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_display_power_control_ext": "_BOOL, hl_vk_display_power_control_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_acceleration_structure_device_address_khr": "_DYN, hl_vk_get_acceleration_structure_device_address_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_acceleration_structure_memory_requirements_nv": "_ARR, hl_vk_get_acceleration_structure_memory_requirements_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_calibrated_timestamps_khr": "_ARR, hl_vk_get_calibrated_timestamps_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR",
+  "lime_vk_get_deferred_operation_max_concurrency_khr": "_ARR, hl_vk_get_deferred_operation_max_concurrency_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_deferred_operation_result_khr": "_BOOL, hl_vk_get_deferred_operation_result_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_descriptor_set_layout_binding_offset_ext": "_ARR, hl_vk_get_descriptor_set_layout_binding_offset_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_descriptor_set_layout_size_ext": "_ARR, hl_vk_get_descriptor_set_layout_size_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_combined_image_sampler_index_nvx": "_DYN, hl_vk_get_device_combined_image_sampler_index_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_group_present_capabilities_khr": "_ARR, hl_vk_get_device_group_present_capabilities_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_group_surface_present_modes_khr": "_ARR, hl_vk_get_device_group_surface_present_modes_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_display_mode_properties_2_khr": "_ARR, hl_vk_get_display_mode_properties_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_display_mode_properties_khr": "_ARR, hl_vk_get_display_mode_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_display_plane_capabilities_2_khr": "_ARR, hl_vk_get_display_plane_capabilities_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_display_plane_capabilities_khr": "_ARR, hl_vk_get_display_plane_capabilities_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_display_plane_supported_displays_khr": "_ARR, hl_vk_get_display_plane_supported_displays_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_drm_display_ext": "_ARR, hl_vk_get_drm_display_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_fence_fd_khr": "_ARR, hl_vk_get_fence_fd_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_generated_commands_memory_requirements_ext": "_ARR, hl_vk_get_generated_commands_memory_requirements_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_generated_commands_memory_requirements_nv": "_ARR, hl_vk_get_generated_commands_memory_requirements_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_gpa_device_clock_info_amd": "_ARR, hl_vk_get_gpa_device_clock_info_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_gpa_session_status_amd": "_BOOL, hl_vk_get_gpa_session_status_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_drm_format_modifier_properties_ext": "_ARR, hl_vk_get_image_drm_format_modifier_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_view_address_nvx": "_ARR, hl_vk_get_image_view_address_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_view_handle_64_nvx": "_DYN, hl_vk_get_image_view_handle_64_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_image_view_handle_nvx": "_ARR, hl_vk_get_image_view_handle_nvx, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_memory_fd_khr": "_ARR, hl_vk_get_memory_fd_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_memory_fd_properties_khr": "_ARR, hl_vk_get_memory_fd_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_partitioned_acceleration_structures_build_sizes_nv": "_ARR, hl_vk_get_partitioned_acceleration_structures_build_sizes_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_calibrateable_time_domains_khr": "_ARR, hl_vk_get_physical_device_calibrateable_time_domains_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv": "_ARR, hl_vk_get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_khr": "_ARR, hl_vk_get_physical_device_cooperative_matrix_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_cooperative_matrix_properties_nv": "_ARR, hl_vk_get_physical_device_cooperative_matrix_properties_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_cooperative_vector_properties_nv": "_ARR, hl_vk_get_physical_device_cooperative_vector_properties_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_descriptor_size_ext": "_DYN, hl_vk_get_physical_device_descriptor_size_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_display_plane_properties_2_khr": "_ARR, hl_vk_get_physical_device_display_plane_properties_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_display_plane_properties_khr": "_ARR, hl_vk_get_physical_device_display_plane_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_external_image_format_properties_nv": "_ARR, hl_vk_get_physical_device_external_image_format_properties_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_fragment_shading_rates_khr": "_ARR, hl_vk_get_physical_device_fragment_shading_rates_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_multisample_properties_ext": "_ARR, hl_vk_get_physical_device_multisample_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_optical_flow_image_formats_nv": "_ARR, hl_vk_get_physical_device_optical_flow_image_formats_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_physical_device_present_rectangles_khr": "_ARR, hl_vk_get_physical_device_present_rectangles_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_supported_framebuffer_mixed_samples_combinations_nv": "_ARR, hl_vk_get_physical_device_supported_framebuffer_mixed_samples_combinations_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_surface_capabilities_2_ext": "_ARR, hl_vk_get_physical_device_surface_capabilities_2_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_surface_capabilities_2_khr": "_ARR, hl_vk_get_physical_device_surface_capabilities_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_surface_capabilities_khr": "_ARR, hl_vk_get_physical_device_surface_capabilities_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_surface_formats_2_khr": "_ARR, hl_vk_get_physical_device_surface_formats_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_physical_device_surface_formats_khr": "_ARR, hl_vk_get_physical_device_surface_formats_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_surface_present_modes_khr": "_ARR, hl_vk_get_physical_device_surface_present_modes_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_surface_support_khr": "_ARR, hl_vk_get_physical_device_surface_support_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_video_format_properties_khr": "_ARR, hl_vk_get_physical_device_video_format_properties_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_pipeline_indirect_device_address_nv": "_DYN, hl_vk_get_pipeline_indirect_device_address_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_pipeline_key_khr": "_ARR, hl_vk_get_pipeline_key_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_pipeline_properties_ext": "_ARR, hl_vk_get_pipeline_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_ray_tracing_shader_group_stack_size_khr": "_DYN, hl_vk_get_ray_tracing_shader_group_stack_size_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_semaphore_fd_khr": "_ARR, hl_vk_get_semaphore_fd_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_shader_module_identifier_ext": "_ARR, hl_vk_get_shader_module_identifier_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_sleep_status_legacy_nv": "_ARR, hl_vk_get_sleep_status_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_swapchain_counter_ext": "_ARR, hl_vk_get_swapchain_counter_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_swapchain_images_khr": "_ARR, hl_vk_get_swapchain_images_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_swapchain_status_khr": "_BOOL, hl_vk_get_swapchain_status_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_swapchain_timing_properties_ext": "_ARR, hl_vk_get_swapchain_timing_properties_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_video_session_memory_requirements_khr": "_ARR, hl_vk_get_video_session_memory_requirements_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_import_fence_fd_khr": "_BOOL, hl_vk_import_fence_fd_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_import_semaphore_fd_khr": "_BOOL, hl_vk_import_semaphore_fd_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_latency_sleep_legacy_nv": "_BOOL, hl_vk_latency_sleep_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_latency_sleep_nv": "_BOOL, hl_vk_latency_sleep_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_merge_validation_caches_ext": "_BOOL, hl_vk_merge_validation_caches_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_queue_begin_debug_utils_label_ext": "_BOOL, hl_vk_queue_begin_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_queue_end_debug_utils_label_ext": "_BOOL, hl_vk_queue_end_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_insert_debug_utils_label_ext": "_BOOL, hl_vk_queue_insert_debug_utils_label_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_queue_notify_out_of_band_legacy_nv": "_BOOL, hl_vk_queue_notify_out_of_band_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_notify_out_of_band_nv": "_BOOL, hl_vk_queue_notify_out_of_band_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_register_device_event_ext": "_ARR, hl_vk_register_device_event_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_register_display_event_ext": "_ARR, hl_vk_register_display_event_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_release_captured_pipeline_data_khr": "_BOOL, hl_vk_release_captured_pipeline_data_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_release_display_ext": "_BOOL, hl_vk_release_display_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_release_profiling_lock_khr": "_BOOL, hl_vk_release_profiling_lock_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_reset_gpa_session_amd": "_BOOL, hl_vk_reset_gpa_session_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_debug_utils_object_name_ext": "_BOOL, hl_vk_set_debug_utils_object_name_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR _STRING",
+  "lime_vk_set_device_memory_priority_ext": "_BOOL, hl_vk_set_device_memory_priority_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_gpa_device_clock_mode_amd": "_ARR, hl_vk_set_gpa_device_clock_mode_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_set_hdr_metadata_ext": "_BOOL, hl_vk_set_hdr_metadata_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_set_latency_marker_legacy_nv": "_BOOL, hl_vk_set_latency_marker_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_latency_marker_nv": "_BOOL, hl_vk_set_latency_marker_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_set_latency_sleep_mode_legacy_nv": "_BOOL, hl_vk_set_latency_sleep_mode_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_latency_sleep_mode_nv": "_BOOL, hl_vk_set_latency_sleep_mode_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_set_local_dimming_amd": "_BOOL, hl_vk_set_local_dimming_amd, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_swapchain_present_timing_queue_size_ext": "_BOOL, hl_vk_set_swapchain_present_timing_queue_size_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_shutdown_latency_device_legacy_nv": "_BOOL, hl_vk_shutdown_latency_device_legacy_nv, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_unregister_custom_border_color_ext": "_BOOL, hl_vk_unregister_custom_border_color_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_update_indirect_execution_set_pipeline_ext": "_BOOL, hl_vk_update_indirect_execution_set_pipeline_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_update_indirect_execution_set_shader_ext": "_BOOL, hl_vk_update_indirect_execution_set_shader_ext, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_update_video_session_parameters_khr": "_BOOL, hl_vk_update_video_session_parameters_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_wait_for_present_2_khr": "_BOOL, hl_vk_wait_for_present_2_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_wait_for_present_khr": "_BOOL, hl_vk_wait_for_present_khr, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_queue_submit_2": "_BOOL, hl_vk_queue_submit_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR _ARR _I32 _I32",
+  "lime_vk_cmd_set_event_2": "_BOOL, hl_vk_cmd_set_event_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_reset_event_2": "_BOOL, hl_vk_cmd_reset_event_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_wait_events_2": "_BOOL, hl_vk_cmd_wait_events_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_get_device_buffer_memory_requirements": "_DYN, hl_vk_get_device_buffer_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_device_image_memory_requirements": "_DYN, hl_vk_get_device_image_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_device_image_sparse_memory_requirements": "_ARR, hl_vk_get_device_image_sparse_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_buffer_2": "_BOOL, hl_vk_cmd_copy_buffer_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_image_2": "_BOOL, hl_vk_cmd_copy_image_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_buffer_to_image_2": "_BOOL, hl_vk_cmd_copy_buffer_to_image_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_copy_image_to_buffer_2": "_BOOL, hl_vk_cmd_copy_image_to_buffer_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_blit_image_2": "_BOOL, hl_vk_cmd_blit_image_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_resolve_image_2": "_BOOL, hl_vk_cmd_resolve_image_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_write_timestamp_2": "_BOOL, hl_vk_cmd_write_timestamp_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_tool_properties": "_ARR, hl_vk_get_physical_device_tool_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_bind_vertex_buffers_2": "_BOOL, hl_vk_cmd_bind_vertex_buffers_2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_create_private_data_slot": "_DYN, hl_vk_create_private_data_slot, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_private_data_slot": "_VOID, hl_vk_destroy_private_data_slot, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_private_data": "_BOOL, hl_vk_set_private_data, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_private_data": "_DYN, hl_vk_get_private_data, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_cull_mode": "_BOOL, hl_vk_cmd_set_cull_mode, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_front_face": "_BOOL, hl_vk_cmd_set_front_face, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_primitive_topology": "_BOOL, hl_vk_cmd_set_primitive_topology, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_test_enable": "_BOOL, hl_vk_cmd_set_depth_test_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_write_enable": "_BOOL, hl_vk_cmd_set_depth_write_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_compare_op": "_BOOL, hl_vk_cmd_set_depth_compare_op, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_bounds_test_enable": "_BOOL, hl_vk_cmd_set_depth_bounds_test_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_stencil_test_enable": "_BOOL, hl_vk_cmd_set_stencil_test_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_stencil_op": "_BOOL, hl_vk_cmd_set_stencil_op, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_rasterizer_discard_enable": "_BOOL, hl_vk_cmd_set_rasterizer_discard_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_depth_bias_enable": "_BOOL, hl_vk_cmd_set_depth_bias_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_primitive_restart_enable": "_BOOL, hl_vk_cmd_set_primitive_restart_enable, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_viewport_with_count": "_BOOL, hl_vk_cmd_set_viewport_with_count, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_set_scissor_with_count": "_BOOL, hl_vk_cmd_set_scissor_with_count, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_physical_device_features": "_DYN, hl_vk_get_physical_device_features, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_format_properties": "_DYN, hl_vk_get_physical_device_format_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_image_format_properties": "_DYN, hl_vk_get_physical_device_image_format_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_memory_properties": "_DYN, hl_vk_get_physical_device_memory_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_sparse_image_format_properties": "_ARR, hl_vk_get_physical_device_sparse_image_format_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_buffer_view": "_DYN, hl_vk_create_buffer_view, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_buffer_view": "_VOID, hl_vk_destroy_buffer_view, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_queue": "_DYN, hl_vk_get_device_queue, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_memory_commitment": "_DYN, hl_vk_get_device_memory_commitment, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_sparse_memory_requirements": "_ARR, hl_vk_get_image_sparse_memory_requirements, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_merge_pipeline_caches": "_BOOL, hl_vk_merge_pipeline_caches, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_render_area_granularity": "_DYN, hl_vk_get_render_area_granularity, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_set_event": "_BOOL, hl_vk_set_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_reset_event": "_BOOL, hl_vk_reset_event, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_enumerate_instance_extension_properties": "_ARR, hl_vk_enumerate_instance_extension_properties, _TCFFIPOINTER _STRING",
+  "lime_vk_enumerate_instance_layer_properties": "_ARR, hl_vk_enumerate_instance_layer_properties, _TCFFIPOINTER",
+  "lime_vk_enumerate_device_extension_properties": "_ARR, hl_vk_enumerate_device_extension_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _STRING",
+  "lime_vk_enumerate_device_layer_properties": "_ARR, hl_vk_enumerate_device_layer_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_enumerate_instance_version": "_DYN, hl_vk_enumerate_instance_version, _TCFFIPOINTER",
+  "lime_vk_get_physical_device_features2": "_ARR, hl_vk_get_physical_device_features2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_descriptor_indexing_properties": "_DYN, hl_vk_get_descriptor_indexing_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_vulkan12_properties": "_DYN, hl_vk_get_vulkan12_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_inline_uniform_block_properties": "_DYN, hl_vk_get_inline_uniform_block_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_subgroup_size_control_properties": "_DYN, hl_vk_get_subgroup_size_control_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_buffer_memory_requirements2": "_DYN, hl_vk_get_buffer_memory_requirements2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_memory_requirements2": "_DYN, hl_vk_get_image_memory_requirements2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_bind_buffer_memory2": "_BOOL, hl_vk_bind_buffer_memory2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_bind_image_memory2": "_BOOL, hl_vk_bind_image_memory2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_queue2": "_DYN, hl_vk_get_device_queue2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_descriptor_set_layout_support": "_DYN, hl_vk_get_descriptor_set_layout_support, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_get_buffer_device_address": "_DYN, hl_vk_get_buffer_device_address, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_buffer_opaque_capture_address": "_DYN, hl_vk_get_buffer_opaque_capture_address, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_device_memory_opaque_capture_address": "_DYN, hl_vk_get_device_memory_opaque_capture_address, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_draw_indirect_count": "_BOOL, hl_vk_cmd_draw_indirect_count, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_draw_indexed_indirect_count": "_BOOL, hl_vk_cmd_draw_indexed_indirect_count, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_trim_command_pool": "_VOID, hl_vk_trim_command_pool, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_render_pass2": "_DYN, hl_vk_create_render_pass2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_cmd_begin_render_pass2": "_BOOL, hl_vk_cmd_begin_render_pass2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_cmd_next_subpass2": "_BOOL, hl_vk_cmd_next_subpass2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_end_render_pass2": "_BOOL, hl_vk_cmd_end_render_pass2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_descriptor_update_template": "_DYN, hl_vk_create_descriptor_update_template, _TCFFIPOINTER _I32 _I32 _I32 _I32 _ARR",
+  "lime_vk_destroy_descriptor_update_template": "_VOID, hl_vk_destroy_descriptor_update_template, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_update_descriptor_set_with_template": "_BOOL, hl_vk_update_descriptor_set_with_template, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _TBYTES _I32 _I32",
+  "lime_vk_get_physical_device_external_buffer_properties": "_DYN, hl_vk_get_physical_device_external_buffer_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_external_fence_properties": "_DYN, hl_vk_get_physical_device_external_fence_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_external_semaphore_properties": "_DYN, hl_vk_get_physical_device_external_semaphore_properties, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_properties2": "_DYN, hl_vk_get_physical_device_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_format_properties2": "_DYN, hl_vk_get_physical_device_format_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_image_format_properties2": "_DYN, hl_vk_get_physical_device_image_format_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_memory_properties2": "_DYN, hl_vk_get_physical_device_memory_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_queue_family_properties2": "_ARR, hl_vk_get_physical_device_queue_family_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_sparse_image_format_properties2": "_ARR, hl_vk_get_physical_device_sparse_image_format_properties2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_sampler_ycbcr_conversion": "_DYN, hl_vk_create_sampler_ycbcr_conversion, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_destroy_sampler_ycbcr_conversion": "_VOID, hl_vk_destroy_sampler_ycbcr_conversion, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_enumerate_physical_device_groups": "_ARR, hl_vk_enumerate_physical_device_groups, _TCFFIPOINTER _I32 _I32",
+  "lime_vk_get_device_group_peer_memory_features": "_DYN, hl_vk_get_device_group_peer_memory_features, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_set_device_mask": "_BOOL, hl_vk_cmd_set_device_mask, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_cmd_dispatch_base": "_BOOL, hl_vk_cmd_dispatch_base, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_image_sparse_memory_requirements2": "_ARR, hl_vk_get_image_sparse_memory_requirements2, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_surface_capabilities": "_DYN, hl_vk_get_physical_device_surface_capabilities, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_surface_formats": "_ARR, hl_vk_get_physical_device_surface_formats, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_get_physical_device_surface_present_modes": "_ARR, hl_vk_get_physical_device_surface_present_modes, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32",
+  "lime_vk_create_device_with_features": "_DYN, hl_vk_create_device_with_features, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _ARR _ARR",
+  "lime_vk_allocate_memory_ex": "_DYN, hl_vk_allocate_memory_ex, _TCFFIPOINTER _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32 _I32"
+ }
+}

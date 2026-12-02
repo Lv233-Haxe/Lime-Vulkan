@@ -163,6 +163,10 @@ class NativeApplication
 		#elseif lime_cffi
 		var result = NativeCFFI.lime_application_exec(handle);
 
+		#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+		lime.graphics.render.GLRenderThread.shutdown();
+		#end
+
 		#if (!webassembly && !ios && !nodejs)
 		parent.onExit.dispatch(result);
 		#end
@@ -176,6 +180,11 @@ class NativeApplication
 	public function exit():Void
 	{
 		AudioManager.shutdown();
+
+		#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+		lime.graphics.render.GLRenderThread.shutdown();
+		#end
+
 		#if (!macro && lime_cffi)
 		NativeCFFI.lime_application_quit(handle);
 		#end
@@ -198,9 +207,28 @@ class NativeApplication
 		#end
 	}
 
+	// TPS/FPS split: decouple the logic (UPDATE) tick from the render tick.
+	// rate <= 0 glues the logic tick back onto the render tick (legacy behavior).
+	public function configureLogicRate(rate:Float):Void
+	{
+		#if (!macro && lime_cffi)
+		NativeCFFI.lime_application_set_logic_rate(handle, rate);
+		#end
+	}
+
 	public function setVSyncMode(mode:VSyncMode):Void
 	{
 		#if (!macro && lime_cffi)
+		// With the render thread owning the GL context, the swap interval has
+		// to be changed on that thread.
+		#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+		if (lime.graphics.render.GLRenderThread.active)
+		{
+			lime.graphics.render.GLRenderThread.current.invokeSetVSync(__convertVSyncMode(mode), handle);
+			return;
+		}
+		#end
+
 		NativeCFFI.lime_application_set_vsync_mode(handle, __convertVSyncMode(mode));
 		#end
 	}
@@ -472,12 +500,34 @@ class NativeApplication
 					#end
 					if (window.context != null)
 					{
-						window.__backend.render();
-						window.onRender.dispatch(window.context);
+						// Render thread (lime.graphics.render.GLRenderThread): once the
+						// thread is started the GL context is no longer current here, so
+						// this frame is recorded instead and the thread flips buffers.
+						// A canceled render is still submitted, just without the flip -
+						// the same commands-without-present behavior as the path below.
+						var viaRenderThread:Bool = false;
 
-						if (!window.onRender.canceled)
+						#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+						viaRenderThread = lime.graphics.render.GLRenderThread.drives(window);
+						#end
+
+						if (viaRenderThread)
 						{
-							window.__backend.contextFlip();
+							#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+							lime.graphics.render.GLRenderThread.beginFrame();
+							window.onRender.dispatch(window.context);
+							lime.graphics.render.GLRenderThread.submitFrame(!window.onRender.canceled);
+							#end
+						}
+						else
+						{
+							window.__backend.render();
+							window.onRender.dispatch(window.context);
+
+							if (!window.onRender.canceled)
+							{
+								window.__backend.contextFlip();
+							}
 						}
 					}
 

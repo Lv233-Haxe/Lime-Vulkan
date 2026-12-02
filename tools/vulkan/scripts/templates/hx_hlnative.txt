@@ -1,0 +1,25 @@
+	@:hlNative("lime", "hl_vk_cmd_bind_index_buffer_2") private static function lime_vk_cmd_bind_index_buffer_2(handle:CFFIPointer, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, commandBufferHigh:Int, commandBufferLow:Int, bufferHigh:Int, bufferLow:Int, offsetHigh:Int, offsetLow:Int, sizeHigh:Int, sizeLow:Int, indexType:Int):Bool
+	{
+		return false;
+	}
+
+	@:hlNative("lime", "hl_vk_cmd_set_line_stipple") private static function lime_vk_cmd_set_line_stipple(handle:CFFIPointer, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, commandBufferHigh:Int, commandBufferLow:Int, lineStippleFactor:Int, lineStipplePattern:Int):Bool
+	{
+		return false;
+	}
+
+	@:hlNative("lime", "hl_vk_get_image_subresource_layout_2") private static function lime_vk_get_image_subresource_layout_2(handle:CFFIPointer, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, imageHigh:Int, imageLow:Int, pSubresource:hl.NativeArray<Dynamic>):hl.NativeArray<Dynamic>
+	{
+		return null;
+	}
+
+	@:hlNative("lime", "hl_vk_transition_image_layout") private static function lime_vk_transition_image_layout(handle:CFFIPointer, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, transitionCountIn:Int, pTransitions:hl.NativeArray<Dynamic>):Bool
+	{
+		return false;
+	}
+
+	@:hlNative("lime", "hl_vk_unmap_memory_2") private static function lime_vk_unmap_memory_2(handle:CFFIPointer, instanceHigh:Int, instanceLow:Int, deviceHigh:Int, deviceLow:Int, pMemoryUnmapInfo:hl.NativeArray<Dynamic>):Bool
+	{
+		return false;
+	}
+

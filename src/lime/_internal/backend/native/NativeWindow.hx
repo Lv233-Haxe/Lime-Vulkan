@@ -74,6 +74,18 @@ class NativeWindow
 		var title = Reflect.hasField(attributes, "title") ? attributes.title : "Lime Application";
 		var flags = 0;
 		var transparent = Reflect.hasField(attributes, "transparent") && attributes.transparent;
+		// Startup override (windowTransparent.txt): transparency is a window-creation-
+		// time decision, so the preference must be read here, before the window exists.
+		// "off" creates an opaque window (DWM skips per-frame alpha compositing, which
+		// was measured as the ~2.5ms swap floor); a missing file keeps the Project.xml
+		// value. Deliberately process-constant, not a runtime frost mirror (20d).
+		#if (cpp || hl)
+		if (transparent && !lime.system.WindowTransparencyPreference.enabled)
+		{
+			transparent = false;
+			Reflect.setField(attributes, "transparent", false);
+		}
+		#end
 		if (!Reflect.hasField(contextAttributes, "antialiasing")) contextAttributes.antialiasing = 0;
 		if (transparent) contextAttributes.background = null;
 		else if (!Reflect.hasField(contextAttributes, "background")) contextAttributes.background = 0;
@@ -198,6 +210,19 @@ class NativeWindow
 		context.attributes = contextAttributes;
 		parent.context = context;
 
+		// Render thread (lime.graphics.render): swap the GL context object for a
+		// recorder while the window is being built, so every later consumer (openfl's
+		// Context3D caches context.webgl forever) records into the command stream
+		// instead of touching GL directly. The thread itself starts on the first
+		// RENDER event; until then the recorder forwards everything to the real
+		// context, which is still current here.
+		#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro)
+		if (contextType == "opengl")
+		{
+			lime.graphics.render.GLRenderThread.install(parent, context, handle);
+		}
+		#end
+
 		frameRate = resolvedFrameRate;
 		#end
 		// SDL 2 enables text input events by default, but we want them only
@@ -228,6 +253,12 @@ class NativeWindow
 			{
 				if (handle != null)
 				{
+					// Stop the render thread before the native window (and with it the
+					// GL context it owns) is destroyed.
+					#if (lime_cffi && (lime_opengl || lime_opengles) && (cpp || hl) && !macro && !lime_doc_gen)
+					lime.graphics.render.GLRenderThread.beforeWindowClose(handle);
+					#end
+
 					#if (!macro && lime_cffi)
 					if (__currentContextHandle == handle)
 					{
@@ -260,6 +291,18 @@ class NativeWindow
 			NativeCFFI.lime_window_context_unlock(handle);
 		}
 		NativeCFFI.lime_window_context_flip(handle);
+		#end
+	}
+
+	/** Releases the GL context from the calling thread (render-thread handoff). **/
+	public function contextRelease():Void
+	{
+		#if (!macro && lime_cffi)
+		if (handle != null)
+		{
+			NativeCFFI.lime_window_context_release(handle);
+		}
+		__currentContextHandle = null;
 		#end
 	}
 

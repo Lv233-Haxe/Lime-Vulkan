@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "generated_utc": "2026-11-04T10:52:36+00:00",
+  "note": "Objective facts only. define_state comes from whether LIME_* appears inside an XML comment; conditional if= clauses are not evaluated.",
+  "lib_count": 23,
+  "libs": [
+    {
+      "dir": "project/lib/cairo",
+      "file_count": 4925,
+      "files_xml": "project/lib/cairo-files.xml",
+      "related_defines": [
+        "LIME_CAIRO"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        10,
+        55,
+        84,
+        92,
+        427
+      ]
+    },
+    {
+      "dir": "project/lib/curl",
+      "file_count": 3613,
+      "files_xml": "project/lib/curl-files.xml",
+      "related_defines": [
+        "LIME_CURL"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        11,
+        101,
+        104,
+        428,
+        479
+      ]
+    },
+    {
+      "dir": "project/lib/custom",
+      "file_count": 37,
+      "files_xml": null,
+      "related_defines": [],
+      "define_state": "none",
+      "build_xml_lines": [
+        337,
+        338
+      ]
+    },
+    {
+      "dir": "project/lib/efsw",
+      "file_count": 109,
+      "files_xml": "project/lib/efsw-files.xml",
+      "related_defines": [
+        "LIME_EFSW"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        12,
+        111,
+        114,
+        429
+      ]
+    },
+    {
+      "dir": "project/lib/freetype",
+      "file_count": 730,
+      "files_xml": "project/lib/freetype-files.xml",
+      "related_defines": [
+        "LIME_FREETYPE"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        15,
+        56,
+        129,
+        132,
+        138,
+        431
+      ]
+    },
+    {
+      "dir": "project/lib/harfbuzz",
+      "file_count": 3682,
+      "files_xml": "project/lib/harfbuzz-files.xml",
+      "related_defines": [
+        "LIME_HARFBUZZ"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        16,
+        57,
+        142,
+        145,
+        432,
+        481,
+        482,
+        483
+      ]
+    },
+    {
+      "dir": "project/lib/hashlink",
+      "file_count": 649,
+      "files_xml": null,
+      "related_defines": [
+        "LIME_HASHLINK"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        17,
+        18,
+        155,
+        157,
+        161,
+        455,
+        493,
+        494,
+        507,
+        508,
+        513,
+        539,
+        540,
+        620
+      ]
+    },
+    {
+      "dir": "project/lib/jpeg",
+      "file_count": 523,
+      "files_xml": "project/lib/jpeg-files.xml",
+      "related_defines": [
+        "LIME_JPEG"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        13,
+        167,
+        171,
+        433
+      ]
+    },
+    {
+      "dir": "project/lib/lzma",
+      "file_count": 16,
+      "files_xml": "project/lib/lzma-files.xml",
+      "related_defines": [
+        "LIME_LZMA"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        19,
+        177,
+        180,
+        434
+      ]
+    },
+    {
+      "dir": "project/lib/mbedtls",
+      "file_count": 1423,
+      "files_xml": "project/lib/mbedtls-files.xml",
+      "related_defines": [
+        "LIME_MBEDTLS"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        20,
+        58,
+        435
+      ]
+    },
+    {
+      "dir": "project/lib/mojoal",
+      "file_count": 13,
+      "files_xml": "project/lib/mojoal-files.xml",
+      "related_defines": [
+        "LIME_MOJOAL"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        29,
+        30,
+        31,
+        208,
+        209,
+        212,
+        213,
+        436
+      ]
+    },
+    {
+      "dir": "project/lib/neko",
+      "file_count": 190,
+      "files_xml": "project/lib/neko-files.xml",
+      "related_defines": [
+        "LIME_NEKO"
+      ],
+      "define_state": "commented_out",
+      "build_xml_lines": [
+        21,
+        186,
+        189,
+        437,
+        504,
+        505,
+        536,
+        537
+      ]
+    },
+    {
+      "dir": "project/lib/ogg",
+      "file_count": 123,
+      "files_xml": "project/lib/ogg-files.xml",
+      "related_defines": [
+        "LIME_OGG"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        22,
+        195,
+        200,
+        438
+      ]
+    },
+    {
+      "dir": "project/lib/openal",
+      "file_count": 244,
+      "files_xml": "project/lib/openal-files.xml",
+      "related_defines": [
+        "LIME_OPENAL",
+        "LIME_OPENALSOFT"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        25,
+        26,
+        29,
+        30,
+        31,
+        206,
+        208,
+        210,
+        211,
+        213,
+        214,
+        439
+      ]
+    },
+    {
+      "dir": "project/lib/pixman",
+      "file_count": 200,
+      "files_xml": "project/lib/pixman-files.xml",
+      "related_defines": [
+        "LIME_PIXMAN"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        33,
+        440
+      ]
+    },
+    {
+      "dir": "project/lib/png",
+      "file_count": 584,
+      "files_xml": "project/lib/png-files.xml",
+      "related_defines": [
+        "LIME_PNG"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        34,
+        59,
+        229,
+        234,
+        441
+      ]
+    },
+    {
+      "dir": "project/lib/sdl",
+      "file_count": 1446,
+      "files_xml": "project/lib/sdl-files.xml",
+      "related_defines": [
+        "LIME_SDL",
+        "LIME_SDL3",
+        "LIME_SDL_DIALOGS"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        35,
+        36,
+        41,
+        42,
+        60,
+        240,
+        272,
+        273,
+        291,
+        295,
+        442
+      ]
+    },
+    {
+      "dir": "project/lib/sdl_sound",
+      "file_count": 100,
+      "files_xml": "project/lib/sdl_sound-files.xml",
+      "related_defines": [],
+      "define_state": "none",
+      "build_xml_lines": []
+    },
+    {
+      "dir": "project/lib/tinyfiledialogs",
+      "file_count": 28,
+      "files_xml": "project/lib/tinyfiledialogs-files.xml",
+      "related_defines": [
+        "LIME_TINYFILEDIALOGS"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        42,
+        43,
+        301,
+        304,
+        443
+      ]
+    },
+    {
+      "dir": "project/lib/vorbis",
+      "file_count": 417,
+      "files_xml": "project/lib/vorbis-files.xml",
+      "related_defines": [
+        "LIME_VORBIS"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        46,
+        310,
+        314,
+        444
+      ]
+    },
+    {
+      "dir": "project/lib/vpx",
+      "file_count": 1146,
+      "files_xml": "project/lib/vpx-files.xml",
+      "related_defines": [
+        "LIME_VPX"
+      ],
+      "define_state": "commented_out",
+      "build_xml_lines": [
+        47,
+        445
+      ]
+    },
+    {
+      "dir": "project/lib/webm",
+      "file_count": 894,
+      "files_xml": "project/lib/webm-files.xml",
+      "related_defines": [
+        "LIME_WEBM"
+      ],
+      "define_state": "commented_out",
+      "build_xml_lines": [
+        48,
+        446
+      ]
+    },
+    {
+      "dir": "project/lib/zlib",
+      "file_count": 257,
+      "files_xml": "project/lib/zlib-files.xml",
+      "related_defines": [
+        "LIME_ZLIB"
+      ],
+      "define_state": "active",
+      "build_xml_lines": [
+        49,
+        325,
+        328,
+        447
+      ]
+    }
+  ]
+}

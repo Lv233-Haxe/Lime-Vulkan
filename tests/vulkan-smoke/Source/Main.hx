@@ -36,6 +36,7 @@ import lime.graphics.vulkan.VKSemaphore;
 import lime.graphics.vulkan.VKShaderModule;
 import lime.graphics.vulkan.VKSurface;
 import lime.graphics.vulkan.VKSwapchain;
+import lime.graphics.vulkan.VKThreadedRecorder;
 import lime.graphics.vulkan.VKVertexAttribute;
 import lime.graphics.vulkan.VKVertexBinding;
 import lime.system.System;
@@ -87,6 +88,9 @@ class Main extends Application
 	private var colorView:VKImageView;
 	private var commandBuffer:VKCommandBuffer;
 	private var commandPool:VKCommandPool;
+	// Optional threaded recorder used for the grid draws when LIME_VK_THREADED_DRAW=1.
+	private var threadedRecorder:VKThreadedRecorder;
+	private var threadedDrawEnabled:Bool = false;
 	private var cubeDescriptorSet:VKDescriptorSet;
 	private var cubeDescriptorSetLayout:VKDescriptorSetLayout;
 	private var cubeFragmentShader:VKShaderModule;
@@ -165,6 +169,8 @@ class Main extends Application
 	public function new()
 	{
 		super();
+
+		threadedDrawEnabled = Sys.getEnv("LIME_VK_THREADED_DRAW") == "1";
 
 		var envSeconds = Sys.getEnv("LIME_VK_SMOKE_SECONDS");
 		if (envSeconds != null)
@@ -484,6 +490,12 @@ class Main extends Application
 		{
 			checksFailed = true;
 			trace("[vk] cloud checks reported problems (api " + apiMajor + "." + apiMinor + ")");
+		}
+
+		if (!ThreadedRecordingChecks.run(device, queueFamily))
+		{
+			checksFailed = true;
+			trace("[vk] threaded recording checks reported problems");
 		}
 	}
 
@@ -1277,13 +1289,52 @@ class Main extends Application
 
 		// 16 cubes, one shared dynamic-UBO descriptor set: each draw selects its
 		// own 256-byte slice via the bind-time dynamic offset.
-		for (i in 0...GRID_COUNT)
+		if (threadedDrawEnabled)
 		{
-			if (!commandBuffer.bindDescriptorSet(cubeDynPipelineLayout, cubeDynSet, 0, VK.PIPELINE_BIND_POINT_GRAPHICS, [i * GRID_SLICE])
-				|| !commandBuffer.drawIndexed(36))
+			// Split the grid across worker threads. Each worker owns its own pool
+			// and secondary command buffer and inherits the active render pass.
+			if (threadedRecorder == null)
 			{
-				fail("Failed to record grid cube draw " + i + ": " + VK.getLastError());
+				threadedRecorder = new VKThreadedRecorder(device, queueFamily, 2, VK.COMMAND_BUFFER_LEVEL_SECONDARY);
+			}
+			if (!threadedRecorder.isValid())
+			{
+				fail("Failed to create threaded recorder: " + VK.getLastError());
 				return false;
+			}
+			threadedRecorder.configure(renderPass, framebuffer, 0);
+			if (!threadedRecorder.reset())
+			{
+				fail("Failed to reset threaded recorder: " + VK.getLastError());
+				return false;
+			}
+
+			var recorded = threadedRecorder.record(function(worker:Int, cb:VKCommandBuffer)
+			{
+				var start = worker * (GRID_COUNT >> 1);
+				var end = worker == 1 ? GRID_COUNT : start + (GRID_COUNT >> 1);
+				for (i in start...end)
+				{
+					cb.bindDescriptorSet(cubeDynPipelineLayout, cubeDynSet, 0, VK.PIPELINE_BIND_POINT_GRAPHICS, [i * GRID_SLICE]);
+					cb.drawIndexed(36);
+				}
+			});
+			if (!recorded || !commandBuffer.executeCommands(threadedRecorder.commandBuffers))
+			{
+				fail("Failed threaded grid recording: " + VK.getLastError());
+				return false;
+			}
+		}
+		else
+		{
+			for (i in 0...GRID_COUNT)
+			{
+				if (!commandBuffer.bindDescriptorSet(cubeDynPipelineLayout, cubeDynSet, 0, VK.PIPELINE_BIND_POINT_GRAPHICS, [i * GRID_SLICE])
+					|| !commandBuffer.drawIndexed(36))
+				{
+					fail("Failed to record grid cube draw " + i + ": " + VK.getLastError());
+					return false;
+				}
 			}
 		}
 
@@ -1556,6 +1607,7 @@ class Main extends Application
 		if (offscreenRenderPass != null) offscreenRenderPass.dispose();
 		if (fence != null) fence.dispose();
 		disposeFrameSemaphores();
+		if (threadedRecorder != null) { threadedRecorder.dispose(); threadedRecorder = null; }
 		if (commandBuffer != null) commandBuffer.dispose();
 		if (commandPool != null) commandPool.dispose();
 		if (swapchain != null) swapchain.dispose();

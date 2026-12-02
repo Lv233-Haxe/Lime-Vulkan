@@ -1,0 +1,329 @@
+{
+ "feature": "VK_VERSION_1_3",
+ "total": 215,
+ "implemented": [
+  "vkAllocateCommandBuffers",
+  "vkAllocateDescriptorSets",
+  "vkAllocateMemory",
+  "vkBeginCommandBuffer",
+  "vkBindBufferMemory",
+  "vkBindBufferMemory2",
+  "vkBindImageMemory",
+  "vkBindImageMemory2",
+  "vkCmdBeginQuery",
+  "vkCmdBeginRenderPass",
+  "vkCmdBeginRenderPass2",
+  "vkCmdBeginRendering",
+  "vkCmdBindDescriptorSets",
+  "vkCmdBindIndexBuffer",
+  "vkCmdBindPipeline",
+  "vkCmdBindVertexBuffers",
+  "vkCmdBlitImage",
+  "vkCmdClearAttachments",
+  "vkCmdClearColorImage",
+  "vkCmdClearDepthStencilImage",
+  "vkCmdCopyBuffer",
+  "vkCmdCopyBufferToImage",
+  "vkCmdCopyImage",
+  "vkCmdCopyImageToBuffer",
+  "vkCmdCopyQueryPoolResults",
+  "vkCmdDispatch",
+  "vkCmdDispatchBase",
+  "vkCmdDispatchIndirect",
+  "vkCmdDraw",
+  "vkCmdDrawIndexed",
+  "vkCmdDrawIndexedIndirect",
+  "vkCmdDrawIndexedIndirectCount",
+  "vkCmdDrawIndirect",
+  "vkCmdDrawIndirectCount",
+  "vkCmdEndQuery",
+  "vkCmdEndRenderPass",
+  "vkCmdEndRenderPass2",
+  "vkCmdEndRendering",
+  "vkCmdExecuteCommands",
+  "vkCmdFillBuffer",
+  "vkCmdNextSubpass",
+  "vkCmdNextSubpass2",
+  "vkCmdPipelineBarrier",
+  "vkCmdPipelineBarrier2",
+  "vkCmdPushConstants",
+  "vkCmdResetEvent",
+  "vkCmdResetQueryPool",
+  "vkCmdResolveImage",
+  "vkCmdSetBlendConstants",
+  "vkCmdSetDepthBias",
+  "vkCmdSetDepthBounds",
+  "vkCmdSetDeviceMask",
+  "vkCmdSetEvent",
+  "vkCmdSetLineWidth",
+  "vkCmdSetScissor",
+  "vkCmdSetStencilCompareMask",
+  "vkCmdSetStencilReference",
+  "vkCmdSetStencilWriteMask",
+  "vkCmdSetViewport",
+  "vkCmdUpdateBuffer",
+  "vkCmdWaitEvents",
+  "vkCmdWriteTimestamp",
+  "vkCreateBuffer",
+  "vkCreateBufferView",
+  "vkCreateCommandPool",
+  "vkCreateComputePipelines",
+  "vkCreateDescriptorPool",
+  "vkCreateDescriptorSetLayout",
+  "vkCreateDescriptorUpdateTemplate",
+  "vkCreateDevice",
+  "vkCreateEvent",
+  "vkCreateFence",
+  "vkCreateFramebuffer",
+  "vkCreateGraphicsPipelines",
+  "vkCreateImage",
+  "vkCreateImageView",
+  "vkCreateInstance",
+  "vkCreatePipelineCache",
+  "vkCreatePipelineLayout",
+  "vkCreateQueryPool",
+  "vkCreateRenderPass",
+  "vkCreateRenderPass2",
+  "vkCreateSampler",
+  "vkCreateSamplerYcbcrConversion",
+  "vkCreateSemaphore",
+  "vkCreateShaderModule",
+  "vkDestroyBuffer",
+  "vkDestroyBufferView",
+  "vkDestroyCommandPool",
+  "vkDestroyDescriptorPool",
+  "vkDestroyDescriptorSetLayout",
+  "vkDestroyDescriptorUpdateTemplate",
+  "vkDestroyDevice",
+  "vkDestroyEvent",
+  "vkDestroyFence",
+  "vkDestroyFramebuffer",
+  "vkDestroyImage",
+  "vkDestroyImageView",
+  "vkDestroyInstance",
+  "vkDestroyPipeline",
+  "vkDestroyPipelineCache",
+  "vkDestroyPipelineLayout",
+  "vkDestroyQueryPool",
+  "vkDestroyRenderPass",
+  "vkDestroySampler",
+  "vkDestroySamplerYcbcrConversion",
+  "vkDestroySemaphore",
+  "vkDestroyShaderModule",
+  "vkDeviceWaitIdle",
+  "vkEndCommandBuffer",
+  "vkEnumerateDeviceExtensionProperties",
+  "vkEnumerateDeviceLayerProperties",
+  "vkEnumerateInstanceExtensionProperties",
+  "vkEnumerateInstanceLayerProperties",
+  "vkEnumerateInstanceVersion",
+  "vkEnumeratePhysicalDeviceGroups",
+  "vkFlushMappedMemoryRanges",
+  "vkFreeCommandBuffers",
+  "vkFreeDescriptorSets",
+  "vkFreeMemory",
+  "vkGetBufferDeviceAddress",
+  "vkGetBufferMemoryRequirements",
+  "vkGetBufferMemoryRequirements2",
+  "vkGetBufferOpaqueCaptureAddress",
+  "vkGetDescriptorSetLayoutSupport",
+  "vkGetDeviceGroupPeerMemoryFeatures",
+  "vkGetDeviceMemoryCommitment",
+  "vkGetDeviceMemoryOpaqueCaptureAddress",
+  "vkGetDeviceQueue",
+  "vkGetDeviceQueue2",
+  "vkGetEventStatus",
+  "vkGetFenceStatus",
+  "vkGetImageMemoryRequirements",
+  "vkGetImageMemoryRequirements2",
+  "vkGetImageSparseMemoryRequirements",
+  "vkGetImageSparseMemoryRequirements2",
+  "vkGetImageSubresourceLayout",
+  "vkGetPhysicalDeviceExternalBufferProperties",
+  "vkGetPhysicalDeviceExternalFenceProperties",
+  "vkGetPhysicalDeviceExternalSemaphoreProperties",
+  "vkGetPhysicalDeviceFeatures",
+  "vkGetPhysicalDeviceFeatures2",
+  "vkGetPhysicalDeviceFormatProperties",
+  "vkGetPhysicalDeviceFormatProperties2",
+  "vkGetPhysicalDeviceImageFormatProperties",
+  "vkGetPhysicalDeviceImageFormatProperties2",
+  "vkGetPhysicalDeviceMemoryProperties",
+  "vkGetPhysicalDeviceMemoryProperties2",
+  "vkGetPhysicalDeviceProperties2",
+  "vkGetPhysicalDeviceQueueFamilyProperties2",
+  "vkGetPhysicalDeviceSparseImageFormatProperties",
+  "vkGetPhysicalDeviceSparseImageFormatProperties2",
+  "vkGetPipelineCacheData",
+  "vkGetQueryPoolResults",
+  "vkGetRenderAreaGranularity",
+  "vkGetSemaphoreCounterValue",
+  "vkInvalidateMappedMemoryRanges",
+  "vkMapMemory",
+  "vkMergePipelineCaches",
+  "vkQueueBindSparse",
+  "vkQueueSubmit",
+  "vkQueueWaitIdle",
+  "vkResetCommandBuffer",
+  "vkResetCommandPool",
+  "vkResetDescriptorPool",
+  "vkResetEvent",
+  "vkResetFences",
+  "vkResetQueryPool",
+  "vkSetEvent",
+  "vkSignalSemaphore",
+  "vkTrimCommandPool",
+  "vkUnmapMemory",
+  "vkUpdateDescriptorSetWithTemplate",
+  "vkUpdateDescriptorSets",
+  "vkWaitForFences",
+  "vkWaitSemaphores"
+ ],
+ "folded": {
+  "vkEnumeratePhysicalDevices": "folded into lime_vk_get_physical_devices",
+  "vkGetPhysicalDeviceProperties": "surfaced as VKPhysicalDevice fields",
+  "vkGetPhysicalDeviceQueueFamilyProperties": "surfaced as VKPhysicalDevice.queueFamilies"
+ },
+ "missing": [
+  {
+   "cmd": "vkCmdBindVertexBuffers2",
+   "lime": "lime_vk_cmd_bind_vertex_buffers_2"
+  },
+  {
+   "cmd": "vkCmdBlitImage2",
+   "lime": "lime_vk_cmd_blit_image_2"
+  },
+  {
+   "cmd": "vkCmdCopyBuffer2",
+   "lime": "lime_vk_cmd_copy_buffer_2"
+  },
+  {
+   "cmd": "vkCmdCopyBufferToImage2",
+   "lime": "lime_vk_cmd_copy_buffer_to_image_2"
+  },
+  {
+   "cmd": "vkCmdCopyImage2",
+   "lime": "lime_vk_cmd_copy_image_2"
+  },
+  {
+   "cmd": "vkCmdCopyImageToBuffer2",
+   "lime": "lime_vk_cmd_copy_image_to_buffer_2"
+  },
+  {
+   "cmd": "vkCmdResetEvent2",
+   "lime": "lime_vk_cmd_reset_event_2"
+  },
+  {
+   "cmd": "vkCmdResolveImage2",
+   "lime": "lime_vk_cmd_resolve_image_2"
+  },
+  {
+   "cmd": "vkCmdSetCullMode",
+   "lime": "lime_vk_cmd_set_cull_mode"
+  },
+  {
+   "cmd": "vkCmdSetDepthBiasEnable",
+   "lime": "lime_vk_cmd_set_depth_bias_enable"
+  },
+  {
+   "cmd": "vkCmdSetDepthBoundsTestEnable",
+   "lime": "lime_vk_cmd_set_depth_bounds_test_enable"
+  },
+  {
+   "cmd": "vkCmdSetDepthCompareOp",
+   "lime": "lime_vk_cmd_set_depth_compare_op"
+  },
+  {
+   "cmd": "vkCmdSetDepthTestEnable",
+   "lime": "lime_vk_cmd_set_depth_test_enable"
+  },
+  {
+   "cmd": "vkCmdSetDepthWriteEnable",
+   "lime": "lime_vk_cmd_set_depth_write_enable"
+  },
+  {
+   "cmd": "vkCmdSetEvent2",
+   "lime": "lime_vk_cmd_set_event_2"
+  },
+  {
+   "cmd": "vkCmdSetFrontFace",
+   "lime": "lime_vk_cmd_set_front_face"
+  },
+  {
+   "cmd": "vkCmdSetPrimitiveRestartEnable",
+   "lime": "lime_vk_cmd_set_primitive_restart_enable"
+  },
+  {
+   "cmd": "vkCmdSetPrimitiveTopology",
+   "lime": "lime_vk_cmd_set_primitive_topology"
+  },
+  {
+   "cmd": "vkCmdSetRasterizerDiscardEnable",
+   "lime": "lime_vk_cmd_set_rasterizer_discard_enable"
+  },
+  {
+   "cmd": "vkCmdSetScissorWithCount",
+   "lime": "lime_vk_cmd_set_scissor_with_count"
+  },
+  {
+   "cmd": "vkCmdSetStencilOp",
+   "lime": "lime_vk_cmd_set_stencil_op"
+  },
+  {
+   "cmd": "vkCmdSetStencilTestEnable",
+   "lime": "lime_vk_cmd_set_stencil_test_enable"
+  },
+  {
+   "cmd": "vkCmdSetViewportWithCount",
+   "lime": "lime_vk_cmd_set_viewport_with_count"
+  },
+  {
+   "cmd": "vkCmdWaitEvents2",
+   "lime": "lime_vk_cmd_wait_events_2"
+  },
+  {
+   "cmd": "vkCmdWriteTimestamp2",
+   "lime": "lime_vk_cmd_write_timestamp_2"
+  },
+  {
+   "cmd": "vkCreatePrivateDataSlot",
+   "lime": "lime_vk_create_private_data_slot"
+  },
+  {
+   "cmd": "vkDestroyPrivateDataSlot",
+   "lime": "lime_vk_destroy_private_data_slot"
+  },
+  {
+   "cmd": "vkGetDeviceBufferMemoryRequirements",
+   "lime": "lime_vk_get_device_buffer_memory_requirements"
+  },
+  {
+   "cmd": "vkGetDeviceImageMemoryRequirements",
+   "lime": "lime_vk_get_device_image_memory_requirements"
+  },
+  {
+   "cmd": "vkGetDeviceImageSparseMemoryRequirements",
+   "lime": "lime_vk_get_device_image_sparse_memory_requirements"
+  },
+  {
+   "cmd": "vkGetPhysicalDeviceToolProperties",
+   "lime": "lime_vk_get_physical_device_tool_properties"
+  },
+  {
+   "cmd": "vkGetPrivateData",
+   "lime": "lime_vk_get_private_data"
+  },
+  {
+   "cmd": "vkQueueSubmit2",
+   "lime": "lime_vk_queue_submit_2"
+  },
+  {
+   "cmd": "vkSetPrivateData",
+   "lime": "lime_vk_set_private_data"
+  }
+ ],
+ "window_layer": [
+  "vkGetDeviceProcAddr",
+  "vkGetInstanceProcAddr"
+ ]
+}
