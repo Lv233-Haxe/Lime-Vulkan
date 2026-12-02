@@ -6,10 +6,11 @@ This project is a personal fork, created solely for hobby purposes.
 
 It supports numerous features unavailable in upstream Lime:
 
-* RenderThread
+* RenderThread(OpenGL + Vulkan)
 * Vulkan Core 1.4 with extension support (available on Android)
 * Glslang support (WINDOWS ONLY)
 * New SDL3 features
+* Streaming audio loading(OGG FILE)
 * Decoupled UpdateThread and DrawThread tick frequency
 * Further optimizations
 
