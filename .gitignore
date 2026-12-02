@@ -34,8 +34,6 @@ node_modules
 .vscode/
 tests/**/bin/
 
-# 本仓库为纯 Haxe 层发布，原生工程与本地环境不入库（2026-10-10 重新添加）
-/project/
+# 原生工程 project/（src / include / lib / Build.xml）随仓库发布，仅排除构建产物（project/obj 等）与本地环境（2026-12-02 更新）
 /.haxelib/
 /.workbuddy/
-/.gitmodules
