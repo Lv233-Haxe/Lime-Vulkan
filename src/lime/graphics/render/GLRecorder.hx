@@ -1552,36 +1552,11 @@ class GLRecorder extends NativeOpenGLRenderContext
 
 		if (object == null) return;
 
-		// Async in-stream delete with DEFERRED deregistration: the game thread does
-		// NOT call lime_gl_object_deregister here. The first async attempt did, and
-		// the C++ registry entry vanished while the render thread was still
-		// replaying queued frames whose bindTexture(id) then missed — frosted
-		// panels went translucent and some songs rendered black. Now the replayer
-		// deregisters by (type, id) at the moment it replays the delete command
-		// (lime_gl_object_deregister_by_id), so the entry lives exactly as long as
-		// any queued reference. Replay order == record order, so the GL delete
-		// still lands after every recorded use; the driver cannot hand the id out
-		// again until the delete executes, by which point the stream has passed it.
-		var c:GLCommandBuffer = __begin(__deleteCommand(op));
-		c.wInt(__id(object));
-	}
+		NativeCFFI.lime_gl_object_deregister(object);
 
-	private static inline function __deleteCommand(op:Int):Int
-	{
-		return switch (op)
-		{
-			case GLSyncOp.DELETE_BUFFER: GLCommand.DELETE_BUFFER_CMD;
-			case GLSyncOp.DELETE_FRAMEBUFFER: GLCommand.DELETE_FRAMEBUFFER_CMD;
-			case GLSyncOp.DELETE_PROGRAM: GLCommand.DELETE_PROGRAM_CMD;
-			case GLSyncOp.DELETE_QUERY: GLCommand.DELETE_QUERY_CMD;
-			case GLSyncOp.DELETE_RENDERBUFFER: GLCommand.DELETE_RENDERBUFFER_CMD;
-			case GLSyncOp.DELETE_SAMPLER: GLCommand.DELETE_SAMPLER_CMD;
-			case GLSyncOp.DELETE_SHADER: GLCommand.DELETE_SHADER_CMD;
-			case GLSyncOp.DELETE_SYNC: GLCommand.DELETE_SYNC_CMD;
-			case GLSyncOp.DELETE_TEXTURE: GLCommand.DELETE_TEXTURE_CMD;
-			case GLSyncOp.DELETE_TRANSFORM_FEEDBACK: GLCommand.DELETE_TRANSFORM_FEEDBACK_CMD;
-			default: GLCommand.DELETE_VERTEX_ARRAY_CMD;
-		}
+		var request:GLSyncRequest = __sync(op);
+		request.i0 = __id(object);
+		__run(request);
 	}
 
 	override public function deleteBuffer(buffer:GLBuffer):Void
@@ -2160,35 +2135,6 @@ class GLRecorder extends NativeOpenGLRenderContext
 
 	// ---------------------------------------------------------------------------
 	// uploads that carry a live client pointer
-	// (async stream-copy experiment reverted: the Haxe-side byte count has to
-	// match what the C++/GL unpacking reads exactly, and a mismatch corrupts the
-	// texture instead of failing loudly. Back to the sync round-trip, where the
-	// C++ side derives the size itself.)
-	// ---------------------------------------------------------------------------
-
-	/**
-		Exact byte count for the two format/type combinations openfl actually
-		uploads with (BGRA/RGBA + UNSIGNED_BYTE): 4 bytes per pixel, row-aligned
-		by construction (width * 4 is always a multiple of any GL alignment), so
-		the size is provably `width * height * 4` with no alignment variable.
-		Returns -1 for any other combination → caller falls back to the sync path.
-	**/
-	static function __exactTexBytes(width:Int, height:Int, format:Int, type:Int):Int
-	{
-		if (width <= 0 || height <= 0) return -1;
-		if (type != 0x1401) return -1; // UNSIGNED_BYTE only
-		if (format != 0x80E1 && format != 0x1908) return -1; // BGRA | RGBA only
-		return width * height * 4;
-	}
-
-	// ---------------------------------------------------------------------------
-	// payload texture uploads: the two openfl-used combinations (BGRA/RGBA +
-	// UNSIGNED_BYTE) are recorded into the stream with an exact-size arena copy —
-	// the game thread no longer blocks for the whole upload. Every other
-	// format/type combination stays on the synchronous round-trip (the C++ side
-	// derives its own unpacking size), so correctness never depends on the Haxe
-	// byte math. A null pointer (texImage2D storage allocation) is recorded as
-	// payload offset -1 and replayed as a null DataPointer.
 	// ---------------------------------------------------------------------------
 
 	override public function texImage2D(target:Int, level:Int, internalformat:Int, width:Int, height:Int, border:Int, format:Int, type:Int, data:DataPointer):Void
@@ -2199,37 +2145,21 @@ class GLRecorder extends NativeOpenGLRenderContext
 			return;
 		}
 
-		final exactBytes:Int = __exactTexBytes(width, height, format, type);
-		if (exactBytes < 0)
-		{
-			var request:GLSyncRequest = __sync(GLSyncOp.TEX_IMAGE_2D);
-			request.i0 = target;
-			request.i1 = level;
-			request.i2 = internalformat;
-			request.i3 = width;
-			request.i4 = height;
-			request.i5 = border;
-			request.i6 = format;
-			request.i7 = type;
-			request.p0 = data;
-			request.activeTexture = __activeTexture;
-			request.bindTextureTarget = target;
-			request.bindTextureId = __textureBinding(target);
-			request.unpackAlignment = __unpackAlignment;
-			__run(request);
-			return;
-		}
-
-		var c:GLCommandBuffer = __begin(GLCommand.TEX_IMAGE_2D_DATA);
-		c.wInt(target);
-		c.wInt(level);
-		c.wInt(internalformat);
-		c.wInt(width);
-		c.wInt(height);
-		c.wInt(border);
-		c.wInt(format);
-		c.wInt(type);
-		c.wInt(c.writeData(data, exactBytes));
+		var request:GLSyncRequest = __sync(GLSyncOp.TEX_IMAGE_2D);
+		request.i0 = target;
+		request.i1 = level;
+		request.i2 = internalformat;
+		request.i3 = width;
+		request.i4 = height;
+		request.i5 = border;
+		request.i6 = format;
+		request.i7 = type;
+		request.p0 = data;
+		request.activeTexture = __activeTexture;
+		request.bindTextureTarget = target;
+		request.bindTextureId = __textureBinding(target);
+		request.unpackAlignment = __unpackAlignment;
+		__run(request);
 	}
 
 	override public function texSubImage2D(target:Int, level:Int, xoffset:Int, yoffset:Int, width:Int, height:Int, format:Int, type:Int, pixels:DataPointer):Void
@@ -2240,37 +2170,21 @@ class GLRecorder extends NativeOpenGLRenderContext
 			return;
 		}
 
-		final exactBytes:Int = __exactTexBytes(width, height, format, type);
-		if (exactBytes < 0)
-		{
-			var request:GLSyncRequest = __sync(GLSyncOp.TEX_SUB_IMAGE_2D);
-			request.i0 = target;
-			request.i1 = level;
-			request.i2 = xoffset;
-			request.i3 = yoffset;
-			request.i4 = width;
-			request.i5 = height;
-			request.i6 = format;
-			request.i7 = type;
-			request.p0 = pixels;
-			request.activeTexture = __activeTexture;
-			request.bindTextureTarget = target;
-			request.bindTextureId = __textureBinding(target);
-			request.unpackAlignment = __unpackAlignment;
-			__run(request);
-			return;
-		}
-
-		var c:GLCommandBuffer = __begin(GLCommand.TEX_SUB_IMAGE_2D_DATA);
-		c.wInt(target);
-		c.wInt(level);
-		c.wInt(xoffset);
-		c.wInt(yoffset);
-		c.wInt(width);
-		c.wInt(height);
-		c.wInt(format);
-		c.wInt(type);
-		c.wInt(c.writeData(pixels, exactBytes));
+		var request:GLSyncRequest = __sync(GLSyncOp.TEX_SUB_IMAGE_2D);
+		request.i0 = target;
+		request.i1 = level;
+		request.i2 = xoffset;
+		request.i3 = yoffset;
+		request.i4 = width;
+		request.i5 = height;
+		request.i6 = format;
+		request.i7 = type;
+		request.p0 = pixels;
+		request.activeTexture = __activeTexture;
+		request.bindTextureTarget = target;
+		request.bindTextureId = __textureBinding(target);
+		request.unpackAlignment = __unpackAlignment;
+		__run(request);
 	}
 
 	override public function compressedTexImage2D(target:Int, level:Int, internalformat:Int, width:Int, height:Int, border:Int, imageSize:Int, data:DataPointer):Void

@@ -424,15 +424,12 @@ class GLRenderThread
 
 	private static function isOrderSensitive(op:Int):Bool
 	{
-		// NOTE: payload texture uploads are stream commands now (GLCommand.*_DATA).
-		// Deletes tried the stream too but were reverted: the game-thread-side
-		// deregister races with replay of queued frames (bindTexture miss → wrong
-		// textures); deletes must stay FIFO-ordered sync requests.
 		return switch (op)
 		{
 			case GLSyncOp.READ_PIXELS, GLSyncOp.GET_BUFFER_SUB_DATA, GLSyncOp.DRAW_BUFFERS,
-				GLSyncOp.FRAMEBUFFER_RENDERBUFFER, GLSyncOp.FRAMEBUFFER_TEXTURE_2D, GLSyncOp.RENDERBUFFER_STORAGE,
-				GLSyncOp.DELETE_BUFFER, GLSyncOp.DELETE_FRAMEBUFFER, GLSyncOp.DELETE_PROGRAM,
+				GLSyncOp.FRAMEBUFFER_RENDERBUFFER, GLSyncOp.FRAMEBUFFER_TEXTURE_2D, GLSyncOp.RENDERBUFFER_STORAGE:
+				true;
+			case GLSyncOp.DELETE_BUFFER, GLSyncOp.DELETE_FRAMEBUFFER, GLSyncOp.DELETE_PROGRAM,
 				GLSyncOp.DELETE_QUERY, GLSyncOp.DELETE_RENDERBUFFER, GLSyncOp.DELETE_SAMPLER,
 				GLSyncOp.DELETE_SHADER, GLSyncOp.DELETE_SYNC, GLSyncOp.DELETE_TEXTURE,
 				GLSyncOp.DELETE_TRANSFORM_FEEDBACK, GLSyncOp.DELETE_VERTEX_ARRAY:

@@ -119,27 +119,6 @@ enum abstract GLCommand(Int) from Int to Int
 	var UNIFORM_MATRIX_3X4FV:Int = 89; // (location, count, transpose, payload offset)
 	var UNIFORM_MATRIX_4X2FV:Int = 90; // (location, count, transpose, payload offset)
 	var UNIFORM_MATRIX_4X3FV:Int = 91; // (location, count, transpose, payload offset)
-
-	// --- payload texture uploads (arena copy; used to be synchronous requests
-	//     that blocked the game thread for the whole upload) ---
-	var TEX_IMAGE_2D_DATA:Int = 92; // (target, level, internalformat, width, height, border, format, type, payload offset)
-	var TEX_SUB_IMAGE_2D_DATA:Int = 93; // (target, level, xoffset, yoffset, width, height, format, type, payload offset)
-	var COMPRESSED_TEX_IMAGE_2D_DATA:Int = 94; // (target, level, internalformat, width, height, border, imageSize, payload offset)
-	var COMPRESSED_TEX_SUB_IMAGE_2D_DATA:Int = 95; // (target, level, xoffset, yoffset, width, height, format, imageSize, payload offset)
-
-	// --- object deletes (used to be FIFO sync requests that waited for the
-	//     whole queued backlog to replay before each delete) ---
-	var DELETE_BUFFER_CMD:Int = 96; // (id)
-	var DELETE_FRAMEBUFFER_CMD:Int = 97; // (id)
-	var DELETE_PROGRAM_CMD:Int = 98; // (id)
-	var DELETE_QUERY_CMD:Int = 99; // (id)
-	var DELETE_RENDERBUFFER_CMD:Int = 100; // (id)
-	var DELETE_SAMPLER_CMD:Int = 101; // (id)
-	var DELETE_SHADER_CMD:Int = 102; // (id)
-	var DELETE_SYNC_CMD:Int = 103; // (id)
-	var DELETE_TEXTURE_CMD:Int = 104; // (id)
-	var DELETE_TRANSFORM_FEEDBACK_CMD:Int = 105; // (id)
-	var DELETE_VERTEX_ARRAY_CMD:Int = 106; // (id)
 }
 
 /**

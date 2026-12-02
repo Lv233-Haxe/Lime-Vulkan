@@ -74,18 +74,6 @@ class NativeWindow
 		var title = Reflect.hasField(attributes, "title") ? attributes.title : "Lime Application";
 		var flags = 0;
 		var transparent = Reflect.hasField(attributes, "transparent") && attributes.transparent;
-		// Startup override (windowTransparent.txt): transparency is a window-creation-
-		// time decision, so the preference must be read here, before the window exists.
-		// "off" creates an opaque window (DWM skips per-frame alpha compositing, which
-		// was measured as the ~2.5ms swap floor); a missing file keeps the Project.xml
-		// value. Deliberately process-constant, not a runtime frost mirror (20d).
-		#if (cpp || hl)
-		if (transparent && !lime.system.WindowTransparencyPreference.enabled)
-		{
-			transparent = false;
-			Reflect.setField(attributes, "transparent", false);
-		}
-		#end
 		if (!Reflect.hasField(contextAttributes, "antialiasing")) contextAttributes.antialiasing = 0;
 		if (transparent) contextAttributes.background = null;
 		else if (!Reflect.hasField(contextAttributes, "background")) contextAttributes.background = 0;

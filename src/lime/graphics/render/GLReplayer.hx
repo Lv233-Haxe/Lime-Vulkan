@@ -478,131 +478,14 @@ class GLReplayer
 					var size:Int = buffer.rInt();
 					var offset:Int = buffer.rInt();
 					var usage:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset; // -1 = null source
-					NativeCFFI.lime_gl_buffer_data(target, size, ptr, usage);
+					NativeCFFI.lime_gl_buffer_data(target, size, base + offset, usage);
 
 				case GLCommand.BUFFER_SUB_DATA:
 					var target:Int = buffer.rInt();
 					var dstByteOffset:Int = buffer.rInt();
 					var size:Int = buffer.rInt();
 					var offset:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset; // -1 = null source
-					NativeCFFI.lime_gl_buffer_sub_data(target, dstByteOffset, size, ptr);
-
-				// payload texture uploads (formerly synchronous requests): replay in
-				// stream order, so the unit/binding/alignment state is exactly what
-				// the recorder had at record time - no shadow restore needed here.
-				// offset -1 = the record-time pointer was null (texImage2D storage
-				// allocation), replay with a null DataPointer to keep the semantics.
-				case GLCommand.TEX_IMAGE_2D_DATA:
-					var target:Int = buffer.rInt();
-					var level:Int = buffer.rInt();
-					var internalformat:Int = buffer.rInt();
-					var width:Int = buffer.rInt();
-					var height:Int = buffer.rInt();
-					var border:Int = buffer.rInt();
-					var format:Int = buffer.rInt();
-					var type:Int = buffer.rInt();
-					var offset:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset;
-					NativeCFFI.lime_gl_tex_image_2d(target, level, internalformat, width, height, border, format, type, ptr);
-
-				case GLCommand.TEX_SUB_IMAGE_2D_DATA:
-					var target:Int = buffer.rInt();
-					var level:Int = buffer.rInt();
-					var xoffset:Int = buffer.rInt();
-					var yoffset:Int = buffer.rInt();
-					var width:Int = buffer.rInt();
-					var height:Int = buffer.rInt();
-					var format:Int = buffer.rInt();
-					var type:Int = buffer.rInt();
-					var offset:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset;
-					NativeCFFI.lime_gl_tex_sub_image_2d(target, level, xoffset, yoffset, width, height, format, type, ptr);
-
-				case GLCommand.COMPRESSED_TEX_IMAGE_2D_DATA:
-					var target:Int = buffer.rInt();
-					var level:Int = buffer.rInt();
-					var internalformat:Int = buffer.rInt();
-					var width:Int = buffer.rInt();
-					var height:Int = buffer.rInt();
-					var border:Int = buffer.rInt();
-					var imageSize:Int = buffer.rInt();
-					var offset:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset;
-					NativeCFFI.lime_gl_compressed_tex_image_2d(target, level, internalformat, width, height, border, imageSize, ptr);
-
-				case GLCommand.COMPRESSED_TEX_SUB_IMAGE_2D_DATA:
-					var target:Int = buffer.rInt();
-					var level:Int = buffer.rInt();
-					var xoffset:Int = buffer.rInt();
-					var yoffset:Int = buffer.rInt();
-					var width:Int = buffer.rInt();
-					var height:Int = buffer.rInt();
-					var format:Int = buffer.rInt();
-					var imageSize:Int = buffer.rInt();
-					var offset:Int = buffer.rInt();
-					var ptr:DataPointer = offset < 0 ? cast 0 : base + offset;
-					NativeCFFI.lime_gl_compressed_tex_sub_image_2d(target, level, xoffset, yoffset, width, height, format, imageSize, ptr);
-
-				// async in-stream deletes: the C++ registry entry is removed HERE
-				// (replay time) via deregister_by_id — the recorder no longer
-				// deregisters eagerly, so queued frames that still reference the id
-				// resolve it correctly. Each opcode knows its GLObjectType.
-				case GLCommand.DELETE_BUFFER_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.BUFFER, id);
-					NativeCFFI.lime_gl_delete_buffer(id);
-
-				case GLCommand.DELETE_FRAMEBUFFER_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.FRAMEBUFFER, id);
-					NativeCFFI.lime_gl_delete_framebuffer(id);
-
-				case GLCommand.DELETE_PROGRAM_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.PROGRAM, id);
-					NativeCFFI.lime_gl_delete_program(id);
-
-				case GLCommand.DELETE_QUERY_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.QUERY, id);
-					NativeCFFI.lime_gl_delete_query(id);
-
-				case GLCommand.DELETE_RENDERBUFFER_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.RENDERBUFFER, id);
-					NativeCFFI.lime_gl_delete_renderbuffer(id);
-
-				case GLCommand.DELETE_SAMPLER_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SAMPLER, id);
-					NativeCFFI.lime_gl_delete_sampler(id);
-
-				case GLCommand.DELETE_SHADER_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SHADER, id);
-					NativeCFFI.lime_gl_delete_shader(id);
-
-				case GLCommand.DELETE_SYNC_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SYNC, id);
-					NativeCFFI.lime_gl_delete_sync(id);
-
-				case GLCommand.DELETE_TEXTURE_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.TEXTURE, id);
-					NativeCFFI.lime_gl_delete_texture(id);
-
-				case GLCommand.DELETE_TRANSFORM_FEEDBACK_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.TRANSFORM_FEEDBACK, id);
-					NativeCFFI.lime_gl_delete_transform_feedback(id);
-
-				case GLCommand.DELETE_VERTEX_ARRAY_CMD:
-					var id:Int = buffer.rInt();
-					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.VERTEX_ARRAY_OBJECT, id);
-					NativeCFFI.lime_gl_delete_vertex_array(id);
+					NativeCFFI.lime_gl_buffer_sub_data(target, dstByteOffset, size, base + offset);
 
 				case GLCommand.UNIFORM_1F:
 					var location:Int = buffer.rInt();
