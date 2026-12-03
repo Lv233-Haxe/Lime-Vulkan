@@ -487,6 +487,66 @@ class GLReplayer
 					var offset:Int = buffer.rInt();
 					NativeCFFI.lime_gl_buffer_sub_data(target, dstByteOffset, size, base + offset);
 
+				// async in-stream deletes: the C++ registry entry is removed HERE
+				// (replay time) via deregister_by_id, right before the GL delete.
+				// The recorder pins the GLObject wrapper in GLFrame.retained until
+				// this frame has been replayed, so the GC finalizer cannot delete
+				// the GL name while earlier queued frames still reference it.
+				case GLCommand.DELETE_BUFFER_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.BUFFER, id);
+					NativeCFFI.lime_gl_delete_buffer(id);
+
+				case GLCommand.DELETE_FRAMEBUFFER_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.FRAMEBUFFER, id);
+					NativeCFFI.lime_gl_delete_framebuffer(id);
+
+				case GLCommand.DELETE_PROGRAM_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.PROGRAM, id);
+					NativeCFFI.lime_gl_delete_program(id);
+
+				case GLCommand.DELETE_QUERY_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.QUERY, id);
+					NativeCFFI.lime_gl_delete_query(id);
+
+				case GLCommand.DELETE_RENDERBUFFER_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.RENDERBUFFER, id);
+					NativeCFFI.lime_gl_delete_renderbuffer(id);
+
+				case GLCommand.DELETE_SAMPLER_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SAMPLER, id);
+					NativeCFFI.lime_gl_delete_sampler(id);
+
+				case GLCommand.DELETE_SHADER_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SHADER, id);
+					NativeCFFI.lime_gl_delete_shader(id);
+
+				case GLCommand.DELETE_SYNC_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.SYNC, id);
+					NativeCFFI.lime_gl_delete_sync(id);
+
+				case GLCommand.DELETE_TEXTURE_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.TEXTURE, id);
+					NativeCFFI.lime_gl_delete_texture(id);
+
+				case GLCommand.DELETE_TRANSFORM_FEEDBACK_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.TRANSFORM_FEEDBACK, id);
+					NativeCFFI.lime_gl_delete_transform_feedback(id);
+
+				case GLCommand.DELETE_VERTEX_ARRAY_CMD:
+					var id:Int = buffer.rInt();
+					NativeCFFI.lime_gl_object_deregister_by_id(GLObjectType.VERTEX_ARRAY_OBJECT, id);
+					NativeCFFI.lime_gl_delete_vertex_array(id);
+
 				case GLCommand.UNIFORM_1F:
 					var location:Int = buffer.rInt();
 					var v0:Float = buffer.rFloat();

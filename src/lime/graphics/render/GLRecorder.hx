@@ -1552,11 +1552,41 @@ class GLRecorder extends NativeOpenGLRenderContext
 
 		if (object == null) return;
 
-		NativeCFFI.lime_gl_object_deregister(object);
+		// Async in-stream delete with deferred deregistration: the game thread does
+		// NOT call lime_gl_object_deregister here. The replayer removes the C++ entry
+		// via lime_gl_object_deregister_by_id right before glDelete*, i.e. at replay
+		// time, so the entry survives as long as any queued frame can still reference
+		// the id.
+		//
+		// The wrapper itself must stay reachable until then as well: the Haxe GC
+		// finalizer (gc_gl_object) queues the GL name for deletion, and gc_gl_run()
+		// executes inside every replayed glClear - on the render thread. A wrapper
+		// dropped right after this call (BitmapData.dispose) could otherwise be
+		// finalized while 1-3 queued frames still bind/use the id, deleting the GL
+		// name too early (missing or translucent draws). retainUntilReplay pins it;
+		// the render thread releases it once this frame - including the DELETE
+		// recorded below - has been replayed.
+		var c:GLCommandBuffer = __begin(__deleteCommand(op));
+		c.wInt(__id(object));
+		thread.retainUntilReplay(object);
+	}
 
-		var request:GLSyncRequest = __sync(op);
-		request.i0 = __id(object);
-		__run(request);
+	private static inline function __deleteCommand(op:Int):Int
+	{
+		return switch (op)
+		{
+			case GLSyncOp.DELETE_BUFFER: GLCommand.DELETE_BUFFER_CMD;
+			case GLSyncOp.DELETE_FRAMEBUFFER: GLCommand.DELETE_FRAMEBUFFER_CMD;
+			case GLSyncOp.DELETE_PROGRAM: GLCommand.DELETE_PROGRAM_CMD;
+			case GLSyncOp.DELETE_QUERY: GLCommand.DELETE_QUERY_CMD;
+			case GLSyncOp.DELETE_RENDERBUFFER: GLCommand.DELETE_RENDERBUFFER_CMD;
+			case GLSyncOp.DELETE_SAMPLER: GLCommand.DELETE_SAMPLER_CMD;
+			case GLSyncOp.DELETE_SHADER: GLCommand.DELETE_SHADER_CMD;
+			case GLSyncOp.DELETE_SYNC: GLCommand.DELETE_SYNC_CMD;
+			case GLSyncOp.DELETE_TEXTURE: GLCommand.DELETE_TEXTURE_CMD;
+			case GLSyncOp.DELETE_TRANSFORM_FEEDBACK: GLCommand.DELETE_TRANSFORM_FEEDBACK_CMD;
+			default: GLCommand.DELETE_VERTEX_ARRAY_CMD;
+		}
 	}
 
 	override public function deleteBuffer(buffer:GLBuffer):Void

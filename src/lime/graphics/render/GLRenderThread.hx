@@ -272,6 +272,7 @@ class GLRenderThread
 
 		frame.chunks[0].reset();
 		frame.replayedChunks = 0;
+		frame.retained = null;
 		frame.swap = false;
 		frame.commands = 0;
 
@@ -343,6 +344,27 @@ class GLRenderThread
 		var chunk:GLCommandBuffer = currentFrame.chunks[currentFrame.chunks.length - 1];
 		recorder.chunk = chunk;
 		return chunk;
+	}
+
+	/**
+		Pins a `GLObject` wrapper until the frame that carries its `DELETE_*_CMD`
+		has been replayed. Called by `GLRecorder.__delete` right after the delete
+		command is recorded.
+
+		Without the pin the wrapper can be collected as soon as the game drops it
+		(e.g. `BitmapData.dispose`), and the GC finalizer queues the GL name for
+		`gc_gl_run` - which runs inside every replayed `glClear`, on the render
+		thread - so the name could be deleted while 1-3 already-recorded frames
+		still bind it: missing or translucent draws. The pin makes the wrapper
+		unreachable only after the stream has passed the delete.
+	**/
+	public function retainUntilReplay(object:Dynamic):Void
+	{
+		var frame:GLFrame = currentFrame;
+		if (frame == null) return;
+
+		if (frame.retained == null) frame.retained = [];
+		frame.retained.push(object);
 	}
 
 	/**
@@ -424,15 +446,12 @@ class GLRenderThread
 
 	private static function isOrderSensitive(op:Int):Bool
 	{
+		// NOTE: deletes are stream commands now (GLCommand.DELETE_*_CMD), pinned
+		// by GLFrame.retained; they never reach this switch.
 		return switch (op)
 		{
 			case GLSyncOp.READ_PIXELS, GLSyncOp.GET_BUFFER_SUB_DATA, GLSyncOp.DRAW_BUFFERS,
 				GLSyncOp.FRAMEBUFFER_RENDERBUFFER, GLSyncOp.FRAMEBUFFER_TEXTURE_2D, GLSyncOp.RENDERBUFFER_STORAGE:
-				true;
-			case GLSyncOp.DELETE_BUFFER, GLSyncOp.DELETE_FRAMEBUFFER, GLSyncOp.DELETE_PROGRAM,
-				GLSyncOp.DELETE_QUERY, GLSyncOp.DELETE_RENDERBUFFER, GLSyncOp.DELETE_SAMPLER,
-				GLSyncOp.DELETE_SHADER, GLSyncOp.DELETE_SYNC, GLSyncOp.DELETE_TEXTURE,
-				GLSyncOp.DELETE_TRANSFORM_FEEDBACK, GLSyncOp.DELETE_VERTEX_ARRAY:
 				true;
 			default:
 				false;
@@ -596,6 +615,11 @@ class GLRenderThread
 			commands += replayer.replay(frame.chunks[i]);
 		}
 		frame.replayedChunks = to;
+
+		// Every DELETE_*_CMD in this frame has now run; the pinned wrappers can
+		// be collected safely (their GL names are gone and the stream has passed
+		// every reference).
+		frame.retained = null;
 
 		var time1:Float = Sys.time();
 
