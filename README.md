@@ -16,6 +16,8 @@ It supports numerous features unavailable in upstream Lime:
 
 If you intend to use Vulkan, ensure your OpenFL setup supports it, as the renderer is managed by OpenFL.
 
+This project generally pushes new code only after changes have stabilized.
+
 This is an unofficial fork. All added features and modifications are unrelated to the OpenFL team.
 
 Lime
